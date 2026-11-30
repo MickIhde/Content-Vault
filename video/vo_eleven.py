@@ -33,6 +33,7 @@ def main(topic):
     lines = json.load(open(os.path.join(BASE, "vo", f"{topic}.json"), encoding="utf-8"))
     os.makedirs(OUT, exist_ok=True)
     inputs, filt, labels = [], [], []
+    prev_end = 0.0
     for i, ln in enumerate(lines):
         raw = os.path.join(OUT, f"vo_{topic}_{i}.mp3")
         if not os.path.exists(raw):          # nie doppelt erzeugen (kostet Zeichen)
@@ -41,7 +42,9 @@ def main(topic):
         tempo = min(1.12, max(1.0, d / ln["window"]))   # nur leicht straffen, sonst klingt es blechern
         print(f"{i}: {d:.2f}s in Fenster {ln['window']}s, Tempo {tempo:.2f}" + ("  <-- ZU LANG" if d / tempo > ln["window"] + 0.25 else ""))
         inputs += ["-i", raw]
-        ms = int(ln["start"] * 1000)
+        start = max(ln["start"], prev_end + 0.08)      # Zeilen nie ueberlappen lassen
+        prev_end = start + d / tempo
+        ms = int(start * 1000)
         filt.append(f"[{i}:a]atempo={tempo:.3f},adelay={ms}|{ms},volume=1.0[v{i}]")
         labels.append(f"[v{i}]")
     mus = os.path.join(OUT, f"audio_x6_{topic}.wav")
