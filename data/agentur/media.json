@@ -1,23 +1,156 @@
 {
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "media": [
+    {
+      "id": "18040847354893958",
+      "caption": "Neues Feld im CMS 🆕\nAlle Kundenstudios haben es nach einem Update.\nEin eigenes Schema pro Projekt bedeutet, jede Änderung 20 Mal von Hand nachzuziehen, und irgendwo wird sie vergessen. Bei Agency in a Box liegen Seiten, Termine, Team und Einstellungen als Content-Typen im npm Core Package. Das Template importiert sie und registriert sie im Studio, pro Projekt reicht eine Zeile. Feld ergänzen, Version veröffentlichen, im Projekt updaten, fertig. Pro Kunde passt Ihr per Config an, ohne das Core Schema anzufassen.\nDie Lösung für Freelancer und Agenturen. Kommentiere „BOX“.\n\n#agencyinabox #nextjs #npm #webdev #freelancer #workflow",
+      "comments_count": 0,
+      "like_count": 2,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgW7SVhwb1c/",
+      "timestamp": "2026-11-30T08:00:39+0000",
+      "insights": {
+        "views": 22,
+        "reach": 9,
+        "saved": 0,
+        "shares": 0,
+        "likes": 2,
+        "comments": 0,
+        "total_interactions": 2
+      }
+    },
+    {
+      "id": "18034909574858544",
+      "caption": "Der Kunde steht vor verschlossener Tür, weil im Netz andere Öffnungszeiten stehen.\n\nÖffnungszeiten, Adresse und Telefon prüfen Kunden, bevor sie losgehen. Bei Feiertag, Urlaub oder Umbau muss jede Änderung an mehreren Stellen stehen, und eine vergessene Stelle reicht. Eine falsche Zeit ist schlimmer als gar keine, denn vergeblich kommt keiner zweimal.\nMit einem CMS ändert Ihr die Zeiten einmal, und die Website zeigt immer den aktuellen Stand.\nStimmen Eure Infos online? Kommentiere „CHECK“ für den kostenlosen Website-Check.\n\n#webentwicklung #website #kiel #lokalesbusiness #cms #öffnungszeiten #kleinunternehmen #mickihde",
+      "comments_count": 0,
+      "like_count": 5,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgUWcExBtQ-/",
+      "timestamp": "2026-11-29T08:00:11+0000",
+      "insights": {
+        "views": 39,
+        "reach": 17,
+        "saved": 0,
+        "shares": 0,
+        "likes": 5,
+        "comments": 0,
+        "total_interactions": 6
+      }
+    },
+    {
+      "id": "18119856656018227",
+      "caption": "Kontaktformular, Prüfung, Spam-Schutz, Versand: Bei 20 Kundenseiten ist das 20 Mal derselbe Aufwand.\n\nIm Core-Package steckt es als fertiger Baustein. Das Template bindet es ein, pro Kunde passt Du Felder, Texte und Empfänger über die Config an. Und wird am Formular etwas verbessert, kommt es per Update in alle Projekte. Kein Fork, kein Copy-Paste.\n\nDas ist „Agency in a Box“: die Lösung für Freelancer und Agenturen. Kommentiere „BOX“.\n\n#agencyinabox #npm #freelancer #workflow #webentwicklung",
+      "comments_count": 0,
+      "like_count": 6,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgRxpT5BoKF/",
+      "timestamp": "2026-11-28T08:00:12+0000",
+      "insights": {
+        "views": 43,
+        "reach": 21,
+        "saved": 0,
+        "shares": 0,
+        "likes": 6,
+        "comments": 0,
+        "total_interactions": 8
+      }
+    },
+    {
+      "id": "18150927280598363",
+      "caption": "Bevor jemand bei Euch anruft, wird gegoogelt. Und dann zählt: Wer steckt eigentlich dahinter?\n\nEine Seite mit echten Gesichtern, Namen und einem Satz zu jedem im Team wirkt ganz anders als eine anonyme Fassade mit Stockfoto. Ob Praxis, Salon oder Betrieb: Vertrauen entsteht, bevor der erste Termin gebucht ist.\n\nUnd wenn sich im Team etwas ändert, ist das mit einem CMS in Minuten online.\n\nWie wirkt Eure Seite auf Neukunden? Kommentiere „CHECK“ und ich schaue sie mir kostenlos an.\n\n#website #webdesign #lokaleunternehmen #kiel #cms #webentwicklung #vertrauen #mickihde",
+      "comments_count": 0,
+      "like_count": 6,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgPM3RRIUqp/",
+      "timestamp": "2026-11-27T08:00:19+0000",
+      "insights": {
+        "views": 71,
+        "reach": 21,
+        "saved": 0,
+        "shares": 0,
+        "likes": 6,
+        "comments": 0,
+        "total_interactions": 8
+      }
+    },
+    {
+      "id": "18090972080313351",
+      "caption": "Domain verbinden. Ohne Drama. 🎭\n\nIn Vercel hinzufügen, DNS-Einträge setzen, HTTPS kommt automatisch. Eine Variante (www oder ohne) ist die Hauptadresse, die andere leitet weiter. MX-Einträge bleiben unberührt, damit die Mails des Kunden weiterlaufen. Und beim Umzug: erst auf der Preview-URL abnehmen, TTL senken, dann DNS umstellen.\n\nDas ist Teil der Lösung „Agency in a Box“: Template, Core Package, Sanity und Vercel-Setup, sauber aufeinander abgestimmt.\n\nKommentiere „BOX“ für mehr Infos.\n\n#agencyinabox #npm #webentwicklung #freelancer #agentur #workflow #mickihde",
+      "comments_count": 0,
+      "like_count": 5,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgMoEWLtvwY/",
+      "timestamp": "2026-11-26T08:00:19+0000",
+      "insights": {
+        "views": 40,
+        "reach": 22,
+        "saved": 0,
+        "shares": 0,
+        "likes": 5,
+        "comments": 0,
+        "total_interactions": 7
+      }
+    },
+    {
+      "id": "18061567832566313",
+      "caption": "Neue Kunden googeln, bevor sie anrufen. 📞\n\nWer dann nicht auftaucht, verliert die Anfrage an den Betrieb zwei Straßen weiter.\n\nEine eigene Website zeigt auf einen Blick, was du machst, wo du bist und wie man dich erreicht. Mit Fotos eigener Arbeit und Referenzen entscheiden Kunden schon vor dem ersten Anruf für dich.\n\nWie steht deine Seite da? Kommentiere „CHECK“ und du bekommst deinen kostenlosen Website-Check.\n\n#website #webdesign #handwerk #lokaleswebsite #kiel #schleswigholstein #kleinunternehmen #websitecheck #freelancer #mickihde",
+      "comments_count": 0,
+      "like_count": 9,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgKDQWcIcC_/",
+      "timestamp": "2026-11-25T08:00:10+0000",
+      "insights": {
+        "views": 63,
+        "reach": 35,
+        "saved": 0,
+        "shares": 0,
+        "likes": 9,
+        "comments": 0,
+        "total_interactions": 11
+      }
+    },
+    {
+      "id": "17931779934426965",
+      "caption": "Kontaktformular, jedes Mal neu? Muss nicht sein. 🔁\n\nIm Core-Package steckt das Formular schon drin: Server-Action, Validierung mit Zod, Spam-Schutz ohne Captcha, Mailversand über Resend. Der Empfänger steht pro Kunde in der Config. Ein Bugfix im Core, Update ziehen, alle Kundenseiten profitieren.\n\nDas ist Teil der Lösung „Agency in a Box“. Kommentiere „BOX“ für mehr Infos.\n\n#agencyinabox  #npm #webentwicklung #freelancer #agentur #workflow #template #mickihde",
+      "comments_count": 0,
+      "like_count": 9,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgHedffMjYE/",
+      "timestamp": "2026-11-24T08:00:10+0000",
+      "insights": {
+        "views": 60,
+        "reach": 29,
+        "saved": 0,
+        "shares": 0,
+        "likes": 9,
+        "comments": 0,
+        "total_interactions": 10
+      }
+    },
     {
       "id": "18039882740899042",
       "caption": "Instagram ist super für Aktuelles. Aber es ist keine Website. ❌\n\nNicht jeder hat einen Account. Google findet eure Stories nicht. Posts rutschen nach unten, und euch gehört dort nichts. Eure Website ist das Fundament, Instagram die Bühne darauf.\n\nWie steht eure Seite da? Kommentiere „CHECK“ und du bekommst den kostenlosen Website-Check.\n\n#website #webentwicklung #verein #vereinsleben #schule #lokalesunternehmen #kiel #schleswigholstein #sichtbarkeit #freelancer #mickihde",
       "comments_count": 0,
-      "like_count": 3,
+      "like_count": 6,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgE5sIzqOCy/",
       "timestamp": "2026-11-23T08:00:22+0000",
       "insights": {
-        "views": 29,
-        "reach": 11,
+        "views": 60,
+        "reach": 29,
         "saved": 0,
         "shares": 0,
-        "likes": 3,
+        "likes": 6,
         "comments": 0,
-        "total_interactions": 3
+        "total_interactions": 7
       }
     },
     {
@@ -30,8 +163,8 @@
       "permalink": "https://www.instagram.com/p/DgCU4O3NVQb/",
       "timestamp": "2026-11-22T08:00:14+0000",
       "insights": {
-        "views": 46,
-        "reach": 20,
+        "views": 52,
+        "reach": 25,
         "saved": 0,
         "shares": 0,
         "likes": 5,
@@ -43,19 +176,19 @@
       "id": "18351577669251757",
       "caption": "Eltern googeln zuerst. 🔍\n\nBevor sie anrufen, schauen sie aufs Handy: Wann ist der Elternabend? Wer ist zuständig? Fällt etwas aus?\n\nEine Schulseite, die stimmt, entlastet das Sekretariat und schafft Vertrauen, noch bevor jemand das Gebäude betritt. Mit einem CMS pflegt das Team Meldungen und Termine selbst, in Minuten.\n\nWie steht eure Seite da? Kommentiere CHECK und du bekommst den kostenlosen Website-Check.\n\n#schulwebsite #schulen #website #webdesign #cms #lokalesichtbarkeit #kiel #schleswigholstein #freelancer #mickihde",
       "comments_count": 0,
-      "like_count": 5,
+      "like_count": 9,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/Df_wHcAMtwk/",
       "timestamp": "2026-11-21T08:00:31+0000",
       "insights": {
-        "views": 54,
-        "reach": 28,
+        "views": 69,
+        "reach": 37,
         "saved": 0,
         "shares": 0,
-        "likes": 5,
+        "likes": 9,
         "comments": 0,
-        "total_interactions": 6
+        "total_interactions": 10
       }
     },
     {
@@ -68,8 +201,8 @@
       "permalink": "https://www.instagram.com/p/Df9LT9gu1Jj/",
       "timestamp": "2026-11-20T08:00:26+0000",
       "insights": {
-        "views": 43,
-        "reach": 23,
+        "views": 59,
+        "reach": 34,
         "saved": 0,
         "shares": 0,
         "likes": 5,
@@ -87,8 +220,8 @@
       "permalink": "https://www.instagram.com/p/Df6mhXeRGgW/",
       "timestamp": "2026-11-19T08:00:28+0000",
       "insights": {
-        "views": 43,
-        "reach": 24,
+        "views": 48,
+        "reach": 29,
         "saved": 0,
         "shares": 0,
         "likes": 5,
@@ -106,8 +239,8 @@
       "permalink": "https://www.instagram.com/p/Df4Bw2LB_or/",
       "timestamp": "2026-11-18T08:00:47+0000",
       "insights": {
-        "views": 44,
-        "reach": 25,
+        "views": 52,
+        "reach": 31,
         "saved": 0,
         "shares": 0,
         "likes": 6,
@@ -125,8 +258,8 @@
       "permalink": "https://www.instagram.com/p/Df1c8kMgb6U/",
       "timestamp": "2026-11-17T08:00:36+0000",
       "insights": {
-        "views": 52,
-        "reach": 25,
+        "views": 56,
+        "reach": 28,
         "saved": 0,
         "shares": 0,
         "likes": 6,
@@ -144,7 +277,7 @@
       "permalink": "https://www.instagram.com/p/Dfy4NJdJRZn/",
       "timestamp": "2026-11-16T08:01:04+0000",
       "insights": {
-        "views": 71,
+        "views": 72,
         "reach": 28,
         "saved": 0,
         "shares": 0,
@@ -163,8 +296,8 @@
       "permalink": "https://www.instagram.com/p/DfwTU6hskaf/",
       "timestamp": "2026-11-15T08:00:20+0000",
       "insights": {
-        "views": 80,
-        "reach": 36,
+        "views": 82,
+        "reach": 37,
         "saved": 0,
         "shares": 0,
         "likes": 6,
@@ -182,7 +315,7 @@
       "permalink": "https://www.instagram.com/p/DftugzoB51M/",
       "timestamp": "2026-11-14T08:00:10+0000",
       "insights": {
-        "views": 78,
+        "views": 79,
         "reach": 34,
         "saved": 0,
         "shares": 0,
@@ -201,7 +334,7 @@
       "permalink": "https://www.instagram.com/p/DfrJutup5he/",
       "timestamp": "2026-11-13T08:00:17+0000",
       "insights": {
-        "views": 81,
+        "views": 82,
         "reach": 33,
         "saved": 0,
         "shares": 0,
@@ -220,7 +353,7 @@
       "permalink": "https://www.instagram.com/p/Dfok-_vj4aW/",
       "timestamp": "2026-11-12T08:00:42+0000",
       "insights": {
-        "views": 53,
+        "views": 54,
         "reach": 28,
         "saved": 0,
         "shares": 0,
@@ -239,7 +372,7 @@
       "permalink": "https://www.instagram.com/p/DfmALd2jDOC/",
       "timestamp": "2026-11-11T08:00:37+0000",
       "insights": {
-        "views": 77,
+        "views": 78,
         "reach": 31,
         "saved": 0,
         "shares": 0,
@@ -258,7 +391,7 @@
       "permalink": "https://www.instagram.com/p/DfjbXIhCeTJ/",
       "timestamp": "2026-11-10T08:00:25+0000",
       "insights": {
-        "views": 83,
+        "views": 85,
         "reach": 37,
         "saved": 0,
         "shares": 0,
@@ -277,7 +410,7 @@
       "permalink": "https://www.instagram.com/p/Dfg2lnrDFc3/",
       "timestamp": "2026-11-09T08:00:36+0000",
       "insights": {
-        "views": 83,
+        "views": 84,
         "reach": 41,
         "saved": 0,
         "shares": 0,
@@ -296,7 +429,7 @@
       "permalink": "https://www.instagram.com/p/DfeR0t3iJUZ/",
       "timestamp": "2026-11-08T08:00:52+0000",
       "insights": {
-        "views": 61,
+        "views": 62,
         "reach": 28,
         "saved": 0,
         "shares": 0,
@@ -448,8 +581,8 @@
       "permalink": "https://www.instagram.com/p/DfJren7D2J7/",
       "timestamp": "2026-10-31T08:01:00+0000",
       "insights": {
-        "views": 97,
-        "reach": 40,
+        "views": 98,
+        "reach": 41,
         "saved": 0,
         "shares": 0,
         "likes": 10,
@@ -486,8 +619,8 @@
       "permalink": "https://www.instagram.com/p/DfEh3Iqjcg_/",
       "timestamp": "2026-10-29T08:00:46+0000",
       "insights": {
-        "views": 162,
-        "reach": 77,
+        "views": 163,
+        "reach": 78,
         "saved": 0,
         "shares": 0,
         "likes": 14,
@@ -562,8 +695,8 @@
       "permalink": "https://www.instagram.com/p/De6Oq8Igls8/",
       "timestamp": "2026-10-25T08:00:40+0000",
       "insights": {
-        "views": 193,
-        "reach": 78,
+        "views": 198,
+        "reach": 79,
         "saved": 0,
         "shares": 0,
         "likes": 22,
