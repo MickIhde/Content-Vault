@@ -97,6 +97,9 @@ def make_steps(lines, items, prev, dur, bg=LIGHT):
 
 # ---------------------------------------------------------------- reused
 def reuse(name, dur):
+    if name == "proof" and dur > 1.5:  # Animation dehnen, damit die Stimme Platz hat
+        f = dur / 1.5
+        return (lambda t: V.SC[name](t / f)), dur, [(0.0, "macro", name)]
     return V.SC[name], dur, [(0.0, "macro", name)]
 
 RED2 = (255, 138, 128)
@@ -107,19 +110,19 @@ VIDEOS = {
   make_points(["Du siehst", "sofort,", "wer dabei ist."], [("Live-Teilnehmerzahl", "bei jedem Training und Spiel"), ("Wer noch nicht geantwortet hat", "ohne Nachfragen im Chat"), ("Warteliste rückt automatisch nach", "sobald jemand absagt")], "Export als PDF oder CSV für den Vorstand.", ACC, 6.5),
   reuse("f3", 3.5),
   make_steps(["Vom Chaos zur", "Ruhe in", "3 Schritten."], [("Verein einrichten", "Name und Gruppen anlegen"), ("Einladungslink teilen", "Beitritt mit jedem Handy"), ("In Treffen planen", "Antworten mit einem Tipp")], ACC, 8.0),
-  reuse("proof", 1.5), reuse("cta", 4.0)],
+  reuse("proof", 3.0), reuse("cta", 4.0)],
  "stunden": [
   make_hook(["Die Excel-Tabelle", "für Arbeitsstunden", "ist wieder", "veraltet."], [WHITE, WHITE, WHITE, RED2], "Es geht auch ohne.", 4.6),
   reuse("slam", 1.0), reuse("logo", 3.0), reuse("f4", 3.5),
   make_steps(["So laufen", "Arbeitsstunden", "bei Safeslot."], [("Vorstand setzt das Saisonziel", "zum Beispiel 10 Stunden"), ("Mitglieder tragen Stunden ein", "mit Datum und Aufgabe"), ("Vorstand bestätigt", "jede Stunde zählt erst dann"), ("Ziel verfehlt?", "Gebühr stattdessen zahlen")], ACC, 9.0),
   make_points(["Das spart", "dir Nerven."], [("Keine Tabelle mehr pflegen", "alles an einem Ort"), ("Jeder sieht seinen Stand", "ohne beim Vorstand nachzufragen"), ("Klare Freigabe", "nichts geht unter")], None, LIGHT, 5.5),
-  reuse("proof", 1.5), reuse("cta", 4.0)],
+  reuse("proof", 3.0), reuse("cta", 4.0)],
  "termin": [
   make_hook(["Donnerstag?", "Geht nicht.", "Freitag?", "Auch nicht."], [WHITE, RED2, WHITE, RED2], "Wann passt es eigentlich allen?", 4.8),
   reuse("slam", 1.0), reuse("logo", 3.0), reuse("f2", 3.5),
   make_points(["Wissen, wann", "Leute Zeit", "haben."], [("Mitglieder tragen ein", "wann sie meistens frei sind"), ("Abwesenheiten melden", "zum Beispiel Weihnachtsferien"), ("Du siehst es vor der Terminwahl", "statt danach zu raten")], None, ACC, 6.5),
   make_points(["Ein Kalender", "für alles."], [("Dein eigener Plan", "oder alles aus deinen Gruppen"), ("Mit deinem Kalender synchron", "Termine immer dabei")], None, LIGHT, 5.0),
-  reuse("proof", 1.5), reuse("cta", 4.0)],
+  reuse("proof", 3.0), reuse("cta", 4.0)],
 }
 
 def _job(a):
