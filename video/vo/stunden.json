@@ -2,12 +2,12 @@
  {
   "start": 0.3,
   "window": 3.3,
-  "text": "Die Excel-Tabelle für Arbeitsstunden? Schon wieder veraltet!"
+  "text": "Excel für Arbeitsstunden? Schon wieder veraltet!"
  },
  {
   "start": 3.55,
   "window": 1.0,
-  "text": "Es geht auch ohne!"
+  "text": "Es geht anders!"
  },
  {
   "start": 4.75,
@@ -32,7 +32,7 @@
  {
   "start": 14.55,
   "window": 1.45,
-  "text": "Mitglieder tragen Stunden ein."
+  "text": "Mitglieder tragen ein."
  },
  {
   "start": 16.05,

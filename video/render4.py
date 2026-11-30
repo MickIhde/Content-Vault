@@ -139,6 +139,13 @@ def _job(a):
     if pr.wait() == 0: os.rename(tmp, dst)
     return a
 
+# Tempo: alles um diesen Faktor schneller (Animationen, Schnitte, Sound-Events)
+SPEED = float(os.environ.get("VIDEO_SPEED", "1.12"))
+def _fast(sc):
+    fn, d, ev = sc
+    return (lambda t, f=fn: f(t * SPEED)), d / SPEED, [(a / SPEED, *rest) for a, *rest in ev]
+VIDEOS = {k: [_fast(sc) for sc in v] for k, v in VIDEOS.items()}
+
 if __name__ == "__main__":
     from multiprocessing import Pool
     vids = sys.argv[1:] or list(VIDEOS)

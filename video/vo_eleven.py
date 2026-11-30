@@ -6,6 +6,7 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(os.environ.get("BRAND_DIR", BASE), "out")
 VOICE = os.environ.get("ELEVEN_VOICE_ID", "6IEvIqBOPOMUc5HwR9sQ")  # Lenny - Casual Creator
 MODEL = os.environ.get("ELEVEN_MODEL", "eleven_v4")
+SPEED = float(os.environ.get("VIDEO_SPEED", "1.12"))  # gleich wie render4
 KEY = os.environ["ELEVENLABS_API_KEY"]
 
 SETTINGS = {"stability": 0.4, "similarity_boost": 0.8, "style": 0.3, "use_speaker_boost": True, "speed": 1.08}
@@ -39,10 +40,10 @@ def main(topic):
         if not os.path.exists(raw):          # nie doppelt erzeugen (kostet Zeichen)
             tts(ln["text"], raw)
         d = dur(raw)
-        tempo = min(1.12, max(1.0, d / ln["window"]))   # nur leicht straffen, sonst klingt es blechern
-        print(f"{i}: {d:.2f}s in Fenster {ln['window']}s, Tempo {tempo:.2f}" + ("  <-- ZU LANG" if d / tempo > ln["window"] + 0.25 else ""))
+        tempo = min(1.12, max(1.0, d / (ln["window"] / SPEED)))   # nur leicht straffen, sonst klingt es blechern
+        print(f"{i}: {d:.2f}s in Fenster {ln['window'] / SPEED:.1f}s, Tempo {tempo:.2f}" + ("  <-- ZU LANG" if d / tempo > ln["window"] / SPEED + 0.25 else ""))
         inputs += ["-i", raw]
-        start = max(ln["start"], prev_end + 0.08)      # Zeilen nie ueberlappen lassen
+        start = max(ln["start"] / SPEED, prev_end + 0.08)      # Zeilen nie ueberlappen lassen
         prev_end = start + d / tempo
         ms = int(start * 1000)
         filt.append(f"[{i}:a]atempo={tempo:.3f},adelay={ms}|{ms},volume=1.0[v{i}]")
