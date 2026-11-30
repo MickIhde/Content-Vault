@@ -15,7 +15,12 @@ STORIES = {
                ["Morgen,", "9 Uhr:", "Der Termin für alle."], "Neues Video auf unserem Kanal"),
 }
 
-# Mehrwert-Slide: 3 Tipps, die auch ohne Safeslot funktionieren
+# Welche App-Szene zum Thema passt
+FEATURE = {"chat": "f1", "stunden": "f4", "termin": "f2"}
+# Weg zum Ausprobieren (gleich fuer alle Themen)
+START = [("Verein anlegen", "Name eintragen, fertig"), ("Link teilen", "Mitglieder treten mit dem Handy bei"), ("Erstes Treffen planen", "Zusagen mit einem Tipp")]
+
+# Mehrwert-Slide (aktuell nicht in der Reihe, bleibt fuer spaetere Tage): 3 Tipps, die auch ohne Safeslot funktionieren
 TIPPS = {
     "chat": (["3 Tipps gegen", "Chat-Chaos."], [("Frist setzen", "Zusage bis 18 Uhr am Vortag"), ("Eine Nachricht pro Termin", "alles andere geht unter"), ("Einer führt die Liste", "sonst zählt keiner richtig")]),
     "stunden": (["3 Tipps für faire", "Arbeitsstunden."], [("Ziel früh festlegen", "vor der Saison, nicht danach"), ("Zeitnah eintragen", "nicht erst im Herbst erinnern"), ("Ersatz klar regeln", "Gebühr per Beschluss, nicht per Zuruf")]),
@@ -28,8 +33,8 @@ def render(topic, outdir=None):
     hl, hc, hs, tl_, ts = STORIES[topic]
     slides = [
         make_hook(hl, hc, hs, 4.0),
-        make_steps(TIPPS[topic][0], TIPPS[topic][1], ACC, 8.0),
-        make_hook(tl_, [WHITE] * (len(tl_) - 1) + [RED2], ts, 4.0),
+        reuse(FEATURE[topic], 3.5),                       # die App in Aktion
+        make_steps(["In 2 Minuten", "startklar."], START, ACC, 8.0),  # Weg zum Ausprobieren
         reuse("cta", 4.0),
     ]
     paths = []
