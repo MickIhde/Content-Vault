@@ -1,7 +1,7 @@
 """Stumme Story-Slides (1080x1920 PNG) fuer Follower: Hook, Teaser aufs Reel, CTA."""
 import os, sys
 import render4 as R4
-from render4 import make_hook, reuse, WHITE, RED2
+from render4 import make_hook, make_steps, reuse, WHITE, RED2, ACC
 
 BRAND = os.environ.get("BRAND_DIR", os.path.dirname(os.path.abspath(__file__)))
 
@@ -15,12 +15,20 @@ STORIES = {
                ["Morgen,", "9 Uhr:", "Der Termin für alle."], "Neues Video auf unserem Kanal"),
 }
 
+# Mehrwert-Slide: 3 Tipps, die auch ohne Safeslot funktionieren
+TIPPS = {
+    "chat": (["3 Tipps gegen", "Chat-Chaos."], [("Frist setzen", "Zusage bis 18 Uhr am Vortag"), ("Eine Nachricht pro Termin", "alles andere geht unter"), ("Einer führt die Liste", "sonst zählt keiner richtig")]),
+    "stunden": (["3 Tipps für faire", "Arbeitsstunden."], [("Ziel früh festlegen", "vor der Saison, nicht danach"), ("Zeitnah eintragen", "nicht erst im Herbst erinnern"), ("Ersatz klar regeln", "Gebühr per Beschluss, nicht per Zuruf")]),
+    "termin": (["3 Tipps für den", "richtigen Termin."], [("Zwei bis drei Vorschläge", "mehr Optionen, weniger Rücklauf"), ("Antwortfrist nennen", "ohne Frist antwortet keiner"), ("Ferien vorher abfragen", "bevor du einen Tag wählst")]),
+}
+
 def render(topic, outdir=None):
     outdir = outdir or os.path.join(BRAND, "out")
     os.makedirs(outdir, exist_ok=True)
     hl, hc, hs, tl_, ts = STORIES[topic]
     slides = [
         make_hook(hl, hc, hs, 4.0),
+        make_steps(TIPPS[topic][0], TIPPS[topic][1], ACC, 8.0),
         make_hook(tl_, [WHITE] * (len(tl_) - 1) + [RED2], ts, 4.0),
         reuse("cta", 4.0),
     ]
