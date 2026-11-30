@@ -1,0 +1,49 @@
+"""Voice-over mit ElevenLabs: eine Aufnahme pro Zeile, in ihr Zeitfenster gepasst, ueber die Musik gemischt.
+Aufruf: python3 vo_eleven.py <thema>   (ELEVENLABS_API_KEY als Umgebungsvariable)"""
+import os, sys, json, subprocess, urllib.request
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(os.environ.get("BRAND_DIR", BASE), "out")
+VOICE = os.environ.get("ELEVEN_VOICE_ID", "6IEvIqBOPOMUc5HwR9sQ")  # Lenny - Casual Creator
+MODEL = os.environ.get("ELEVEN_MODEL", "eleven_v4")
+KEY = os.environ["ELEVENLABS_API_KEY"]
+
+def tts(text, path):
+    req = urllib.request.Request(
+        f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}?output_format=mp3_44100_128",
+        data=json.dumps({"text": text, "model_id": MODEL, "language_code": "de"}).encode(),
+        headers={"xi-api-key": KEY, "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=120) as r, open(path, "wb") as f:
+        f.write(r.read())
+
+def dur(path):
+    return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path]))
+
+def main(topic):
+    lines = json.load(open(os.path.join(BASE, "vo", f"{topic}.json"), encoding="utf-8"))
+    os.makedirs(OUT, exist_ok=True)
+    inputs, filt, labels = [], [], []
+    for i, ln in enumerate(lines):
+        raw = os.path.join(OUT, f"vo_{topic}_{i}.mp3")
+        if not os.path.exists(raw):          # nie doppelt erzeugen (kostet Zeichen)
+            tts(ln["text"], raw)
+        d = dur(raw)
+        tempo = min(1.35, max(1.0, d / ln["window"]))   # nur beschleunigen, wenn es nicht passt
+        inputs += ["-i", raw]
+        ms = int(ln["start"] * 1000)
+        filt.append(f"[{i}:a]atempo={tempo:.3f},adelay={ms}|{ms},volume=1.0[v{i}]")
+        labels.append(f"[v{i}]")
+    mus = os.path.join(OUT, f"audio_x6_{topic}.wav")
+    n = len(lines)
+    graph = ";".join(filt) + f";{''.join(labels)}amix=inputs={n}:normalize=0[vo];[vo]asplit[vo1][vo2];" \
+        f"[{n}:a][vo1]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=250[duck];[duck][vo2]amix=inputs=2:normalize=0[m]"
+    mix = os.path.join(OUT, f"audio_vo_{topic}.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-i", mus, "-filter_complex", graph, "-map", "[m]", "-ar", "44100", mix], check=True)
+    video = os.path.join(OUT, f"x_{topic}_all.mp4")
+    final = os.path.join(OUT, f"safeslot-erklaer-{topic}-vo-9x16.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", mix, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+                    "-af", "loudnorm=I=-16:TP=-1.5:LRA=9", "-c:a", "aac", "-b:a", "256k", "-shortest", final], check=True)
+    print(final)
+
+if __name__ == "__main__":
+    main(sys.argv[1])

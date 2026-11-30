@@ -1,0 +1,36 @@
+"""Stumme Story-Slides (1080x1920 PNG) fuer Follower: Hook, Teaser aufs Reel, CTA."""
+import os, sys
+import render4 as R4
+from render4 import make_hook, reuse, WHITE, RED2
+
+BRAND = os.environ.get("BRAND_DIR", os.path.dirname(os.path.abspath(__file__)))
+
+# pro Thema: (Hook-Zeilen, Hook-Farben, Hook-Sub, Teaser-Zeilen, Teaser-Sub)
+STORIES = {
+    "chat": (["200 Nachrichten.", "Und keiner weiß,", "wer kommt."], [WHITE, WHITE, RED2], "Kennst du das aus deinem Verein?",
+             ["Morgen,", "9 Uhr:", "Die Lösung."], "Neues Video auf unserem Kanal"),
+    "stunden": (["Die Excel-Tabelle", "für Arbeitsstunden", "ist wieder", "veraltet."], [WHITE, WHITE, WHITE, RED2], "Es geht auch ohne.",
+                ["Morgen,", "9 Uhr:", "Ohne Tabelle."], "Neues Video auf unserem Kanal"),
+    "termin": (["Donnerstag?", "Geht nicht.", "Freitag?", "Auch nicht."], [WHITE, RED2, WHITE, RED2], "Wann passt es eigentlich allen?",
+               ["Morgen,", "9 Uhr:", "Der Termin für alle."], "Neues Video auf unserem Kanal"),
+}
+
+def render(topic, outdir=None):
+    outdir = outdir or os.path.join(BRAND, "out")
+    os.makedirs(outdir, exist_ok=True)
+    hl, hc, hs, tl_, ts = STORIES[topic]
+    slides = [
+        make_hook(hl, hc, hs, 4.0),
+        make_hook(tl_, [WHITE] * (len(tl_) - 1) + [RED2], ts, 4.0),
+        reuse("cta", 4.0),
+    ]
+    paths = []
+    for i, (fn, dur, _) in enumerate(slides, 1):
+        p = os.path.join(outdir, f"story_{topic}_{i}.png")
+        fn(dur - 0.15).convert("RGB").save(p)
+        paths.append(p)
+    return paths
+
+if __name__ == "__main__":
+    for t in (sys.argv[1:] or STORIES):
+        print(render(t))

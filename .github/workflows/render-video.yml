@@ -1,0 +1,75 @@
+name: Render Video
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Thema (chat, stunden, termin)"
+        required: true
+        default: "chat"
+      with_voice:
+        description: "Voice-over mit ElevenLabs (kostet Zeichen)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write   # Release anlegen
+
+concurrency:
+  group: render-video
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TOPIC: ${{ inputs.topic }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: video/requirements.txt
+
+      - name: Abhaengigkeiten
+        run: pip install -r video/requirements.txt
+
+      - name: Video rendern, Sound mischen
+        working-directory: video
+        run: |
+          python3 render4.py "$TOPIC"
+          python3 audio6.py "$TOPIC"
+
+      - name: Voice-over (ElevenLabs, Lenny)
+        if: ${{ inputs.with_voice }}
+        working-directory: video
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          test -n "$ELEVENLABS_API_KEY" || { echo "Secret ELEVENLABS_API_KEY fehlt"; exit 1; }
+          python3 vo_eleven.py "$TOPIC"
+
+      - name: Ohne Voice-over zusammenbauen
+        if: ${{ !inputs.with_voice }}
+        working-directory: video/out
+        run: |
+          t="$TOPIC"
+          ffmpeg -y -loglevel error -i "x_${t}_all.mp4" -i "audio_x6_${t}.wav" -map 0:v -map 1:a -c:v copy \
+            -af "loudnorm=I=-16:TP=-1.5:LRA=9" -c:a aac -b:a 256k -shortest "safeslot-erklaer-${t}-vo-9x16.mp4"
+
+      - name: Story-Slides (stumm)
+        working-directory: video
+        run: python3 story.py "$TOPIC"
+
+      - name: Release mit Ergebnissen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          t="$TOPIC"
+          tag="render-${t}-$(date -u +%Y%m%d-%H%M%S)"
+          gh release create "$tag" --title "Render $t" --notes "Automatisch gerendert (Thema: $t)" \
+            "video/out/safeslot-erklaer-${t}-vo-9x16.mp4" video/out/story_${t}_*.png
+          echo "tag=$tag" >> "$GITHUB_STEP_SUMMARY"
