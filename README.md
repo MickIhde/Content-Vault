@@ -1,7 +1,7 @@
-# instagram_insights
+# Content-Vault
 
 Holt woechentlich die Instagram-Kennzahlen von @mickihde.de ueber die Graph API
-und legt sie als Dateien im Repo ab. Der Monatsreport liest diese Dateien.
+und legt sie als Dateien im Repo ab. Der Content-Report (alle 2 Wochen) liest diese Dateien.
 
 - `data/account_daily.csv` - Verlauf: Follower, Beitragszahl, Reichweite (28 Tage)
 - `data/media.json` - Beitraege mit Reichweite, Likes, Kommentare, Saves, Shares
@@ -49,7 +49,7 @@ GitHub startet geplante Workflows bei wenig genutzten Repos oft nur alle paar St
 Damit Posts um 09:00 rausgehen, startet ein externer Cron-Dienst (z.B. cron-job.org) den
 Workflow taeglich um 09:01 Berliner Zeit per API:
 
-- URL: `https://api.github.com/repos/MickIhde/instagram_insights/actions/workflows/publish.yml/dispatches`
+- URL: `https://api.github.com/repos/MickIhde/Content-Vault/actions/workflows/publish.yml/dispatches`
 - Methode: `POST`
 - Header: `Authorization: Bearer <TOKEN>`, `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`
 - Body: `{"ref":"main","inputs":{"dry_run":"false"}}` (wichtig: `dry_run` ist sonst `true`)
