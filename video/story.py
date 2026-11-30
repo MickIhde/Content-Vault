@@ -33,9 +33,19 @@ def render(topic, outdir=None):
         reuse("cta", 4.0),
     ]
     paths = []
+    FD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")
     for i, (fn, dur, _) in enumerate(slides, 1):
         p = os.path.join(outdir, f"story_{topic}_{i}.png")
-        fn(dur - 0.15).convert("RGB").save(p)
+        im = fn(dur - 0.15).convert("RGB")
+        if i == len(slides):  # CTA: Hinweis auf den Link in der Bio
+            from PIL import ImageDraw, ImageFont
+            d = ImageDraw.Draw(im, "RGBA")
+            f = ImageFont.truetype(os.path.join(FD, "Lexend-600.ttf"), 46)
+            t = "Link in der Bio"; w = d.textlength(t, font=f)
+            x0, y0 = (im.width - w) / 2 - 48, 1690
+            d.rounded_rectangle((x0, y0, x0 + w + 96, y0 + 104), 52, fill=(255, 255, 255, 255))
+            d.text((im.width / 2, y0 + 52), t, font=f, fill=(106, 76, 200), anchor="mm")
+        im.save(p)
         paths.append(p)
     return paths
 
