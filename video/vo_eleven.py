@@ -12,7 +12,7 @@ SETTINGS = {"stability": 0.4, "similarity_boost": 0.8, "style": 0.3, "use_speake
 
 def _post(body, path):
     req = urllib.request.Request(
-        f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}?output_format=mp3_44100_192",
+        f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}?output_format=mp3_44100_128",
         data=json.dumps(body).encode(),
         headers={"xi-api-key": KEY, "Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=120) as r, open(path, "wb") as f:
