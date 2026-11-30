@@ -139,6 +139,7 @@ def _job(a):
 if __name__ == "__main__":
     from multiprocessing import Pool
     vids = sys.argv[1:] or list(VIDEOS)
+    os.makedirs(f"{BRAND}/out", exist_ok=True)
     jobs = [(v, i) for v in vids for i in range(len(VIDEOS[v]))]
     with Pool(6) as p: p.map(_job, jobs)
     for v in vids:
