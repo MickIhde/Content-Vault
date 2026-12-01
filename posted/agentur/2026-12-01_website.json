@@ -1,0 +1,6 @@
+{
+  "status": "failed",
+  "attempts": 3,
+  "error": "01.jpg: Seitenverhaeltnis 1080x1440 ausserhalb 4:5 bis 1.91:1; 02.jpg: Seitenverhaeltnis 1080x1440 ausserhalb 4:5 bis 1.91:1; 03.jpg: Seitenverhaeltnis 1080x1440 ausserhalb 4:5 bis 1.91:1; 04.jpg: Seitenverhaeltnis 1080x1440 ausserhalb 4:5 bis 1.91:1; 05.jpg: Seitenverhaeltnis 1080x1440 ausserhalb 4:5 bis 1.91:1; 06.jpg: Seitenverhaeltnis 1080x1440 ausserhalb 4:5 bis 1.91:1; 07.jpg: Seitenverhaeltnis 1080x1440 ausserhalb 4:5 bis 1.91:1",
+  "updated": "2026-12-01T08:01:26Z"
+}
