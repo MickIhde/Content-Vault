@@ -359,3 +359,15 @@ Slide 5: Ein Fix. Alle Projekte. | Wird die Liste angepasst, kommt sie per Core 
 Slide 6: Pro Kunde erweitern. | Eine Karte oder ein Video braucht eine Ausnahme in der Content-Security-Policy. Die steht in der Projekt-Config.
 Slide 7: Agency in a Box. | Die Lösung für Freelancer und Agenturen. Kommentiere „BOX“.
 CTA: Kommentiere „BOX“.
+
+## 2026-12-01 – Website (v3, Veröffentlichung 2026-12-02 09:00)
+Winkel: Ding als Hauptfigur (das PDF: Speisekarte, Kursplan, Preisliste; Gastro/Musikschule) | Einstieg: hook-Frage | Foto: 0, Vollbild (CTA: 2) | first: light
+Slide 1: [hook] Wer öffnet noch ein PDF? | Speisekarte, Kursplan, Preisliste. Oft nur als Datei verlinkt.
+Slide 2: [text] Am Handy wird das PDF klein. | Zoom-Modus statt kurzer Blick. Jede Änderung: neue Datei, neu hochladen.
+Slide 3: [split] Zwei Wege, eine Karte. | PDF: Zoomen, neu hochladen, alte Versionen kursieren vs. eigene Seite: passt aufs Handy, im CMS ändern, immer aktuell.
+Slide 4: [selftest] 3 Fragen an eure Downloads. | Nur als PDF online? Neue Datei pro Änderung? Ältere Version unter altem Link? Ein Ja reicht.
+Slide 5: [text] Neues Gericht. Kein neues PDF. | Mit einem CMS Karte, Kurse oder Preise direkt auf der Seite ändern, ohne Webmaster.
+Slide 6: [photo] Ich baue Seiten statt Downloads. | Badge Kostenloser Check.
+Slide 7: [cta] Was steckt bei euch im PDF? | Ich prüfe eure Seite kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-01_story, live 13:21): Morgen neu. | Steht bei euch noch etwas nur als PDF online?
