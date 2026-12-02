@@ -371,3 +371,15 @@ Slide 6: [photo] Ich baue Seiten statt Downloads. | Badge Kostenloser Check.
 Slide 7: [cta] Was steckt bei euch im PDF? | Ich prüfe eure Seite kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-01_story, live 13:21): Morgen neu. | Steht bei euch noch etwas nur als PDF online?
+
+## 2026-12-02 – Website (v3, Veröffentlichung 2026-12-03 09:00)
+Winkel: Ding als Hauptfigur (Jahreszahl im Footer; Tischlerei, Verein, Praxis) | Einstieg: hook-Aussage | Foto: 0, Vollbild | first: dark
+Slide 1: [hook] © 2019. Sieht man. | Das Jahr im Footer verrät, wann zuletzt jemand auf die Seite geschaut hat.
+Slide 2: [text] Ganz unten. Ganz ehrlich. | Im Footer steht oft eine Jahreszahl, sie sagt Besuchern, wie aktuell ein Betrieb ist.
+Slide 3: [check] Auszug aus einem Check. | Beispiel Tischlerei: Kontakt ok, Footer © 2019, letzter Eintrag 2020.
+Slide 4: [selftest] Welches Jahr steht bei euch? | Jahreszahl im Footer? Letzter Beitrag? Zeiten und Ansprechpartner aktuell?
+Slide 5: [split] Zwei Eindrücke. | Footer 2019 (wirkt verlassen) vs. gepflegte Seite (wirkt lebendig).
+Slide 6: [photo] Ich baue Seiten, die mitwachsen. | Badge Kostenloser Check.
+Slide 7: [cta] Welches Jahr steht bei euch? | Ich prüfe es kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-02_story, live 18:0x): Morgen neu. | Steht bei euch noch ein altes Jahr im Footer?
