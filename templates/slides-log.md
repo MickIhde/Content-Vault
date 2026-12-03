@@ -383,3 +383,15 @@ Slide 6: [photo] Ich baue Seiten, die mitwachsen. | Badge Kostenloser Check.
 Slide 7: [cta] Welches Jahr steht bei euch? | Ich prüfe es kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-02_story, live 18:0x): Morgen neu. | Steht bei euch noch ein altes Jahr im Footer?
+
+## 2026-12-03 – Website (v3, Veröffentlichung 2026-12-04 09:00)
+Winkel: Mythos/typischer Satz (Empfehlung bringt den Namen, die Seite entscheidet; Handwerk) | Einstieg: quote | Foto: 0, card (Check-Avatar: 1) | first: light
+Slide 1: [quote] Wir leben von Empfehlungen. | Ein Satz, den man im Handwerk oft hört.
+Slide 2: [text] Empfohlen. Noch nicht gebucht. | Empfehlung bringt den Namen, die Seite entscheidet über den Anruf.
+Slide 3: [stack] Der Weg zum Anruf. | Empfehlung, Eure Seite (Leistung, Region, Telefon), Anruf.
+Slide 4: [selftest] Trägt eure Seite die Empfehlung? | Startseite sagt was und wo? Telefonnummer schnell zu finden? Würdet ihr die Seite weiterschicken?
+Slide 5: [check] So sieht mein Check aus. | Beispielbetrieb: Leistungen ok, Einzugsgebiet fehlt, Telefon nur im Impressum, keine Projektfotos.
+Slide 6: [photo] Ich prüfe, ob eure Seite eine Empfehlung hält. | Badge Kostenloser Check.
+Slide 7: [cta] Hält eure Seite, was man sagt? | Ich prüfe sie kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-03_story, live ca. 08:55): Morgen neu. | Kommen Kunden über Empfehlung oder Google?
