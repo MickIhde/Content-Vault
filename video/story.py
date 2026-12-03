@@ -13,10 +13,12 @@ STORIES = {
                 ["Morgen,", "9 Uhr:", "Ohne Tabelle."], "Neues Video auf unserem Kanal"),
     "termin": (["Donnerstag?", "Geht nicht.", "Freitag?", "Auch nicht."], [WHITE, RED2, WHITE, RED2], "Wann passt es eigentlich allen?",
                ["Morgen,", "9 Uhr:", "Der Termin für alle."], "Neues Video auf unserem Kanal"),
+    "warteliste": (["Einer sagt ab.", "Der Platz bleibt", "leer."], [WHITE, WHITE, RED2], "Und keiner merkt es.",
+                   ["Morgen,", "9 Uhr:", "Nie wieder leere Plätze."], "Neues Video auf unserem Kanal"),
 }
 
 # Welche App-Szene zum Thema passt
-FEATURE = {"chat": "f1", "stunden": "f4", "termin": "f2"}
+FEATURE = {"chat": "f1", "stunden": "f4", "termin": "f2", "warteliste": "f3"}
 # Weg zum Ausprobieren (gleich fuer alle Themen)
 START = [("Verein anlegen", "Name eintragen, fertig"), ("Link teilen", "Mitglieder treten mit dem Handy bei"), ("Erstes Treffen planen", "Zusagen mit einem Tipp")]
 
@@ -25,6 +27,7 @@ TIPPS = {
     "chat": (["3 Tipps gegen", "Chat-Chaos."], [("Frist setzen", "Zusage bis 18 Uhr am Vortag"), ("Eine Nachricht pro Termin", "alles andere geht unter"), ("Einer führt die Liste", "sonst zählt keiner richtig")]),
     "stunden": (["3 Tipps für faire", "Arbeitsstunden."], [("Ziel früh festlegen", "vor der Saison, nicht danach"), ("Zeitnah eintragen", "nicht erst im Herbst erinnern"), ("Ersatz klar regeln", "Gebühr per Beschluss, nicht per Zuruf")]),
     "termin": (["3 Tipps für den", "richtigen Termin."], [("Zwei bis drei Vorschläge", "mehr Optionen, weniger Rücklauf"), ("Antwortfrist nennen", "ohne Frist antwortet keiner"), ("Ferien vorher abfragen", "bevor du einen Tag wählst")]),
+    "warteliste": (["3 Tipps für", "volle Plätze."], [("Plätze klar begrenzen", "dann gibt es keine Diskussion"), ("Absagefrist nennen", "damit Nachrücker planen können"), ("Warteliste offen zeigen", "so bleibt es fair")]),
 }
 
 def render(topic, outdir=None):

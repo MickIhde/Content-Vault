@@ -123,6 +123,12 @@ VIDEOS = {
   make_points(["Wissen, wann", "Leute Zeit", "haben."], [("Mitglieder tragen ein", "wann sie meistens frei sind"), ("Abwesenheiten melden", "zum Beispiel Weihnachtsferien"), ("Du siehst es vor der Terminwahl", "statt danach zu raten")], None, ACC, 6.5),
   make_points(["Ein Kalender", "für alles."], [("Dein eigener Plan", "oder alles aus deinen Gruppen"), ("Mit deinem Kalender synchron", "Termine immer dabei")], None, LIGHT, 5.0),
   reuse("proof", 3.0), reuse("cta", 4.0)],
+ "warteliste": [
+  make_hook(["Einer sagt ab.", "Der Platz bleibt", "leer."], [WHITE, WHITE, RED2], "Und keiner merkt es.", 4.6),
+  reuse("slam", 1.0), reuse("logo", 3.0), reuse("f3", 3.5),
+  make_points(["Der Nächste", "rückt nach."], [("Plätze begrenzen", "zum Beispiel 12 pro Training"), ("Absage? Warteliste rückt nach", "automatisch, ohne Nachfragen"), ("Du siehst alles live", "wer drin ist und wer wartet")], None, ACC, 6.5),
+  make_steps(["So einfach", "geht das."], [("Plätze festlegen", "pro Treffen oder Training"), ("Mitglieder sagen zu", "mit einem Tipp"), ("Jemand sagt ab?", "Der Nächste rückt automatisch nach")], LIGHT, 7.0),
+  reuse("proof", 3.0), reuse("cta", 4.0)],
 }
 
 def _job(a):
