@@ -406,4 +406,4 @@ Slide 5: [split] Zwei Nachtschichten. | Seite schläft (Zeiten vom Vorjahr, nur 
 Slide 6: [photo] Ich baue Seiten mit Nachtschicht. | Badge Kostenloser Check.
 Slide 7: [cta] Arbeitet eure Seite nachts? | Ich prüfe sie kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
-Story: nicht eingereicht (nur Post freigegeben).
+Story (2026-12-04_story, 12:00): Wer hat [[Nachtschicht]]? | Verliert eure Seite nachts Kunden still und leise?
