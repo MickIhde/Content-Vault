@@ -2,12 +2,12 @@
  {
   "start": 0.3,
   "window": 4.1,
-  "text": "Zweihundert Nachrichten! Und keiner weiß, wer kommt?"
+  "text": "Mal sehen? Das ist keine Zusage!"
  },
  {
   "start": 4.75,
   "window": 1.0,
-  "text": "Schluss damit!"
+  "text": "Kennst du!"
  },
  {
   "start": 5.9,
@@ -17,17 +17,17 @@
  {
   "start": 8.85,
   "window": 3.2,
-  "text": "Zusagen? Absagen? Ein Tipp, fertig!"
+  "text": "Ja oder Nein? Ein Tipp, fertig!"
  },
  {
   "start": 13.0,
   "window": 5.4,
-  "text": "Du siehst live, wer dabei ist, und wer noch nicht geantwortet hat."
+  "text": "Du siehst live, wer kommt, und wer noch schweigt."
  },
  {
   "start": 18.85,
   "window": 3.2,
-  "text": "Sagt jemand ab, rückt der Nächste automatisch nach!"
+  "text": "Sagt jemand ab, rückt der Nächste nach!"
  },
  {
   "start": 23.05,

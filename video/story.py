@@ -7,8 +7,8 @@ BRAND = os.environ.get("BRAND_DIR", os.path.dirname(os.path.abspath(__file__)))
 
 # pro Thema: (Hook-Zeilen, Hook-Farben, Hook-Sub, Teaser-Zeilen, Teaser-Sub)
 STORIES = {
-    "chat": (["200 Nachrichten.", "Und keiner weiß,", "wer kommt."], [WHITE, WHITE, RED2], "Kennst du das aus deinem Verein?",
-             ["Morgen,", "9 Uhr:", "Die Lösung."], "Neues Video auf unserem Kanal"),
+    "chat": (["„Mal sehen“", "ist keine", "Zusage."], [WHITE, WHITE, RED2], "Dein Verein rät jede Woche neu.",
+             ["Morgen,", "9 Uhr:", "Ja oder Nein."], "Neues Video auf unserem Kanal"),
     "stunden": (["Die Excel-Tabelle", "für Arbeitsstunden", "ist wieder", "veraltet."], [WHITE, WHITE, WHITE, RED2], "Es geht auch ohne.",
                 ["Morgen,", "9 Uhr:", "Ohne Tabelle."], "Neues Video auf unserem Kanal"),
     "termin": (["Donnerstag?", "Geht nicht.", "Freitag?", "Auch nicht."], [WHITE, RED2, WHITE, RED2], "Wann passt es eigentlich allen?",
