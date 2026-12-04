@@ -395,3 +395,15 @@ Slide 6: [photo] Ich prüfe, ob eure Seite eine Empfehlung hält. | Badge Kosten
 Slide 7: [cta] Hält eure Seite, was man sagt? | Ich prüfe sie kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-03_story, live ca. 08:55): Morgen neu. | Kommen Kunden über Empfehlung oder Google?
+
+## 2026-12-04 – Website (v3, Veröffentlichung 2026-12-05 09:00)
+Winkel: Perspektivwechsel (die Seite als Nachtschicht; Salon, Werkstatt, Praxis) | Einstieg: hook-Aussage | Foto: 0, Vollbild | first: dark
+Slide 1: [hook] Eure Seite hat Nachtschicht. | Wenn der Laden zu ist, arbeitet sie weiter. Oder schickt Leute weg.
+Slide 2: [text] Der Laden ist zu. Die Seite nicht. | Abends sieht man in Ruhe nach, die Seite ist das einzige Teammitglied, das noch da ist.
+Slide 3: [notif] Und morgens liegt Post da. | Beispiel: drei erfundene nächtliche Anfragen über die Website.
+Slide 4: [selftest] 3 Fragen an die Nachtschicht. | Zeiten und Nummer um 23 Uhr? Anfrage ohne Anruf? Leistung dort, wo man sie sucht?
+Slide 5: [split] Zwei Nachtschichten. | Seite schläft (Zeiten vom Vorjahr, nur Telefon) vs. Seite wacht (Zeiten stimmen, Anfrage jederzeit).
+Slide 6: [photo] Ich baue Seiten mit Nachtschicht. | Badge Kostenloser Check.
+Slide 7: [cta] Arbeitet eure Seite nachts? | Ich prüfe sie kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story: nicht eingereicht (nur Post freigegeben).
