@@ -407,3 +407,15 @@ Slide 6: [photo] Ich baue Seiten mit Nachtschicht. | Badge Kostenloser Check.
 Slide 7: [cta] Arbeitet eure Seite nachts? | Ich prüfe sie kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-04_story, 12:00): Wer hat [[Nachtschicht]]? | Verliert eure Seite nachts Kunden still und leise?
+
+## 2026-12-05 – Website (v3, Veröffentlichung 2026-12-06 09:00)
+Winkel: Perspektivwechsel/Saison (Öffnungszeiten zwischen den Jahren; Café, Handwerk, Praxis) | Einstieg: hook-Frage | Foto: 0, card (Check-Avatar: 1) | first: light
+Slide 1: [hook] Offen zwischen den Jahren? | Eure Seite verrät es. Oder schweigt.
+Slide 2: [text] Ihr wisst es. Die Seite nicht. | Im Betrieb ist es geklärt, auf der Seite steht noch der Sommer.
+Slide 3: [split] Zwei Seiten, ein Montag. | Seite schweigt (Zeiten vom Sommer, kein Hinweis) vs. Seite sagt's (Hinweis, Zeiten, Rückkehr-Datum).
+Slide 4: [selftest] 3 Fragen vor Weihnachten. | Hinweis zu Feiertagen fehlt? Rückkehr unklar? Alter Hinweis online?
+Slide 5: [check] So sieht mein Check aus. | Beispiel-Café: Zeiten ok, Feiertage kein Hinweis, Betriebsferien ohne Jahr, Telefon ok.
+Slide 6: [photo] Ich prüfe, was eure Seite sagt. | Badge Kostenloser Check.
+Slide 7: [cta] Was sagt eure Seite zu Weihnachten? | Ich prüfe sie kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-05_story, 12:41): Wann ist [[zu?]] | Steht eure Weihnachtspause schon [[online]]?
