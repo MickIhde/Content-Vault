@@ -9,8 +9,8 @@ BRAND = os.environ.get("BRAND_DIR", os.path.dirname(os.path.abspath(__file__)))
 STORIES = {
     "chat": (["„Mal sehen“", "ist keine", "Zusage."], [WHITE, WHITE, RED2], "Dein Verein rät jede Woche neu.",
              ["Morgen,", "9 Uhr:", "Ja oder Nein."], "Neues Video auf unserem Kanal"),
-    "stunden": (["Die Excel-Tabelle", "für Arbeitsstunden", "ist wieder", "veraltet."], [WHITE, WHITE, WHITE, RED2], "Es geht auch ohne.",
-                ["Morgen,", "9 Uhr:", "Ohne Tabelle."], "Neues Video auf unserem Kanal"),
+    "stunden": (["Oktober.", "Wer hat noch", "keine Stunden", "geleistet?"], [WHITE, WHITE, WHITE, RED2], "Keiner weiß es genau.",
+                ["Morgen,", "9 Uhr:", "Stunden ohne Zettel."], "Neues Video auf unserem Kanal"),
     "termin": (["Donnerstag?", "Geht nicht.", "Freitag?", "Auch nicht."], [WHITE, RED2, WHITE, RED2], "Wann passt es eigentlich allen?",
                ["Morgen,", "9 Uhr:", "Der Termin für alle."], "Neues Video auf unserem Kanal"),
     "warteliste": (["Einer sagt ab.", "Der Platz bleibt", "leer."], [WHITE, WHITE, RED2], "Und keiner merkt es.",
