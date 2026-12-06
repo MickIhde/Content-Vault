@@ -419,3 +419,15 @@ Slide 6: [photo] Ich prüfe, was eure Seite sagt. | Badge Kostenloser Check.
 Slide 7: [cta] Was sagt eure Seite zu Weihnachten? | Ich prüfe sie kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-05_story, 12:41): Wann ist [[zu?]] | Steht eure Weihnachtspause schon [[online]]?
+
+## 2026-12-06 – Website (v3, Veröffentlichung 2026-12-07 09:00)
+Winkel: Mythos/typischer Satz + Vergleich (Bäckerei ist nie fertig; Seite stehen geblieben; Verein, Betrieb) | Einstieg: quote | Foto: 0, Vollbild (neutrales Bild) | first: dark
+Slide 1: [quote] Unsere Seite ist doch fertig. | Ein Satz, der selten stimmt.
+Slide 2: [text] Eine Bäckerei ist auch nie fertig. | Eine Seite, die nie angefasst wird, ist nicht fertig, sondern stehen geblieben.
+Slide 3: [split] Fertig oder lebendig? | Fertig gebaut (Termine vom Vorjahr, Team fehlt, keiner zuständig) vs. Gepflegt.
+Slide 4: [selftest] Wie fertig ist eure Seite? | Zuletzt geändert? Etwas Veraltetes drauf? Wer darf ändern?
+Slide 5: [stack] Was nach dem Launch passiert. | Tag 1 online, nach Monaten Termin veraltet, nach Jahren traut sich keiner ran (Beispielverlauf).
+Slide 6: [photo] Ich baue Seiten, die weiterleben. | Badge Kostenloser Check.
+Slide 7: [cta] Wie fertig ist eure Seite? | Ich prüfe sie kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-06_story, 12:00): Wer sagt [[fertig?]] | Ist eure Seite wirklich fertig? Oder nur still? (Ja/Nein per DM)
