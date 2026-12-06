@@ -118,9 +118,9 @@ VIDEOS = {
   make_points(["Das spart", "dir Nerven."], [("Keine Tabelle mehr pflegen", "alles an einem Ort"), ("Jeder sieht seinen Stand", "ohne beim Vorstand nachzufragen"), ("Klare Freigabe", "nichts geht unter")], None, LIGHT, 5.5),
   reuse("proof", 3.0), reuse("cta", 4.0)],
  "termin": [
-  make_hook(["Donnerstag?", "Geht nicht.", "Freitag?", "Auch nicht."], [WHITE, RED2, WHITE, RED2], "Wann passt es eigentlich allen?", 4.8),
+  make_hook(["Weihnachten.", "Wer ist da?", "Wer fehlt?", "Rate mal."], [WHITE, WHITE, WHITE, RED2], "Du merkst es vor der leeren Halle.", 4.8),
   reuse("slam", 1.0), reuse("logo", 3.0), reuse("f2", 3.5),
-  make_points(["Wissen, wann", "Leute Zeit", "haben."], [("Mitglieder tragen ein", "wann sie meistens frei sind"), ("Abwesenheiten melden", "zum Beispiel Weihnachtsferien"), ("Du siehst es vor der Terminwahl", "statt danach zu raten")], None, ACC, 6.5),
+    make_points(["Erst melden,", "dann planen."], [("Mitglieder melden Abwesenheiten", "zum Beispiel Weihnachtsferien"), ("Sie tragen ein, wann sie frei sind", "bevor du den Termin wählst"), ("Du siehst es vor der Terminwahl", "statt vor der leeren Halle")], None, ACC, 6.5),
   make_points(["Ein Kalender", "für alles."], [("Dein eigener Plan", "oder alles aus deinen Gruppen"), ("Mit deinem Kalender synchron", "Termine immer dabei")], None, LIGHT, 5.0),
   reuse("proof", 3.0), reuse("cta", 4.0)],
  "warteliste": [

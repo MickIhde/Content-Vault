@@ -2,12 +2,12 @@
  {
   "start": 0.3,
   "window": 3.2,
-  "text": "Donnerstag? Geht nicht! Freitag? Auch nicht!"
+  "text": "Weihnachten! Wer ist da? Wer fehlt? Rate mal!"
  },
  {
   "start": 3.55,
   "window": 1.2,
-  "text": "Wann passt es?!"
+  "text": "Frag nicht rum!"
  },
  {
   "start": 4.95,
@@ -17,12 +17,12 @@
  {
   "start": 6.0,
   "window": 2.7,
-  "text": "Safeslot findet den Termin für alle."
+  "text": "Safeslot zeigt dir vorher, wer kann."
  },
  {
   "start": 9.0,
   "window": 3.2,
-  "text": "Alle tragen ein, wann sie können. Du siehst es sofort."
+  "text": "Alle melden ihre Ferien. Du siehst es sofort."
  },
  {
   "start": 12.9,

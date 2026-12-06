@@ -11,8 +11,8 @@ STORIES = {
              ["Morgen,", "9 Uhr:", "Ja oder Nein."], "Neues Video auf unserem Kanal"),
     "stunden": (["Oktober.", "Wer hat noch", "keine Stunden", "geleistet?"], [WHITE, WHITE, WHITE, RED2], "Keiner weiß es genau.",
                 ["Morgen,", "9 Uhr:", "Stunden ohne Zettel."], "Neues Video auf unserem Kanal"),
-    "termin": (["Donnerstag?", "Geht nicht.", "Freitag?", "Auch nicht."], [WHITE, RED2, WHITE, RED2], "Wann passt es eigentlich allen?",
-               ["Morgen,", "9 Uhr:", "Der Termin für alle."], "Neues Video auf unserem Kanal"),
+    "termin": (["Weihnachten.", "Wer ist da?", "Wer fehlt?", "Rate mal."], [WHITE, WHITE, WHITE, RED2], "Du merkst es vor der leeren Halle.",
+               ["Morgen,", "9 Uhr:", "Ferien ohne Rätselraten."], "Neues Video auf unserem Kanal"),
     "warteliste": (["Einer sagt ab.", "Der Platz bleibt", "leer."], [WHITE, WHITE, RED2], "Und keiner merkt es.",
                    ["Morgen,", "9 Uhr:", "Nie wieder leere Plätze."], "Neues Video auf unserem Kanal"),
 }
