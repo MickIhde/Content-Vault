@@ -13,8 +13,8 @@ STORIES = {
                 ["Morgen,", "9 Uhr:", "Stunden ohne Zettel."], "Neues Video auf unserem Kanal"),
     "termin": (["Weihnachten.", "Wer ist da?", "Wer fehlt?", "Rate mal."], [WHITE, WHITE, WHITE, RED2], "Du merkst es vor der leeren Halle.",
                ["Morgen,", "9 Uhr:", "Ferien ohne Rätselraten."], "Neues Video auf unserem Kanal"),
-    "warteliste": (["Einer sagt ab.", "Der Platz bleibt", "leer."], [WHITE, WHITE, RED2], "Und keiner merkt es.",
-                   ["Morgen,", "9 Uhr:", "Nie wieder leere Plätze."], "Neues Video auf unserem Kanal"),
+    "warteliste": (["Platz frei.", "Wer kriegt ihn?", "Der Lauteste?"], [WHITE, WHITE, RED2], "Bitte nicht.",
+                   ["Morgen,", "9 Uhr:", "Fair nachrücken."], "Neues Video auf unserem Kanal"),
 }
 
 # Welche App-Szene zum Thema passt
