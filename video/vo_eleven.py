@@ -50,8 +50,8 @@ def main(topic):
         labels.append(f"[v{i}]")
     mus = os.path.join(OUT, f"audio_x6_{topic}.wav")
     n = len(lines)
-    graph = ";".join(filt) + f";{''.join(labels)}amix=inputs={n}:normalize=0[vo];[vo]asplit[vo1][vo2];" \
-        f"[{n}:a][vo1]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=250[duck];[duck][vo2]amix=inputs=2:normalize=0[m]"
+    graph = ";".join(filt) + f";{''.join(labels)}amix=inputs={n}:normalize=0[vo];[vo]apad,asplit[vo1][vo2];" \
+        f"[{n}:a][vo1]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=250[duck];[duck][vo2]amix=inputs=2:duration=first:normalize=0[m]"
     mix = os.path.join(OUT, f"audio_vo_{topic}.wav")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-i", mus, "-filter_complex", graph, "-map", "[m]", "-ar", "44100", mix], check=True)
     video = os.path.join(OUT, f"x_{topic}_all.mp4")
