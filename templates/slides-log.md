@@ -431,3 +431,15 @@ Slide 6: [photo] Ich baue Seiten, die weiterleben. | Badge Kostenloser Check.
 Slide 7: [cta] Wie fertig ist eure Seite? | Ich prüfe sie kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-06_story, 12:00): Wer sagt [[fertig?]] | Ist eure Seite wirklich fertig? Oder nur still? (Ja/Nein per DM)
+
+## 2026-12-07 – Website (v3, Veröffentlichung 2026-12-08 09:00)
+Winkel: Ding als Hauptfigur + Vergleich Gastro (Kontaktformular bestätigt, Nachricht kommt nicht an; Fahrschule) | Einstieg: hook-Aussage | Foto: 0, card (Check- und CTA-Avatar: 1) | first: light
+Slide 1: [hook] „Danke!“ Und dann kommt nichts. | Das Kontaktformular kann höflich sein und trotzdem alles verschlucken.
+Slide 2: [text] Wie ein Kellner, der nur nickt. | Bestätigung erscheint, die Nachricht kommt nie an.
+Slide 3: [stack] Wo Anfragen hängen bleiben. | Altes Postfach, Spam-Ordner, defekter Versand, bei euch (Beispiele).
+Slide 4: [selftest] Wisst ihr, wo eure Post landet? | An welche Adresse? Wer schaut rein? Wann kam zuletzt etwas an?
+Slide 5: [check] So sieht mein Check aus. | Beispiel-Fahrschule: Formular ok, Bestätigung ok, Empfänger alte Adresse, Zustellung kommt nicht an.
+Slide 6: [photo] Ein „Danke“ allein reicht mir nicht. | Badge Kostenloser Check.
+Slide 7: [cta] Kommt bei euch alles an? | Ich schaue mir eure Seite kostenlos an. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-07_story, 12:00): Gesendet. [[Echt?]] | Letzte Anfrage: diese Woche oder keine Ahnung?
