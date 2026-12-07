@@ -50,14 +50,16 @@ def main(topic):
         labels.append(f"[v{i}]")
     mus = os.path.join(OUT, f"audio_x6_{topic}.wav")
     n = len(lines)
-    graph = ";".join(filt) + f";{''.join(labels)}amix=inputs={n}:normalize=0[vo];[vo]apad,asplit[vo1][vo2];" \
-        f"[{n}:a][vo1]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=250[duck];[duck][vo2]amix=inputs=2:duration=first:normalize=0[m]"
+    video = os.path.join(OUT, f"x_{topic}_all.mp4")
+    total = dur(video)
+    pad = total + 1.5   # Puffer, damit kein Filter das Ende abschneidet
+    graph = ";".join(filt) + f";{''.join(labels)}amix=inputs={n}:normalize=0[vo];[vo]apad=whole_dur={pad:.3f},asplit[vo1][vo2];" \
+        f"[{n}:a]apad=whole_dur={pad:.3f}[mus];[mus][vo1]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=250[duck];[duck][vo2]amix=inputs=2:duration=first:normalize=0,atrim=0:{total:.3f}[m]"
     mix = os.path.join(OUT, f"audio_vo_{topic}.wav")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-i", mus, "-filter_complex", graph, "-map", "[m]", "-ar", "44100", mix], check=True)
-    video = os.path.join(OUT, f"x_{topic}_all.mp4")
     final = os.path.join(OUT, f"safeslot-erklaer-{topic}-vo-9x16.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", mix, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
-                    "-af", "loudnorm=I=-16:TP=-1.5:LRA=9", "-c:a", "aac", "-b:a", "256k", "-shortest", final], check=True)
+                    "-af", "loudnorm=I=-16:TP=-1.5:LRA=9,apad", "-c:a", "aac", "-b:a", "256k", "-t", f"{total:.3f}", final], check=True)
     print(final)
 
 if __name__ == "__main__":
