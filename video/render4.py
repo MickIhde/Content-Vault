@@ -134,7 +134,7 @@ VIDEOS = {
   reuse("slam", 1.0), reuse("logo", 3.0), reuse("f5", 4.0),
   make_points(["Dein Gast", "braucht fast", "nichts."], [("Kein Konto", "Link öffnen, Namen eintippen"), ("Keine App", "läuft direkt im Handy-Browser"), ("Platz zählt sofort", "Gäste belegen Plätze wie Mitglieder")], None, ACC, 5.5),
   make_steps(["Und du?", "Teilst einen Link."], [("Treffen anlegen", "zum Beispiel Probetraining"), ("Link teilen", "in den Chat, an die Eltern"), ("Gäste sehen", "wer ohne Konto zugesagt hat")], LIGHT, 6.0),
-  reuse("proof", 3.0), reuse("cta", 4.0)],
+  reuse("proof", 5.2), reuse("cta", 4.0)],
 }
 
 def _job(a):
