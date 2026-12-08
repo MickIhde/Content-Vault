@@ -15,12 +15,17 @@ STORIES = {
                ["Morgen,", "9 Uhr:", "Ferien ohne Rätselraten."], "Neues Video auf unserem Kanal"),
     "warteliste": (["Platz frei.", "Wer kriegt ihn?", "Der Lauteste?"], [WHITE, WHITE, RED2], "Bitte nicht.",
                    ["Morgen,", "9 Uhr:", "Fair nachrücken."], "Neues Video auf unserem Kanal"),
+    "gast": (["Quiz:", "Wie viele", "Passwörter braucht", "ein Gast?"], [WHITE, WHITE, WHITE, RED2], "Richtig ist: keins.",
+             ["Morgen,", "9 Uhr:", "Zusagen ohne Konto."], "Neues Video auf unserem Kanal"),
 }
 
 # Welche App-Szene zum Thema passt
-FEATURE = {"chat": "f1", "stunden": "f4", "termin": "f2", "warteliste": "f3"}
+FEATURE = {"chat": "f1", "stunden": "f4", "termin": "f2", "warteliste": "f3", "gast": "f5"}
 # Weg zum Ausprobieren (gleich fuer alle Themen)
 START = [("Verein anlegen", "Name eintragen, fertig"), ("Link teilen", "Mitglieder treten mit dem Handy bei"), ("Erstes Treffen planen", "Zusagen mit einem Tipp")]
+
+# Themen mit eigenem Weg zum Ausprobieren
+START_JE = {"gast": [("Verein anlegen", "kostenlos bis 25 Mitglieder"), ("Probetraining eintragen", "Tag, Uhrzeit, Ort"), ("Link verschicken", "und selbst als Gast testen")]}
 
 # Mehrwert-Slide (aktuell nicht in der Reihe, bleibt fuer spaetere Tage): 3 Tipps, die auch ohne Safeslot funktionieren
 TIPPS = {
@@ -37,7 +42,7 @@ def render(topic, outdir=None):
     slides = [
         make_hook(hl, hc, hs, 4.0),
         reuse(FEATURE[topic], 3.5),                       # die App in Aktion
-        make_steps(["In 2 Minuten", "startklar."], START, ACC, 8.0),  # Weg zum Ausprobieren
+        make_steps(["In 2 Minuten", "startklar."], START_JE.get(topic, START), ACC, 8.0),  # Weg zum Ausprobieren
         reuse("cta", 4.0),
     ]
     paths = []

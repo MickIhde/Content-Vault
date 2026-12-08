@@ -357,7 +357,40 @@ def f4(t):
     return cv.out()
 
 
-SC = {"hook": hook, "slam": slam, "logo": logo, "f1": f1, "f2": f2, "f3": f3, "f4": f4, "proof": proof, "cta": cta}
+def f5(t):
+    cv, dark = feat(t, 0, ACC, LIGHT, ["Link auf.", "Name rein.", "Zugesagt."], "Gäste antworten ohne Konto.")
+    CY, CW, CH = 1290, 920, 660
+    ia, dy = card(cv, t, CY, CW, CH, dark)
+    y0 = CY - CH / 2 + dy
+    xl, xr = CX - 400, CX + 400
+    if ia > 0:
+        done = t >= 2.35
+        cv.text(xl, y0 + 70, "Probetraining", O("Bold", 46), INK, ia, "lm")
+        cv.text(xr, y0 + 70, "Do 18:30", O("Medium", 34), MUTED, ia, "rm")
+        cv.text(xl, y0 + 140, f"{10 if done else 9} von 12 Plätzen belegt", O("Medium", 36), GREEN if done else MUTED, ia, "lm")
+        cv.text(xl, y0 + 230, "Dein Name", O("SemiBold", 34), INK, ia, "lm")
+        cv.rr(xl, y0 + 265, xr, y0 + 375, 28, (232, 232, 232), ia)
+        name = "Anna Meyer"
+        k = int(len(name) * prog(t, 0.8, 1.7))
+        cur = "|" if (t < 1.9 and int(t * 4) % 2 == 0) else ""
+        cv.text(xl + 35, y0 + 321, name[:k] + cur, O("Medium", 42), INK, ia, "lm")
+        sw = eio(prog(t, 2.35, 2.55))
+        press = prog(t, 2.1, 2.2) * (1 - prog(t, 2.3, 2.45))
+        a = ia * (1 - sw)
+        if a > 0:
+            rrc(cv, CX - 205, y0 + 500, 390, 110, 28, mix(ACC, (20, 10, 60), 0.3 * press), a, 1 - 0.05 * press)
+            tc(cv, CX - 205, y0 + 501, "Zusagen", "Outfit", "SemiBold", 38, WHITE, a)
+            rrc(cv, CX + 205, y0 + 500, 390, 110, 28, GREY, a)
+            tc(cv, CX + 205, y0 + 501, "Absagen", "Outfit", "SemiBold", 38, INK, a)
+        if sw > 0:
+            rrc(cv, CX, y0 + 500, 800, 120, 32, GREEN_CHIP[0], ia * sw)
+            tc(cv, CX, y0 + 501, "Anna Meyer, du kommst. Danke!", "Outfit", "SemiBold", 40, GREEN, ia * sw)
+        cv.text(xl, y0 + 610, "Du brauchst kein Konto.", O("Regular", 32), (120, 120, 120), ia, "lm")
+        burst(cv, CX, y0 + 500, t, 2.45, 18, 130, 420, [GREEN, ACC, LILAC], 0.8, 13)
+    return cv.out()
+
+
+SC = {"hook": hook, "slam": slam, "logo": logo, "f1": f1, "f2": f2, "f3": f3, "f4": f4, "f5": f5, "proof": proof, "cta": cta}
 
 
 def render(name):

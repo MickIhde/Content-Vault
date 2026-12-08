@@ -129,6 +129,12 @@ VIDEOS = {
   make_points(["Nicht der", "Lauteste.", "Der Nächste."], [("Training ist voll?", "Rein in die Warteliste"), ("Jemand sagt ab?", "Wer dran ist, rückt automatisch nach"), ("Keine Anrufrunde", "keiner muss herumfragen")], None, ACC, 6.5),
   make_steps(["Auch für Doppel", "und Fahrgemeinschaft."], [("Plätze begrenzen", "Doppel-Slot oder Sitz im Auto"), ("Mitglieder sagen zu", "mit einem Tipp"), ("Absage?", "Der Nächste rückt nach")], LIGHT, 7.0),
   reuse("proof", 3.0), reuse("cta", 4.0)],
+ "gast": [
+  make_hook(["Probetraining.", "Erst Konto", "anlegen?", "Vergiss es."], [WHITE, WHITE, WHITE, RED2], "So kommt keiner wieder.", 4.8),
+  reuse("slam", 1.0), reuse("logo", 3.0), reuse("f5", 4.0),
+  make_points(["Dein Gast", "braucht fast", "nichts."], [("Kein Konto", "Link öffnen, Namen eintippen"), ("Keine App", "läuft direkt im Handy-Browser"), ("Platz zählt sofort", "Gäste belegen Plätze wie Mitglieder")], None, ACC, 5.5),
+  make_steps(["Und du?", "Teilst einen Link."], [("Treffen anlegen", "zum Beispiel Probetraining"), ("Link teilen", "in den Chat, an die Eltern"), ("Gäste sehen", "wer ohne Konto zugesagt hat")], LIGHT, 6.0),
+  reuse("proof", 3.0), reuse("cta", 4.0)],
 }
 
 def _job(a):
