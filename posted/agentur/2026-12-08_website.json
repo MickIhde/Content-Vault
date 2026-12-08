@@ -1,6 +1,11 @@
 {
-  "attempts": 1,
-  "status": "failed",
-  "error": "API POST media: 400 Only photo or video can be accepted as media type. (code 9004)",
-  "updated": "2026-12-08T08:01:32Z"
+  "attempts": 2,
+  "status": "posted",
+  "error": null,
+  "updated": "2026-12-08T09:26:53Z",
+  "media_ids": [
+    "18376828366212325"
+  ],
+  "type": "carousel",
+  "publish_at": "2026-12-08T09:00:00+01:00"
 }
