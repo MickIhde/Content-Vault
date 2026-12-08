@@ -443,3 +443,14 @@ Slide 6: [photo] Ein „Danke“ allein reicht mir nicht. | Badge Kostenloser Ch
 Slide 7: [cta] Kommt bei euch alles an? | Ich schaue mir eure Seite kostenlos an. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-07_story, 12:00): Gesendet. [[Echt?]] | Letzte Anfrage: diese Woche oder keine Ahnung?
+
+## 2026-12-08 – Website (v3, Veröffentlichung 2026-12-09 09:00)
+Winkel: Mythos/typischer Satz + Vergleich Zeitung (Begrüßungssatz auf der Startseite; Schule, Verein, Betrieb) | Einstieg: quote | Foto: 0, Vollbild (CTA-Avatar: 0) | first: dark
+Slide 1: [quote] Herzlich willkommen auf unserer Seite! | Der erste Satz auf vielen Schul-, Vereins- und Firmenseiten.
+Slide 2: [text] So würde keine Zeitung titeln. | Auf Seite eins steht, was heute wichtig ist; viele Startseiten verschenken den Platz.
+Slide 3: [split] Eine Schule, zwei Titelseiten. | Begrüßung (Willkommen, Grußwort, Gebäudefoto) vs. Antwort (Infoabend, Krankmeldung, Sekretariat), Beispiel.
+Slide 4: [selftest] Was steht bei euch auf Seite eins? | Wer und wo? Nützliches ohne Scrollen? Wichtiges der Woche oben?
+Slide 5: [photo] Ich würde den Satz einfach streichen. | Badge Kostenloser Check.
+Slide 6: [cta] Begrüßt eure Seite oder hilft sie? | Ich schaue mir eure Startseite kostenlos an. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-08_story, 12:00): Herzlich [[egal.]] | Eure Startseite: Begrüßung oder Antwort?
