@@ -454,3 +454,15 @@ Slide 5: [photo] Ich würde den Satz einfach streichen. | Badge Kostenloser Chec
 Slide 6: [cta] Begrüßt eure Seite oder hilft sie? | Ich schaue mir eure Startseite kostenlos an. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-08_story, 12:00): Herzlich [[egal.]] | Eure Startseite: Begrüßung oder Antwort?
+
+## 2026-12-09 – Website (v3, Veröffentlichung 2026-12-10 09:00)
+Winkel: Ding als Hauptfigur (Domain als Mietvertrag; Verein, Betrieb) | Einstieg: hook-Frage | Foto: 0, Vollbild (Check-Avatar: 1) | first: light
+Slide 1: [hook] Wem gehört eure Domain? | Die Adresse eurer Seite. Nicht die Seite selbst.
+Slide 2: [stack] Was alles an einer Adresse hängt. | Website, E-Mail-Adressen, Gedrucktes.
+Slide 3: [text] Wie ein Mietvertrag. Wer steht drin? | Manchmal der Webdesigner von damals.
+Slide 4: [selftest] 3 Fragen. Ohne Nachschauen. | Inhaber? Verlängerungs-Mail? Wissen mehrere?
+Slide 5: [check] So sieht mein Check aus. | Beispielbetrieb: Domain-Inhaber früherer Dienstleister, Verlängerungs-Mail alte Adresse.
+Slide 6: [photo] Ich schaue nach, wem eure Seite gehört. | Badge Kostenloser Check.
+Slide 7: [cta] Wem gehört eure Adresse? | Ich prüfe eure Seite kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-09_story, 15:35): Wem gehört [[das?]] | Auf wessen Namen läuft eure Domain?
