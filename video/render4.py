@@ -105,9 +105,9 @@ def reuse(name, dur):
 RED2 = (255, 138, 128)
 VIDEOS = {
  "chat": [
-  make_hook(["„Mal sehen“", "ist keine", "Zusage."], [WHITE, WHITE, RED2], "Schluss mit der Strichliste im Chat.", 4.6),
+  make_hook(["Wer kommt?", "Steht irgendwo", "zwischen Katzenvideo", "und Geburtstagsgruß."], [WHITE, WHITE, WHITE, RED2], "Viel Glück beim Suchen.", 4.8),
   reuse("slam", 1.0), reuse("logo", 3.0), reuse("f1", 3.5),
-  make_points(["Du siehst", "sofort,", "wer wirklich kommt."], [("Live-Teilnehmerzahl", "bei jedem Training und Spiel"), ("Wer noch nicht geantwortet hat", "ohne Nachfragen im Chat"), ("Warteliste rückt automatisch nach", "sobald jemand absagt")], "Export als PDF oder CSV für den Vorstand.", ACC, 6.5),
+  make_points(["Ein Termin.", "Eine Liste.", "Kein Scrollen."], [("Live-Teilnehmerzahl", "bei jedem Training und Spiel"), ("Wer noch nicht geantwortet hat", "ohne Nachfragen im Chat"), ("Warteliste rückt automatisch nach", "sobald jemand absagt")], "Export als PDF oder CSV für den Vorstand.", ACC, 6.5),
   reuse("f3", 3.5),
   make_steps(["Statt Strichliste:", "3 Schritte."], [("Verein einrichten", "Name und Gruppen anlegen"), ("Einladungslink teilen", "Beitritt mit jedem Handy"), ("In Treffen planen", "Antworten mit einem Tipp")], ACC, 8.0),
   reuse("proof", 3.0), reuse("cta", 4.0)],
