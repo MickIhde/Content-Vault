@@ -466,3 +466,14 @@ Slide 6: [photo] Ich schaue nach, wem eure Seite gehört. | Badge Kostenloser Ch
 Slide 7: [cta] Wem gehört eure Adresse? | Ich prüfe eure Seite kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-09_story, 15:35): Wem gehört [[das?]] | Auf wessen Namen läuft eure Domain?
+
+## 2026-12-10 – Website (v3, Veröffentlichung 2026-12-11 09:00)
+Winkel: eigene Arbeitsweise + Vergleich Wegweiser (überladenes Menü, Rotstift vor dem Neubau; Physiopraxis) | Einstieg: hook-Aussage | Foto: 0, card (CTA-Avatar: 2) | first: dark
+Slide 1: [hook] Erst mal die Hälfte weg. | Bevor ich eine Seite neu baue, kommt der Rotstift. Zuerst ins Menü.
+Slide 2: [text] Ein Schild mit elf Pfeilen. | So sieht für mich ein volles Menü aus; den eigenen Weg findet keiner schneller.
+Slide 3: [split] Eine Praxis, zwei Menüs. | Vorher 11 Punkte (Start, Aktuelles, Über uns, Philosophie, Team ...) vs. Nachher Leistungen, Termin, Kontakt & Anfahrt (Beispiel Physiopraxis).
+Slide 4: [photo] Ich streiche, bevor ich baue. | Badge Kostenloser Check.
+Slide 5: [selftest] Wie voll ist euer Menü? | Mehr Punkte als auf einen Blick? Punkt, bei dem ihr nicht wisst, was drinsteht? Termin/Kontakt unter „Über uns“?
+Slide 6: [cta] Was würde ich bei euch streichen? | Ich schaue mir euer Menü und eure Seite kostenlos an. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-10_story, 12:00): Weniger [[Menü.]] | Euer Menü: aufgeräumt oder Abstellkammer? (A/B per DM)
