@@ -112,10 +112,10 @@ VIDEOS = {
   make_steps(["Statt Strichliste:", "3 Schritte."], [("Verein einrichten", "Name und Gruppen anlegen"), ("Einladungslink teilen", "Beitritt mit jedem Handy"), ("In Treffen planen", "Antworten mit einem Tipp")], ACC, 8.0),
   reuse("proof", 3.0), reuse("cta", 4.0)],
  "stunden": [
-  make_hook(["Oktober.", "Wer hat noch", "keine Stunden", "geleistet?"], [WHITE, WHITE, WHITE, RED2], "Keiner weiß es genau.", 4.6),
+  make_hook(["Stunden-Bilanz?", "Steht auf", "einem Bierdeckel."], [WHITE, WHITE, RED2], "Irgendwo im Vereinsheim.", 4.6),
   reuse("slam", 1.0), reuse("logo", 3.0), reuse("f4", 3.5),
-  make_steps(["So laufen", "Arbeitsstunden", "bei Safeslot."], [("Vorstand setzt das Saisonziel", "zum Beispiel 10 Stunden"), ("Mitglieder tragen Stunden ein", "mit Datum und Aufgabe"), ("Vorstand bestätigt", "jede Stunde zählt erst dann"), ("Ziel verfehlt?", "Gebühr stattdessen zahlen")], ACC, 9.0),
-  make_points(["Das spart", "dir Nerven."], [("Keine Tabelle mehr pflegen", "alles an einem Ort"), ("Jeder sieht seinen Stand", "ohne beim Vorstand nachzufragen"), ("Klare Freigabe", "nichts geht unter")], None, LIGHT, 5.5),
+  make_steps(["Statt Bierdeckel:", "4 Schritte."], [("Vorstand setzt das Saisonziel", "zum Beispiel 10 Stunden"), ("Mitglieder tragen Stunden ein", "mit Datum und Aufgabe"), ("Vorstand bestätigt", "jede Stunde zählt erst dann"), ("Ziel verfehlt?", "Gebühr stattdessen zahlen")], ACC, 9.0),
+  make_points(["Bierdeckel", "in Rente."], [("Keine Tabelle mehr pflegen", "alles an einem Ort"), ("Jeder sieht seinen Stand", "ohne beim Vorstand nachzufragen"), ("Klare Freigabe", "nichts geht unter")], None, LIGHT, 5.5),
   reuse("proof", 3.0), reuse("cta", 4.0)],
  "termin": [
   make_hook(["Weihnachten.", "Wer ist da?", "Wer fehlt?", "Rate mal."], [WHITE, WHITE, WHITE, RED2], "Du merkst es vor der leeren Halle.", 4.8),

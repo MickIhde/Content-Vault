@@ -2,12 +2,12 @@
  {
   "start": 0.3,
   "window": 3.3,
-  "text": "Oktober: Wer hat noch keine Stunden geleistet?"
+  "text": "Die Stunden-Bilanz? Steht auf einem Bierdeckel!"
  },
  {
   "start": 3.55,
   "window": 1.0,
-  "text": "Keiner weiß es!"
+  "text": "Verschollen!"
  },
  {
   "start": 4.75,
@@ -47,7 +47,7 @@
  {
   "start": 21.6,
   "window": 4.8,
-  "text": "Kein Zettel, kein Nachfragen. Jeder sieht seinen Stand."
+  "text": "Kein Bierdeckel, kein Nachfragen. Jeder sieht seinen Stand."
  },
  {
   "start": 26.7,
