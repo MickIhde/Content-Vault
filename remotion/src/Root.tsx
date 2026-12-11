@@ -1,0 +1,69 @@
+import React from 'react';
+import {Composition} from 'remotion';
+import './fonts';
+import {HookShort, HOOK_SHORT_FRAMES, HookShortProps} from './templates/HookShort';
+import {ChatChaos, CHAT_CHAOS_FRAMES, ChatChaosProps} from './templates/ChatChaos';
+import {BeforeAfter, BEFORE_AFTER_FRAMES, BeforeAfterProps} from './templates/BeforeAfter';
+import {DreiFehler, DREI_FEHLER_FRAMES, DreiFehlerProps} from './templates/DreiFehler';
+import {Pov, POV_FRAMES, PovProps} from './templates/Pov';
+import {ScreenDemo, SCREEN_DEMO_FRAMES, ScreenDemoProps} from './templates/ScreenDemo';
+import {TalkingHead, TalkingHeadProps} from './templates/TalkingHead';
+import agentur3Fehler from '../content/agentur-3fehler.json';
+import safeslotPov from '../content/safeslot-pov.json';
+import safeslotDemo from '../content/safeslot-demo.json';
+import agenturTalking from '../content/agentur-talking.json';
+import {OpenerReel, OPENER_FRAMES, OpenerReelProps} from './templates/Openers';
+import openerReel from '../content/opener-reel.json';
+import {SafeSlotPremium, SAFESLOT_PREMIUM_FRAMES, SafeSlotPremiumProps} from './premium/SafeSlotPremium';
+import {AgenturPremium, AGENTUR_PREMIUM_FRAMES, AgenturPremiumProps} from './premium/AgenturPremium';
+import premiumSafeslot from '../content/premium-safeslot.json';
+import premiumAgentur from '../content/premium-agentur.json';
+import {SafeSlotStundenPremium, SS_STUNDEN_FRAMES, AgenturSonntagPremium, AG_SONNTAG_FRAMES, AgenturDetailPremium, AG_DETAIL_FRAMES, SafeSlotSplitPremium, SS_SPLIT_FRAMES} from './premium/Examples';
+import {FlatZaehler, FLAT_ZAEHLER_FRAMES, FlatVier, FLAT_VIER_FRAMES, FlatTabelle, FLAT_TABELLE_FRAMES, FlatTap, FLAT_TAP_FRAMES} from './safeslot/Flat';
+import {AgenturDrei, AG_DREI_FRAMES, AgenturDetail, AG_DETAIL_FRAMES as AG_DETAIL_FLAT_FRAMES, AgenturUhr, AG_UHR_FRAMES} from './agentur/Flat';
+import safeslotStunden from '../content/safeslot-stunden.json';
+import agenturPflege from '../content/agentur-pflege.json';
+import safeslotChat from '../content/safeslot-chat.json';
+import agenturRestaurant from '../content/agentur-restaurant.json';
+
+const base = {fps: 30, width: 1080, height: 1920};
+
+export const Root: React.FC = () => (
+  <>
+    <Composition id="HookShort" component={HookShort} durationInFrames={HOOK_SHORT_FRAMES} {...base}
+      defaultProps={safeslotStunden as HookShortProps} />
+    <Composition id="HookShortAgentur" component={HookShort} durationInFrames={HOOK_SHORT_FRAMES} {...base}
+      defaultProps={agenturPflege as HookShortProps} />
+    <Composition id="ChatChaos" component={ChatChaos} durationInFrames={CHAT_CHAOS_FRAMES} {...base}
+      defaultProps={safeslotChat as ChatChaosProps} />
+    <Composition id="BeforeAfter" component={BeforeAfter} durationInFrames={BEFORE_AFTER_FRAMES} {...base}
+      defaultProps={agenturRestaurant as BeforeAfterProps} />
+    <Composition id="DreiFehler" component={DreiFehler} durationInFrames={DREI_FEHLER_FRAMES} {...base}
+      defaultProps={agentur3Fehler as DreiFehlerProps} />
+    <Composition id="Pov" component={Pov} durationInFrames={POV_FRAMES} {...base}
+      defaultProps={safeslotPov as PovProps} />
+    <Composition id="ScreenDemo" component={ScreenDemo} durationInFrames={SCREEN_DEMO_FRAMES} {...base}
+      defaultProps={safeslotDemo as ScreenDemoProps} />
+    <Composition id="TalkingHead" component={TalkingHead} durationInFrames={360} {...base}
+      defaultProps={agenturTalking as TalkingHeadProps}
+      calculateMetadata={({props}) => ({durationInFrames: Math.round(props.durationSec * 30)})} />
+    <Composition id="OpenerReel" component={OpenerReel} durationInFrames={OPENER_FRAMES * 8} {...base}
+      defaultProps={openerReel as OpenerReelProps}
+      calculateMetadata={({props}) => ({durationInFrames: OPENER_FRAMES * props.openers.length})} />
+    <Composition id="SafeSlotPremium" component={SafeSlotPremium} durationInFrames={SAFESLOT_PREMIUM_FRAMES} {...base}
+      defaultProps={premiumSafeslot as SafeSlotPremiumProps} />
+    <Composition id="AgenturPremium" component={AgenturPremium} durationInFrames={AGENTUR_PREMIUM_FRAMES} {...base}
+      defaultProps={premiumAgentur as AgenturPremiumProps} />
+    <Composition id="PremiumStunden" component={SafeSlotStundenPremium} durationInFrames={SS_STUNDEN_FRAMES} {...base} />
+    <Composition id="PremiumSonntag" component={AgenturSonntagPremium} durationInFrames={AG_SONNTAG_FRAMES} {...base} />
+    <Composition id="PremiumDetail" component={AgenturDetailPremium} durationInFrames={AG_DETAIL_FRAMES} {...base} />
+    <Composition id="PremiumSplit" component={SafeSlotSplitPremium} durationInFrames={SS_SPLIT_FRAMES} {...base} />
+    <Composition id="SafeSlotZaehler" component={FlatZaehler} durationInFrames={FLAT_ZAEHLER_FRAMES} {...base} />
+    <Composition id="SafeSlotVier" component={FlatVier} durationInFrames={FLAT_VIER_FRAMES} {...base} />
+    <Composition id="SafeSlotTabelle" component={FlatTabelle} durationInFrames={FLAT_TABELLE_FRAMES} {...base} />
+    <Composition id="SafeSlotTap" component={FlatTap} durationInFrames={FLAT_TAP_FRAMES} {...base} />
+    <Composition id="AgenturDrei" component={AgenturDrei} durationInFrames={AG_DREI_FRAMES} {...base} />
+    <Composition id="AgenturDetailFlat" component={AgenturDetail} durationInFrames={AG_DETAIL_FLAT_FRAMES} {...base} />
+    <Composition id="AgenturUhr" component={AgenturUhr} durationInFrames={AG_UHR_FRAMES} {...base} />
+  </>
+);

@@ -1,0 +1,12 @@
+{
+  "brand": "agentur",
+  "title": ["3", "Fehler auf", "Vereinsseiten"],
+  "errors": [
+    {"emoji": "📅", "title": "Termine von 2024", "detail": "Wer das sieht, glaubt dem Rest auch nicht mehr."},
+    {"emoji": "🔑", "title": "Nur einer hat den Login", "detail": "Und der ist seit zwei Jahren nicht mehr im Vorstand."},
+    {"emoji": "📱", "title": "Am Handy unlesbar", "detail": "Eltern googeln unterwegs. Und scrollen weiter."}
+  ],
+  "fix": "Alle drei sind in einer Woche weg.",
+  "cta": "Kommentiere „CHECK“",
+  "ctaSub": "Kostenloser Website-Check"
+}

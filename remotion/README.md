@@ -1,0 +1,62 @@
+# Remotion-Reels für Agentur & SafeSlot
+
+Gehört als Ordner `remotion/` in Content-Vault. Ergänzt die Python-Pipeline in `video/`, ersetzt sie nicht.
+
+## Warum diese Vorlagen so aussehen (aus den Insights bis 07.12.)
+
+- **Text ab Frame 0.** Die bisherigen SafeSlot-Reels starten ca. 1 s mit leerem Hintergrund, bevor die Hook erscheint.
+  Die Leute schauen im Schnitt nur 4,5–8 s von 30 s. Hier steht die Hook sofort.
+- **11 statt 30 Sekunden.** Kürzer als die bisherige Durchschnitts-Wiedergabezeit. Am Ende blendet das Reel in die Hook-Farbe
+  zurück, damit es nahtlos loopt (Loops zählen als zusätzliche Aufrufe).
+- **Eine konkrete Alltagsszene pro Reel.** Am besten lief „200 Nachrichten im Vereinschat“ (97 Aufrufe, längste Wiedergabezeit).
+  Bei der Agentur liefen Vereins-, Restaurant- und Speed-Themen 2–4× besser als Technik-Themen (Semver, Secrets, Fork).
+- **Ein CTA mit Keyword** („Kommentiere CHECK“). Erzeugt Kommentare, die bisher bei 0 liegen.
+
+## Vorlagen
+
+| ID | Marke | Idee |
+|---|---|---|
+| `HookShort` | beide (`brand`) | Hook → 3 Probleme → Lösung in 3 Schritten → CTA |
+| `ChatChaos` | SafeSlot | Chat explodiert → „Schluss damit.“ → SafeSlot-Zusagenliste |
+| `BeforeAfter` | Agentur | Alte Website mit Fehlern → Wipe → neue Seite mit Vorteilen |
+| `DreiFehler` | beide | „3 Fehler“: schnelle Schnitte, wechselnde Farben, Blitz bei jedem Schnitt |
+| `Pov` | beide | POV-Text über eigenem Handy-Clip, Push-Benachrichtigung, kleine Endkarte |
+| `ScreenDemo` | SafeSlot | App-Oberfläche, Zoom auf Button, Tap, Ergebnis |
+| `TalkingHead` | beide | Dein Selfie-Video + Titelleiste, Untertitel, Fortschrittsbalken, eingeblendete Karten |
+
+Eigene Clips für `Pov` und `TalkingHead` nach `public/clips/` legen und im JSON als `"clip": "clips/name.mp4"` angeben.
+Ohne Clip zeigen beide einen Platzhalter.
+
+Texte liegen als JSON in `content/`. Neues Reel = JSON kopieren, Texte ändern, rendern.
+Optional `captions` im Format von `video/vo/*.json` (start, window, text) für eingebrannte Untertitel zum Voice-over.
+
+## Benutzen
+
+```bash
+npm i
+npm run studio                       # Vorschau im Browser, Texte live ändern
+npx remotion render src/index.ts ChatChaos out/reel.mp4 --props=content/safeslot-chat.json
+npx remotion still  src/index.ts ChatChaos out/cover.jpg --props=content/safeslot-chat.json --frame=0
+```
+
+In die Queue legen (aus dem Content-Vault-Hauptordner):
+
+```bash
+python3 scripts/enqueue.py --account safeslot --id 2026-12-15_chat --type reel --at "2026-12-15 09:00" \
+  --topic chat --caption-file remotion/content/safeslot-chat.caption.txt --cover remotion/out/cover.jpg remotion/out/reel.mp4
+```
+
+Oder per GitHub Action: `.github-vorschlag/render-remotion.yml` nach `.github/workflows/` kopieren.
+
+Lizenz: Remotion ist für Einzelpersonen und Firmen bis 3 Mitarbeitende kostenlos.
+
+## Premium-Look (`src/premium/`)
+
+`SafeSlotPremium` und `AgenturPremium` nutzen das Kit in `src/premium/kit.tsx`: Lichtquellen im Hintergrund, Filmkorn, Vignette,
+Wort-für-Wort-Masken mit Unschärfe, Glas-Karten, 3D-Kamera und Zoom-Blur-Übergänge. In Texten erzwingt `\n` einen Zeilenumbruch.
+
+Wichtig beim Rendern (sonst Kachel-Fehler durch 3D + Glas-Effekte):
+
+```bash
+npx remotion render src/index.ts SafeSlotPremium out/reel.mp4 --props=content/premium-safeslot.json --concurrency=1 --gl=swangle --crf=18
+```

@@ -1,0 +1,43 @@
+{
+  "eyebrow": "Vereinschat · Dienstag, 22:47",
+  "from": 168,
+  "to": 214,
+  "numberLine": "Nachrichten. Für ein Training.",
+  "notifs": [
+    "Wer kommt morgen?",
+    "bin raus sorry",
+    "Kommt drauf an …",
+    "Wann war Training nochmal?",
+    "Mal sehen 🤷"
+  ],
+  "appLine": "Ein Link.\nJeder weiß,\nwer kommt.",
+  "event": "Training · Do 19:00",
+  "members": [
+    {
+      "name": "Jonas",
+      "ok": true
+    },
+    {
+      "name": "Lea",
+      "ok": true
+    },
+    {
+      "name": "Ben",
+      "ok": false
+    },
+    {
+      "name": "Sophie",
+      "ok": true
+    },
+    {
+      "name": "Nina",
+      "ok": true
+    },
+    {
+      "name": "Finn",
+      "ok": true
+    }
+  ],
+  "tagline": "Vereinsorganisation, die einfach läuft.",
+  "pill": "Kostenlos bis 25 Mitglieder · safeslot.de"
+}

@@ -1,0 +1,77 @@
+{
+  "labels": [
+    "Benachrichtigungen",
+    "Zahl-Schock",
+    "Getippte Nachricht",
+    "Zoom aufs Detail",
+    "Umfrage",
+    "Split-Screen",
+    "Mythos + Stempel",
+    "Uhrzeit-Szene"
+  ],
+  "openers": [
+    {
+      "brand": "safeslot",
+      "style": "notifications",
+      "sub": "22:47",
+      "items": [
+        "Vereinschat: 47 neue Nachrichten",
+        "Trainer: Wer kommt morgen??",
+        "Kassenwart: Stunden bitte bis Freitag",
+        "Jonas: bin raus sorry"
+      ],
+      "line": "Und das ist erst Dienstag."
+    },
+    {
+      "brand": "safeslot",
+      "style": "counter",
+      "number": 214,
+      "line": "Nachrichten. Für ein Training."
+    },
+    {
+      "brand": "safeslot",
+      "style": "typing",
+      "line": "Wer hat eigentlich noch keine Arbeitsstunden?",
+      "sub": "Gelesen von 34 · 0 Antworten"
+    },
+    {
+      "brand": "agentur",
+      "style": "zoomDetail",
+      "items": [
+        "TSV Musterdorf e.V."
+      ],
+      "sub": "© 2019",
+      "line": "Das sieht jeder neue Interessent zuerst."
+    },
+    {
+      "brand": "agentur",
+      "style": "poll",
+      "line": "Würdet Ihr Euer Kind hier anmelden?",
+      "sub": "Ja oder Nein? Ab in die Kommentare 👇"
+    },
+    {
+      "brand": "safeslot",
+      "style": "split",
+      "items": [
+        "Vereinschat",
+        "Mit SafeSlot"
+      ],
+      "line": "Welcher Verein seid Ihr?"
+    },
+    {
+      "brand": "agentur",
+      "style": "myth",
+      "line": "Unsere Website ist doch fertig.",
+      "sub": "DAS HÖRE ICH STÄNDIG:"
+    },
+    {
+      "brand": "agentur",
+      "style": "clock",
+      "items": [
+        "Sonntag"
+      ],
+      "sub": "21:30",
+      "line": "Eine Mutter sucht einen Verein für ihr Kind."
+    }
+  ]
+}

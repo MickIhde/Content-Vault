@@ -1,0 +1,20 @@
+{
+  "hook": ["200 Nachrichten.", "Und keiner weiß,", "wer kommt."],
+  "group": "Training Herren 2 ⚽",
+  "messages": ["Wer ist Donnerstag da?", "Ich glaub ja", "Kommt drauf an 🤔", "Wann war nochmal Training?", "👍", "Ich frag meine Frau", "Bin raus, krank", "Wer hat die Bälle?", "Doch nicht, sorry", "Mal sehen", "Was ist mit Samstag?", "Ich komm später", "Kann wer fahren?", "😂😂", "Wie viele sind wir jetzt?", "Keine Ahnung", "Ich bin dabei!", "Ah doch nicht", "Kommt Ben?", "Hab's nicht gelesen", "Wer war das mit Donnerstag?", "Zählt wer mit?", "Bin vielleicht da", "Ist das Training jetzt?", "???", "Sorry hab Schicht"],
+  "unread": 200,
+  "punch": "Schluss damit.",
+  "event": "Training · Do 19:00",
+  "members": [
+    {"name": "Jonas", "status": "ja"},
+    {"name": "Lea", "status": "ja"},
+    {"name": "Ben", "status": "nein"},
+    {"name": "Sophie", "status": "ja"},
+    {"name": "Paul", "status": "vielleicht"},
+    {"name": "Nina", "status": "ja"},
+    {"name": "Mike", "status": "ja"},
+    {"name": "Finn", "status": "ja"}
+  ],
+  "cta": "Kostenlos bis 25 Mitglieder",
+  "ctaSub": "safeslot.de · Link in Bio"
+}

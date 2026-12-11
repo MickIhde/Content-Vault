@@ -1,0 +1,11 @@
+{
+  "hook": ["Eure Website", "sieht so aus?"],
+  "oldName": "Ristorante Da Marco",
+  "issues": ["Speisekarte als PDF", "Nicht fürs Handy", "© 2019"],
+  "newName": "Da Marco",
+  "newTagline": "Pasta wie in Napoli. Mitten in Kiel.",
+  "newButton": "Tisch reservieren",
+  "wins": ["Lädt in 0,8 s", "Perfekt am Handy", "Selbst pflegbar"],
+  "cta": "Kommentiere „CHECK“",
+  "ctaSub": "Kostenloser Website-Check"
+}

@@ -1,0 +1,15 @@
+{
+  "brand": "agentur",
+  "title": "Warum Vereinsseiten einschlafen",
+  "durationSec": 12,
+  "captions": [
+    {"start": 0.0, "window": 2.6, "text": "Die meisten Vereinsseiten sterben nicht."},
+    {"start": 2.6, "window": 2.4, "text": "Sie schlafen einfach ein."},
+    {"start": 5.0, "window": 3.2, "text": "Weil nur eine Person sie pflegen kann."},
+    {"start": 8.2, "window": 3.6, "text": "Gebt dem ganzen Vorstand einen Login. Fertig."}
+  ],
+  "inserts": [
+    {"at": 5.2, "len": 2.8, "title": "1 Login = 1 Risiko", "text": "Wer geht, nimmt die Website mit."},
+    {"at": 8.4, "len": 3.2, "title": "Besser:", "text": "Jeder im Vorstand kann Termine selbst ändern."}
+  ]
+}
