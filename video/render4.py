@@ -118,10 +118,10 @@ VIDEOS = {
   make_points(["Bierdeckel", "in Rente."], [("Keine Tabelle mehr pflegen", "alles an einem Ort"), ("Jeder sieht seinen Stand", "ohne beim Vorstand nachzufragen"), ("Klare Freigabe", "nichts geht unter")], None, LIGHT, 5.5),
   reuse("proof", 3.0), reuse("cta", 4.0)],
  "termin": [
-  make_hook(["Weihnachten.", "Wer ist da?", "Wer fehlt?", "Rate mal."], [WHITE, WHITE, WHITE, RED2], "Du merkst es vor der leeren Halle.", 4.8),
+  make_hook(["Termin steht.", "Halbe Mannschaft:", "im Skiurlaub."], [WHITE, WHITE, RED2], "Hätte man vorher wissen können.", 4.8),
   reuse("slam", 1.0), reuse("logo", 3.0), reuse("f2", 3.5),
-    make_points(["Erst melden,", "dann planen."], [("Mitglieder melden Abwesenheiten", "zum Beispiel Weihnachtsferien"), ("Sie tragen ein, wann sie frei sind", "bevor du den Termin wählst"), ("Du siehst es vor der Terminwahl", "statt vor der leeren Halle")], None, ACC, 6.5),
-  make_points(["Ein Kalender", "für alles."], [("Dein eigener Plan", "oder alles aus deinen Gruppen"), ("Mit deinem Kalender synchron", "Termine immer dabei")], None, LIGHT, 5.0),
+    make_points(["Erst die Lücken,", "dann der Termin."], [("Mitglieder melden Abwesenheiten", "Skiurlaub, Ferien, Familienfest"), ("Freie Zeiten sind eingetragen", "bevor du den Termin festlegst"), ("Du planst um die Lücken herum", "statt hinterher alles zu verschieben")], None, ACC, 6.5),
+  make_points(["Ein Kalender.", "Alle Gruppen."], [("Dein eigener Plan", "oder alles aus deinen Gruppen"), ("Mit deinem Kalender synchron", "Termine immer dabei")], None, LIGHT, 5.0),
   reuse("proof", 3.0), reuse("cta", 4.0)],
  "warteliste": [
   make_hook(["Dein Trainer", "ist kein", "Callcenter."], [WHITE, WHITE, RED2], "Eine Absage, fünf Nachrichten.", 4.6),
