@@ -477,3 +477,15 @@ Slide 5: [selftest] Wie voll ist euer Menü? | Mehr Punkte als auf einen Blick? 
 Slide 6: [cta] Was würde ich bei euch streichen? | Ich schaue mir euer Menü und eure Seite kostenlos an. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-10_story, 12:00): Weniger [[Menü.]] | Euer Menü: aufgeräumt oder Abstellkammer? (A/B per DM)
+
+## 2026-12-11 – Website (v3, Veröffentlichung 2026-12-12 09:00)
+Winkel: Mythos/typischer Satz + Perspektivwechsel Schaufenster von innen (Seite am Rechner geprüft, Kundschaft am Handy; Kfz-Werkstatt) | Einstieg: quote | Foto: 0, Vollbild (Check-Avatar: 1) | first: light
+Slide 1: [quote] Am Rechner sieht sie gut aus. | Ein Satz, den ich oft höre.
+Slide 2: [text] Ein Schaufenster, von innen geprüft. | Ihr seht die Seite am Schreibtisch, die Kundschaft auf dem Handy, unterwegs, mit dem Daumen.
+Slide 3: [split] Eine Werkstatt, zwei Startseiten. | Am Rechner gebaut (Hallenfoto zuerst, Leistung erst nach Scrollen, Nummer ganz unten) vs. Fürs Handy (Leistung im ersten Blick, Termin mit einem Tipp, Nummer oben antippbar), Beispiel Kfz-Werkstatt.
+Slide 4: [check] Mein Check läuft am Handy. | Beispielwerkstatt: Breite ok, erster Bildschirm nur Hallenfoto, Telefon als Bild nicht antippbar, Zeiten-Tabelle seitlich scrollen, Adresse öffnet Karte.
+Slide 5: [selftest] Kennt ihr eure Seite vom Handy? | Was erscheint zuerst? Nummer antippbar? Zeiten und Adresse ohne Zoomen?
+Slide 6: [photo] Ich schaue zuerst aufs Handy. | Badge Kostenloser Check.
+Slide 7: [cta] Wie sieht eure Seite unterwegs aus? | Ich prüfe sie kostenlos, so wie eure Kundschaft: am Handy. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-11_story, 12:00): Am Rechner [[schön.]] | Zuletzt geprüft: am Rechner oder am Handy? (A/B-Antwortkarten, per DM)
