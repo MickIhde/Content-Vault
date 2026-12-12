@@ -16,6 +16,23 @@ Gilt für die täglichen Läufe „Instagram Agentur“ und „Instagram SafeSlo
 
 Die Mechanik bleibt pro Wochentag gleich, Szene und Texte sind jedes Mal neu. Vor dem Schreiben `reels-log.md` lesen und keine Hook wiederholen.
 
+
+## BASELINE: Look & Feel, keine Vorlage (gilt für jedes SafeSlot-Reel)
+
+Verbindlich übernehmen (Bausteine in `src/premium/baseline.tsx`, Referenz-Reel `src/premium/Fahrt.tsx`, ID `SafeSlotFahrt`):
+- Hintergrund `Frame` (dunkel, Glow, Körnung, Vignette), Schrift Lexend (Headlines) und Outfit (Text).
+- Hook als einzeln einschlagende Wörter (`Word`, `pop`, `shake`), Hook ab Frame 0 sichtbar.
+- Helle App-Karten auf dunklem Grund, Grün = erledigt/bezahlt/zugesagt, Koralle = offen/Problem, Lila = Akzent.
+- Kleines Logo oben links ab Frame 0 (`BrandMark`), "BEISPIELSZENE"-Label bei ausgedachten Szenen.
+- Bewegung statt stehender Karten: Kamera-Drift, Schock-Effekte beim Wendepunkt (Ring, Partikel, Blitz), Zähler, die laufen.
+- Schluss mit `Cta`: große Pointe, Logo, lila Button, URL (nur Texte per Props ändern).
+- Ton: `scripts/sound.py`, Akzente auf den Übergängen.
+
+NICHT übernehmen: Aufbau, Szene, Layout. Jedes Reel bekommt eine NEUE Komposition (`src/premium/<name>.tsx`, in `Root.tsx` registrieren) mit eigenem Aufbau, eigener Bildidee und eigenem Wendepunkt. Fahrt.tsx nicht kopieren und nur Texte tauschen; wer nur die Wörter austauscht, hat die Vorgabe verfehlt. Prüffrage vor dem Rendern: "Würde jemand dieses Reel neben den letzten drei für dasselbe halten?" Wenn ja, anderer Aufbau (z. B. andere Anordnung, andere Kamerabewegung, Split statt Liste, Uhr statt Karten, ein einzelnes großes Objekt statt dreier Streifen).
+Die Wochentags-Mechanik (Zähler, Vier, Tabelle, Tap, Split, Uhr, Detail) ist nur noch eine Ideenvorgabe für den Wendepunkt, keine feste Vorlage. Die alten Flat-Vorlagen in `src/safeslot/Flat.tsx` bleiben als Notnagel, wenn eine neue Komposition nach zwei Versuchen nicht sauber rendert.
+
+Agentur-Reels: gleiche Bewegungssprache (einschlagende Wörter, Wendepunkt mit Effekt, Button-CTA), aber im Agentur-Look (Papier/Tinte/Grün, Inter). Die Agentur-Vorlagen sind bereits textgetrieben; trotzdem Szene, Hook und Wendepunkt pro Reel neu.
+
 ## Vorlagen und Texte
 
 Jede Vorlage nimmt ihre Texte als Props (JSON). Felder und Standardwerte stehen im Code:
