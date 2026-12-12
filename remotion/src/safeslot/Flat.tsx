@@ -520,13 +520,16 @@ export const FlatDetail: React.FC<Partial<DetailProps>> = (props) => {
   const done = f >= T_TAP + 3;
   const ripple = tw(f, T_TAP, T_TAP + 20);
   // Fokuspunkt = letzte Zeile der Karte (Haken + Name)
-  const fx = 295, fy = 1305;
-  const s = interpolate(t, [0, 1], [2.5 + 0.12 * tw(f, 0, T_OPEN, 0, 1, (x) => x), 1]);
+  // Lupe fährt ab Frame 0 vom "Offen" rechts zum leeren Haken links
+  const fx = tw(f, 0, 66, 800, 295, Easing.inOut(Easing.sin)), fy = 1305;
+  const s = interpolate(t, [0, 1], [3.1 - 0.6 * tw(f, 0, 70, 0, 1, Easing.out(Easing.quad)) + 0.15 * tw(f, 70, T_OPEN, 0, 1, (x) => x), 1]);
+  const punch = 1 + 0.16 * (1 - tw(f, 0, 14));
+  const wobble = f > 66 && f < T_OPEN ? 9 * Math.sin((f - 66) * 1.3) * (1 - tw(f, 66, T_OPEN, 0, 1, (x) => x)) : 0;
   const cx = 540 + (fx - 540) * t;
   const cy = 1150 + (fy - 1150) * t;
-  const r = 420 + 1900 * t;
-  const lx = 540;
-  const ly = 1150;
+  const r = 330 + 90 * tw(f, 0, 18) + 1900 * t;
+  const lx = 540 + wobble + 26 * Math.sin(f * 0.11) * (1 - t);
+  const ly = 1150 + 18 * Math.cos(f * 0.14) * (1 - t);
   const pop = 1 + 0.25 * Math.sin(Math.PI * tw(f, T_TAP + 3, T_TAP + 15, 0, 1, (x) => x));
   return (
     <AbsoluteFill>
@@ -579,7 +582,7 @@ export const FlatDetail: React.FC<Partial<DetailProps>> = (props) => {
       {/* Headlines */}
       <div style={{position: 'absolute', top: 230, width: '100%'}}>
         {f < T_OPEN + 10 ? (
-          <div style={{opacity: 1 - tw(f, T_OPEN, T_OPEN + 10)}}>
+          <div style={{opacity: 1 - tw(f, T_OPEN, T_OPEN + 10), transform: `scale(${punch})`}}>
             <Lines lines={P.hook} start={-20} stagger={2} size={126} color="#fff" />
             <div style={{marginTop: 40}}><Sub text={P.hookSub} start={-20} color="rgba(255,255,255,0.75)" size={44} /></div>
           </div>
