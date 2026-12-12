@@ -1,0 +1,48 @@
+{
+ "hook": [
+  {
+   "t": "Dein Fahrer"
+  },
+  {
+   "t": "zahlt drauf.",
+   "c": "#FF8A80"
+  }
+ ],
+ "hookSub": "Spritgeld vom Auswärtsspiel: offen.",
+ "after": [
+  {
+   "t": "Du siehst,"
+  },
+  {
+   "t": "wer offen ist."
+  }
+ ],
+ "cardTitle": "Fahrgemeinschaft",
+ "chips": [
+  "1 von 4 Plätzen frei",
+  "3,50 € pro Person"
+ ],
+ "driver": "Gefahren von dir",
+ "rows": [
+  "Jonas",
+  "Lea",
+  "Tom"
+ ],
+ "amount": "3,50 €",
+ "paid": "Bezahlt",
+ "open": "Offen",
+ "sumBefore": "7,00 € von 10,50 € erhalten",
+ "sumAfter": "10,50 € von 10,50 € erhalten",
+ "sub": "Zahlen per PayPal-Link. Du hakst ab.",
+ "claim": [
+  {
+   "t": "Spritgeld ohne"
+  },
+  {
+   "t": "Hinterherlaufen.",
+   "c": "#6A4FC8"
+  }
+ ],
+ "pill": "Kostenlos starten · safeslot.de",
+ "label": "Beispielszene"
+}

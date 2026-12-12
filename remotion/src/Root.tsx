@@ -19,7 +19,7 @@ import {AgenturPremium, AGENTUR_PREMIUM_FRAMES, AgenturPremiumProps} from './pre
 import premiumSafeslot from '../content/premium-safeslot.json';
 import premiumAgentur from '../content/premium-agentur.json';
 import {SafeSlotStundenPremium, SS_STUNDEN_FRAMES, AgenturSonntagPremium, AG_SONNTAG_FRAMES, AgenturDetailPremium, AG_DETAIL_FRAMES, SafeSlotSplitPremium, SS_SPLIT_FRAMES} from './premium/Examples';
-import {FlatZaehler, FLAT_ZAEHLER_FRAMES, FlatVier, FLAT_VIER_FRAMES, FlatTabelle, FLAT_TABELLE_FRAMES, FlatTap, FLAT_TAP_FRAMES} from './safeslot/Flat';
+import {FlatZaehler, FLAT_ZAEHLER_FRAMES, FlatVier, FLAT_VIER_FRAMES, FlatTabelle, FLAT_TABELLE_FRAMES, FlatTap, FLAT_TAP_FRAMES, FlatDetail, FLAT_DETAIL_FRAMES} from './safeslot/Flat';
 import {AgenturDrei, AG_DREI_FRAMES, AgenturDetail, AG_DETAIL_FRAMES as AG_DETAIL_FLAT_FRAMES, AgenturUhr, AG_UHR_FRAMES} from './agentur/Flat';
 import safeslotStunden from '../content/safeslot-stunden.json';
 import agenturPflege from '../content/agentur-pflege.json';
@@ -62,6 +62,7 @@ export const Root: React.FC = () => (
     <Composition id="SafeSlotVier" component={FlatVier} durationInFrames={FLAT_VIER_FRAMES} {...base} />
     <Composition id="SafeSlotTabelle" component={FlatTabelle} durationInFrames={FLAT_TABELLE_FRAMES} {...base} />
     <Composition id="SafeSlotTap" component={FlatTap} durationInFrames={FLAT_TAP_FRAMES} {...base} />
+    <Composition id="SafeSlotDetail" component={FlatDetail} durationInFrames={FLAT_DETAIL_FRAMES} {...base} />
     <Composition id="AgenturDrei" component={AgenturDrei} durationInFrames={AG_DREI_FRAMES} {...base} />
     <Composition id="AgenturDetailFlat" component={AgenturDetail} durationInFrames={AG_DETAIL_FLAT_FRAMES} {...base} />
     <Composition id="AgenturUhr" component={AgenturUhr} durationInFrames={AG_UHR_FRAMES} {...base} />

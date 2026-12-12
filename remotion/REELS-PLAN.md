@@ -12,7 +12,7 @@ Gilt für die täglichen Läufe „Instagram Agentur“ und „Instagram SafeSlo
 | Do | Reel `AgenturUhr` 18:00 | `SafeSlotTap` 18:30 |
 | Fr | Karussell 08:00 | Split-Screen (Vorlage `SafeSlotSplit`, noch zu bauen) 18:30 |
 | Sa | Reel `AgenturDrei` 11:00 | Uhrzeit-Szene (`SafeSlotUhr`, noch zu bauen) 11:00 |
-| So | Pause (nur Story) | Detail-Zoom (`SafeSlotDetail`, noch zu bauen) 11:00 |
+| So | Pause (nur Story) | Detail-Zoom (`SafeSlotDetail`) 11:00 |
 
 Die Mechanik bleibt pro Wochentag gleich, Szene und Texte sind jedes Mal neu. Vor dem Schreiben `reels-log.md` lesen und keine Hook wiederholen.
 
@@ -20,7 +20,7 @@ Die Mechanik bleibt pro Wochentag gleich, Szene und Texte sind jedes Mal neu. Vo
 
 Jede Vorlage nimmt ihre Texte als Props (JSON). Felder und Standardwerte stehen im Code:
 
-- SafeSlot: `src/safeslot/Flat.tsx` → `zaehlerDefaults`, `vierDefaults`, `tabelleDefaults`, `tapDefaults`
+- SafeSlot: `src/safeslot/Flat.tsx` → `zaehlerDefaults`, `vierDefaults`, `tabelleDefaults`, `tapDefaults`, `detailDefaults`
 - Agentur: `src/agentur/Flat.tsx` → `detailDefaults`, `uhrDefaults`, `dreiDefaults`
 
 Zeilen sind Listen von `{t, c}` (SafeSlot, `c` = Farbe, z. B. `"#6A4FC8"` für Lila oder `"#E5534B"` für das Problemwort) bzw. `{t, a}` (Agentur, `a: true` = grün). Höchstens ein Akzent pro Block. Zeilen kurz halten: SafeSlot-Hooks bis ca. 18 Zeichen pro Zeile, Agentur-Zeilen werden automatisch verkleinert, sollten aber unter 22 Zeichen bleiben.
@@ -51,6 +51,7 @@ Jedes Reel bekommt Sound. Übergangszeiten (Sekunden) je Vorlage:
 | SafeSlotVier | 4.1,7.6 |
 | SafeSlotTabelle | 3.3,7.7 |
 | SafeSlotTap | 0.5,3.7,7.5 |
+| SafeSlotDetail | 3.2,5.6,7.6 |
 | AgenturDetailFlat | 3.7,7.7 |
 | AgenturUhr | 3.2,6.2,7.7 |
 | AgenturDrei | 4.4,7.6 |

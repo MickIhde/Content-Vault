@@ -17,15 +17,19 @@ STORIES = {
                    ["Morgen,", "9 Uhr:", "Fair nachrücken."], "Neues Video auf unserem Kanal"),
     "gast": (["Quiz:", "Wie viele", "Passwörter braucht", "ein Gast?"], [WHITE, WHITE, WHITE, RED2], "Richtig ist: keins.",
              ["Morgen,", "9 Uhr:", "Zusagen ohne Konto."], "Neues Video auf unserem Kanal"),
+    "fahrgemeinschaft": (["Fahrer,", "Hand aufs Herz:", "Spritgeld je", "verschenkt?"], [WHITE, WHITE, WHITE, RED2], "Ja oder Nein? Antwort per DM",
+                         ["Morgen, 11 Uhr:", "neues Reel"], "Neues Video auf unserem Kanal"),
 }
 
 # Welche App-Szene zum Thema passt
-FEATURE = {"chat": "f1", "stunden": "f4", "termin": "f2", "warteliste": "f3", "gast": "f5"}
+FEATURE = {"chat": "f1", "stunden": "f4", "termin": "f2", "warteliste": "f3", "gast": "f5",
+           "fahrgemeinschaft": "assets/app_fahrgemeinschaft.png"}  # .png = fertiges Bild statt Szene
 # Weg zum Ausprobieren (gleich fuer alle Themen)
 START = [("Verein anlegen", "Name eintragen, fertig"), ("Link teilen", "Mitglieder treten mit dem Handy bei"), ("Erstes Treffen planen", "Zusagen mit einem Tipp")]
 
 # Themen mit eigenem Weg zum Ausprobieren
-START_JE = {"gast": [("Verein anlegen", "kostenlos bis 25 Mitglieder"), ("Probetraining eintragen", "Tag, Uhrzeit, Ort"), ("Link verschicken", "und selbst als Gast testen")]}
+START_JE = {"gast": [("Verein anlegen", "kostenlos bis 25 Mitglieder"), ("Probetraining eintragen", "Tag, Uhrzeit, Ort"), ("Link verschicken", "und selbst als Gast testen")],
+            "fahrgemeinschaft": [("Verein anlegen", "kostenlos bis 25 Mitglieder"), ("Fahrt eintragen", "Plätze und Spritgeld pro Person"), ("Link teilen", "Mitfahrer nehmen sich einen Platz")]}
 
 # Mehrwert-Slide (aktuell nicht in der Reihe, bleibt fuer spaetere Tage): 3 Tipps, die auch ohne Safeslot funktionieren
 TIPPS = {
@@ -35,13 +39,23 @@ TIPPS = {
     "warteliste": (["3 Tipps für", "volle Plätze."], [("Plätze klar begrenzen", "dann gibt es keine Diskussion"), ("Absagefrist nennen", "damit Nachrücker planen können"), ("Warteliste offen zeigen", "so bleibt es fair")]),
 }
 
+def _app(name):
+    if not name.endswith(".png"):
+        return reuse(name, 3.5)
+    from PIL import Image
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), name)
+    return (lambda t: Image.open(path)), 3.5, []
+
+# Themen mit sichtbarem Teaser auf der ersten Story
+TEASER_PILL = {"fahrgemeinschaft"}
+
 def render(topic, outdir=None):
     outdir = outdir or os.path.join(BRAND, "out")
     os.makedirs(outdir, exist_ok=True)
     hl, hc, hs, tl_, ts = STORIES[topic]
     slides = [
         make_hook(hl, hc, hs, 4.0),
-        reuse(FEATURE[topic], 3.5),                       # die App in Aktion
+        _app(FEATURE[topic]),                             # die App in Aktion
         make_steps(["In 2 Minuten", "startklar."], START_JE.get(topic, START), ACC, 8.0),  # Weg zum Ausprobieren
         reuse("cta", 4.0),
     ]
@@ -58,6 +72,14 @@ def render(topic, outdir=None):
             x0, y0 = (im.width - w) / 2 - 48, 1690
             d.rounded_rectangle((x0, y0, x0 + w + 96, y0 + 104), 52, fill=(255, 255, 255, 255))
             d.text((im.width / 2, y0 + 52), t, font=f, fill=(106, 76, 200), anchor="mm")
+        if i == 1 and topic in TEASER_PILL:
+            from PIL import ImageDraw, ImageFont
+            d = ImageDraw.Draw(im, "RGBA")
+            f = ImageFont.truetype(os.path.join(FD, "Lexend-600.ttf"), 42)
+            t = " ".join(tl_); w = d.textlength(t, font=f)
+            x0, y0 = (im.width - w) / 2 - 44, 1560
+            d.rounded_rectangle((x0, y0, x0 + w + 88, y0 + 96), 48, fill=(106, 76, 200, 255))
+            d.text((im.width / 2, y0 + 48), t, font=f, fill=(255, 255, 255), anchor="mm")
         im.save(p)
         paths.append(p)
     return paths

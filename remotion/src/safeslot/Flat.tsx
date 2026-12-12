@@ -489,3 +489,110 @@ export const FlatTap: React.FC<Partial<TapProps>> = (props) => {
     </AbsoluteFill>
   );
 };
+
+/* =====================================================================
+   7) DETAIL-ZOOM → LUPE ÖFFNET SICH (So)
+   Hook: eine Lupe zeigt riesig ein kleines Detail (leerer Haken).
+   Übergang: die Lupe wächst zum Vollbild und gibt die ganze Karte frei.
+   ===================================================================== */
+export const FLAT_DETAIL_FRAMES = 300;
+
+export type DetailProps = {hook: Line[]; hookSub: string; after: Line[]; cardTitle: string; chips: [string, string]; driver: string;
+  rows: string[]; amount: string; paid: string; open: string; sumBefore: string; sumAfter: string; sub: string; claim: Line[]; pill: string; label: string};
+export const detailDefaults: DetailProps = {hook: [{t: 'Dein Fahrer'}, {t: 'zahlt drauf.', c: '#FF8A80'}], hookSub: 'Spritgeld fürs Auswärtsspiel: offen.',
+  after: [{t: 'Du siehst,'}, {t: 'wer offen ist.'}], cardTitle: 'Fahrgemeinschaft', chips: ['1 von 4 Plätzen frei', '3,50 € pro Person'], driver: 'Gefahren von dir',
+  rows: ['Jonas', 'Lea', 'Tom'], amount: '3,50 €', paid: 'Bezahlt', open: 'Offen', sumBefore: '7,00 € von 10,50 € erhalten', sumAfter: '10,50 € von 10,50 € erhalten',
+  sub: 'Zahlen per PayPal-Link. Du hakst ab.', claim: [{t: 'Spritgeld ohne'}, {t: 'Nachrennen.', c: C.acc}], pill: 'Kostenlos starten · safeslot.de', label: 'Beispielszene'};
+
+const Tick: React.FC<{on: boolean; scale?: number}> = ({on, scale = 1}) => (
+  <div style={{width: 68, height: 68, borderRadius: 18, boxSizing: 'border-box', background: on ? '#3FA866' : '#fff', border: on ? 'none' : '7px solid #E5534B',
+    display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${scale})`, flexShrink: 0}}>
+    {on ? <svg width="46" height="46" viewBox="0 0 24 24"><polyline points="4,13 9.5,18 20,6" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" /></svg> : null}
+  </div>
+);
+
+export const FlatDetail: React.FC<Partial<DetailProps>> = (props) => {
+  const P = {...detailDefaults, ...props};
+  const f = useCurrentFrame();
+  const T_OPEN = 90;
+  const T_TAP = 168;
+  const t = tw(f, T_OPEN, T_OPEN + 36, 0, 1, eio);
+  const done = f >= T_TAP + 3;
+  const ripple = tw(f, T_TAP, T_TAP + 20);
+  // Fokuspunkt = letzte Zeile der Karte (Haken + Name)
+  const fx = 295, fy = 1305;
+  const s = interpolate(t, [0, 1], [2.5 + 0.12 * tw(f, 0, T_OPEN, 0, 1, (x) => x), 1]);
+  const cx = 540 + (fx - 540) * t;
+  const cy = 1150 + (fy - 1150) * t;
+  const r = 420 + 1900 * t;
+  const lx = 540;
+  const ly = 1150;
+  const pop = 1 + 0.25 * Math.sin(Math.PI * tw(f, T_TAP + 3, T_TAP + 15, 0, 1, (x) => x));
+  return (
+    <AbsoluteFill>
+      <Bg color={C.dark} />
+      {/* Lupe / Vollbild */}
+      <AbsoluteFill style={{clipPath: `circle(${r}px at ${lx}px ${ly}px)`}}>
+        <Bg color={C.acc} />
+        <div style={{position: 'absolute', inset: 0, transformOrigin: '0 0', transform: `translate(${cx - fx * s}px, ${cy - fy * s}px) scale(${s})`}}>
+          <div style={{position: 'absolute', left: 90, top: 640, width: 900, height: 850, borderRadius: 48, background: '#fff'}}>
+            <div style={{position: 'absolute', left: 50, top: 46, fontFamily: H, fontWeight: 700, fontSize: 58, color: C.ink, letterSpacing: -1.5}}>{P.cardTitle}</div>
+            <div style={{position: 'absolute', left: 50, top: 144, display: 'flex', gap: 16}}>
+              {P.chips.map((c) => (
+                <div key={c} style={{padding: '14px 26px', borderRadius: 999, background: C.empty, fontFamily: B, fontWeight: 600, fontSize: 32, color: C.acc, whiteSpace: 'nowrap'}}>{c}</div>
+              ))}
+            </div>
+            <div style={{position: 'absolute', left: 50, top: 248, fontFamily: B, fontWeight: 500, fontSize: 32, color: '#8a8a8a'}}>{P.driver}</div>
+            {P.rows.slice(0, 3).map((n, i) => {
+              const last = i === Math.min(2, P.rows.length - 1);
+              const on = !last || done;
+              return (
+                <div key={n} style={{position: 'absolute', left: 40, width: 820, top: 310 + i * 138, height: 122, borderRadius: 28, background: C.empty,
+                  display: 'flex', alignItems: 'center', gap: 26, padding: '0 28px', boxSizing: 'border-box'}}>
+                  <Tick on={on} scale={last ? pop : 1} />
+                  <Avatar name={n} i={i} size={74} />
+                  <div style={{fontFamily: H, fontWeight: 600, fontSize: 46, color: C.ink}}>{n}</div>
+                  <div style={{marginLeft: 'auto', textAlign: 'right'}}>
+                    <div style={{fontFamily: H, fontWeight: 700, fontSize: 36, color: C.ink}}>{P.amount}</div>
+                    <div style={{fontFamily: B, fontWeight: 600, fontSize: 28, color: on ? C.green : '#C23A33'}}>{on ? P.paid : P.open}</div>
+                  </div>
+                </div>
+              );
+            })}
+            <div style={{position: 'absolute', left: 40, right: 40, top: 736, height: 84, borderRadius: 24, background: done ? C.greenSoft : '#fff',
+              display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: H, fontWeight: 700, fontSize: 40, color: done ? C.green : C.ink}}>
+              {done ? P.sumAfter : P.sumBefore}
+            </div>
+          </div>
+          {/* Tipp auf den Haken: Zeile 3, Haken-Mitte */}
+          {f >= T_TAP && ripple < 1 ? (
+            <div style={{position: 'absolute', left: 192 - 40 - ripple * 60, top: 1287 - 40 - ripple * 60, width: 80 + ripple * 120, height: 80 + ripple * 120,
+              borderRadius: '50%', border: `8px solid ${C.acc}`, opacity: 1 - ripple}} />
+          ) : null}
+        </div>
+      </AbsoluteFill>
+      {/* Lupenring */}
+      {t < 1 ? (
+        <div style={{position: 'absolute', left: lx - r - 14, top: ly - r - 14, width: (r + 14) * 2, height: (r + 14) * 2, boxSizing: 'border-box',
+          borderRadius: '50%', border: '28px solid #fff', opacity: 1 - tw(f, T_OPEN + 8, T_OPEN + 26)}} />
+      ) : null}
+      {/* Headlines */}
+      <div style={{position: 'absolute', top: 230, width: '100%'}}>
+        {f < T_OPEN + 10 ? (
+          <div style={{opacity: 1 - tw(f, T_OPEN, T_OPEN + 10)}}>
+            <Lines lines={P.hook} start={-20} stagger={2} size={126} color="#fff" />
+            <div style={{marginTop: 40}}><Sub text={P.hookSub} start={-20} color="rgba(255,255,255,0.75)" size={44} /></div>
+          </div>
+        ) : f >= T_OPEN + 24 ? (
+          <Lines lines={P.after} start={T_OPEN + 24} size={104} color="#fff" />
+        ) : null}
+      </div>
+      <div style={{position: 'absolute', top: 1580, width: '100%'}}>
+        <Sub text={f > T_OPEN + 40 ? P.sub : ''} start={T_OPEN + 40} color="#fff" size={44} />
+      </div>
+      {P.label && f < 228 ? <Label text={P.label} color="rgba(255,255,255,0.55)" /> : null}
+      <Outro start={228} ox={192} oy={1287} claim={P.claim} pill={P.pill} />
+      <LoopFade total={FLAT_DETAIL_FRAMES} color={C.dark} />
+    </AbsoluteFill>
+  );
+};
