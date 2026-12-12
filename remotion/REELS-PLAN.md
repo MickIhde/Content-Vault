@@ -51,7 +51,7 @@ Jedes Reel bekommt Sound. Übergangszeiten (Sekunden) je Vorlage:
 | SafeSlotVier | 4.1,7.6 |
 | SafeSlotTabelle | 3.3,7.7 |
 | SafeSlotTap | 0.5,3.7,7.5 |
-| SafeSlotDetail | 3.2,5.6,7.6 |
+| SafeSlotDetail | 3.2,5.6,7.3 |
 | AgenturDetailFlat | 3.7,7.7 |
 | AgenturUhr | 3.2,6.2,7.7 |
 | AgenturDrei | 4.4,7.6 |

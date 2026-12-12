@@ -34,15 +34,16 @@
  "sumBefore": "7,00 € von 10,50 € erhalten",
  "sumAfter": "10,50 € von 10,50 € erhalten",
  "sub": "Zahlen per PayPal-Link. Du hakst ab.",
- "claim": [
+ "label": "Beispielszene",
+ "ctaHead": [
   {
-   "t": "Spritgeld ohne"
+   "t": "Nächste Fahrt?"
   },
   {
-   "t": "Hinterherlaufen.",
-   "c": "#6A4FC8"
+   "t": "Trag sie ein."
   }
  ],
- "pill": "Kostenlos starten · safeslot.de",
- "label": "Beispielszene"
+ "ctaButton": "safeslot.de",
+ "ctaFree": "Kostenlos bis 25 Mitglieder",
+ "ctaBio": "Link in der Bio"
 }

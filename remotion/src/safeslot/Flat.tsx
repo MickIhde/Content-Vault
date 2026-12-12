@@ -497,12 +497,44 @@ export const FlatTap: React.FC<Partial<TapProps>> = (props) => {
    ===================================================================== */
 export const FLAT_DETAIL_FRAMES = 300;
 
+/** CTA: dunkle Fläche, große Aufforderung, ein großer Knopf, der angetippt wird */
+const DetailOutro: React.FC<{start: number; head: Line[]; button: string; free: string; bio: string}> = ({start, head, button, free, bio}) => {
+  const f = useCurrentFrame();
+  const btn = useSpring(start + 16, 11);
+  const tapAt = start + 40;
+  const press = f >= tapAt && f < tapAt + 6 ? 0.93 : 1;
+  const ripple = tw(f, tapAt, tapAt + 20);
+  if (f < start) return null;
+  const r = tw(f, start, start + 18, 0, 2300, eio);
+  return (
+    <AbsoluteFill style={{clipPath: `circle(${r}px at 192px 1287px)`}}>
+      <Bg color={C.dark} />
+      <div style={{position: 'absolute', top: 280, width: '100%', opacity: tw(f, start + 8, start + 18)}}>
+        <Wordmark fs={72} color="#fff" />
+      </div>
+      <div style={{position: 'absolute', top: 520, width: '100%'}}>
+        <Lines lines={head} start={start + 6} size={116} color="#fff" />
+      </div>
+      <div style={{position: 'absolute', left: 90, top: 940, width: 900, height: 210, borderRadius: 999, background: C.acc, color: '#fff', fontFamily: H, fontWeight: 700, fontSize: 104,
+        letterSpacing: -2, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${btn * press})`}}>{button}</div>
+      {f >= tapAt ? (
+        <div style={{position: 'absolute', left: 540 - 450 - ripple * 50, top: 940 - ripple * 50, width: 900 + ripple * 100, height: 210 + ripple * 100,
+          borderRadius: 999, border: '6px solid #9F8BEA', boxSizing: 'border-box', opacity: 1 - ripple}} />
+      ) : null}
+      <div style={{position: 'absolute', top: 1240, width: '100%'}}>
+        <Sub text={free} start={start + 20} color="#fff" size={52} />
+        <div style={{marginTop: 26}}><Sub text={bio} start={start + 26} color="#9F8BEA" size={44} /></div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 export type DetailProps = {hook: Line[]; hookSub: string; after: Line[]; cardTitle: string; chips: [string, string]; driver: string;
-  rows: string[]; amount: string; paid: string; open: string; sumBefore: string; sumAfter: string; sub: string; claim: Line[]; pill: string; label: string};
+  rows: string[]; amount: string; paid: string; open: string; sumBefore: string; sumAfter: string; sub: string; ctaHead: Line[]; ctaButton: string; ctaFree: string; ctaBio: string; label: string};
 export const detailDefaults: DetailProps = {hook: [{t: 'Dein Fahrer'}, {t: 'zahlt drauf.', c: '#FF8A80'}], hookSub: 'Spritgeld fürs Auswärtsspiel: offen.',
   after: [{t: 'Du siehst,'}, {t: 'wer offen ist.'}], cardTitle: 'Fahrgemeinschaft', chips: ['1 von 4 Plätzen frei', '3,50 € pro Person'], driver: 'Gefahren von dir',
   rows: ['Jonas', 'Lea', 'Tom'], amount: '3,50 €', paid: 'Bezahlt', open: 'Offen', sumBefore: '7,00 € von 10,50 € erhalten', sumAfter: '10,50 € von 10,50 € erhalten',
-  sub: 'Zahlen per PayPal-Link. Du hakst ab.', claim: [{t: 'Spritgeld ohne'}, {t: 'Nachrennen.', c: C.acc}], pill: 'Kostenlos starten · safeslot.de', label: 'Beispielszene'};
+  sub: 'Zahlen per PayPal-Link. Du hakst ab.', ctaHead: [{t: 'Nächste Fahrt?'}, {t: 'Trag sie ein.'}], ctaButton: 'safeslot.de', ctaFree: 'Kostenlos bis 25 Mitglieder', ctaBio: 'Link in der Bio', label: 'Beispielszene'};
 
 const Tick: React.FC<{on: boolean; scale?: number}> = ({on, scale = 1}) => (
   <div style={{width: 68, height: 68, borderRadius: 18, boxSizing: 'border-box', background: on ? '#3FA866' : '#fff', border: on ? 'none' : '7px solid #E5534B',
@@ -516,6 +548,7 @@ export const FlatDetail: React.FC<Partial<DetailProps>> = (props) => {
   const f = useCurrentFrame();
   const T_OPEN = 90;
   const T_TAP = 168;
+  const T_CTA = 219;
   const t = tw(f, T_OPEN, T_OPEN + 36, 0, 1, eio);
   const done = f >= T_TAP + 3;
   const ripple = tw(f, T_TAP, T_TAP + 20);
@@ -593,8 +626,8 @@ export const FlatDetail: React.FC<Partial<DetailProps>> = (props) => {
       <div style={{position: 'absolute', top: 1580, width: '100%'}}>
         <Sub text={f > T_OPEN + 40 ? P.sub : ''} start={T_OPEN + 40} color="#fff" size={44} />
       </div>
-      {P.label && f < 228 ? <Label text={P.label} color="rgba(255,255,255,0.55)" /> : null}
-      <Outro start={228} ox={192} oy={1287} claim={P.claim} pill={P.pill} />
+      {P.label && f < T_CTA ? <Label text={P.label} color="rgba(255,255,255,0.55)" /> : null}
+      <DetailOutro start={T_CTA} head={P.ctaHead} button={P.ctaButton} free={P.ctaFree} bio={P.ctaBio} />
       <LoopFade total={FLAT_DETAIL_FRAMES} color={C.dark} />
     </AbsoluteFill>
   );
