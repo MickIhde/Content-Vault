@@ -11,6 +11,9 @@ on:
         description: "Voice-over mit ElevenLabs (kostet Zeichen)"
         type: boolean
         default: true
+      reel:
+        description: "Nur Stimme auf ein Remotion-Reel legen: Pfad ohne Endung, z.B. remotion/content/safeslot-2026-12-13"
+        default: ""
 
 permissions:
   contents: write   # Release anlegen
@@ -20,7 +23,35 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  reel-voice:
+    if: ${{ inputs.reel != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      REEL: ${{ inputs.reel }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: ffmpeg
+        run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+
+      - name: Voice-over (ElevenLabs, Lenny)
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          test -n "$ELEVENLABS_API_KEY" || { echo "Secret ELEVENLABS_API_KEY fehlt"; exit 1; }
+          python3 video/vo_reel.py "$REEL.vo.json" "$REEL.beat.mp4" "$REEL.voice.mp4"
+
+      - name: Ergebnis in den Branch legen
+        run: |
+          git config user.name "Mick Ihde"
+          git config user.email "MickIhde@users.noreply.github.com"
+          git add "$REEL.voice.mp4"
+          git commit -m "Reel mit Stimme: $REEL"
+          git push
+
   render:
+    if: ${{ inputs.reel == '' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
