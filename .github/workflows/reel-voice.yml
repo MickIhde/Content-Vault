@@ -1,0 +1,43 @@
+name: Reel Voice
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Thema (video/vo/<thema>.json)"
+        required: true
+      video:
+        description: "Pfad zum fertigen Reel im Repo"
+        required: true
+
+permissions:
+  contents: write   # Release anlegen
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TOPIC: ${{ inputs.topic }}
+      VIDEO: ${{ inputs.video }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Stimme mischen (ElevenLabs, Lenny)
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          test -n "$ELEVENLABS_API_KEY" || { echo "Secret ELEVENLABS_API_KEY fehlt"; exit 1; }
+          python3 video/vo_reel.py "$TOPIC" "$VIDEO" reel-voice.mp4
+
+      - name: Release mit Ergebnis
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "voice-${TOPIC}-$(date -u +%Y%m%d-%H%M%S)" --title "Voice $TOPIC" --notes "Reel mit Stimme, wartet auf Freigabe" reel-voice.mp4
