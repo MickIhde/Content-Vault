@@ -489,3 +489,15 @@ Slide 6: [photo] Ich schaue zuerst aufs Handy. | Badge Kostenloser Check.
 Slide 7: [cta] Wie sieht eure Seite unterwegs aus? | Ich prüfe sie kostenlos, so wie eure Kundschaft: am Handy. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-11_story, 12:00): Am Rechner [[schön.]] | Zuletzt geprüft: am Rechner oder am Handy? (A/B-Antwortkarten, per DM)
+
+## 2026-12-13 – Website (v3, Veröffentlichung 2026-12-14 08:00)
+Winkel: Perspektivwechsel/Innensicht Verein (eine Person ist die Website: Sabine) | Einstieg: hook-Aussage | Foto: 0, card (Check: entfällt, CTA-Avatar: 1) | first: dark
+Slide 1: [hook] Eure Website heißt Sabine. | Sie antwortet abends, am Wochenende und an der Supermarktkasse.
+Slide 2: [notif] Sabines Feierabend. | Beispiel: drei Nachrichten am Abend (Kinderturnen, Beitrag, vorbeikommen).
+Slide 3: [text] Das ist nicht ihr Job. | Die Antworten ändern sich selten und gehören auf die Seite.
+Slide 4: [split] Wer antwortet um 22 Uhr? | Sabine vs. eure Seite (Beispiel).
+Slide 5: [selftest] Wer ist bei euch die Sabine? | Eine Person, die alle fragen? Ständig dasselbe? Fehlt die Antwort ohne sie?
+Slide 6: [photo] Ich baue Seiten, die Sabine entlasten. | Badge Kostenloser Check.
+Slide 7: [cta] Gebt Sabine ihren Feierabend zurück. | Ich prüfe eure Seite kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-13_story, abends nach Freigabe): Wer ist [[Sabine?]] | Wer beantwortet bei euch [[alle Fragen?]] (A/B per DM)
