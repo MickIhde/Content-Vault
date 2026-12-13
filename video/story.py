@@ -19,13 +19,21 @@ STORIES = {
              ["Morgen,", "9 Uhr:", "Zusagen ohne Konto."], "Neues Video auf unserem Kanal"),
 }
 
+STORIES["lotto"] = (["16 aufgebaut.", "7 gekommen.", "Kennst du?"], [WHITE, WHITE, RED2], "Ja oder Nein? Antwort per DM",
+                    ["Morgen,", "18:30:", "Schluss mit Trainer-Lotto."], "Neues Video auf unserem Kanal")
+
 # Welche App-Szene zum Thema passt
 FEATURE = {"chat": "f1", "stunden": "f4", "termin": "f2", "warteliste": "f3", "gast": "f5"}
+FEATURE["lotto"] = "f1"
+# Ankuendigung aufs naechste Reel, als Pille auf Slide 1
+BADGE = {"lotto": "Morgen, 18:30: neues Video"}
 # Weg zum Ausprobieren (gleich fuer alle Themen)
 START = [("Verein anlegen", "Name eintragen, fertig"), ("Link teilen", "Mitglieder treten mit dem Handy bei"), ("Erstes Treffen planen", "Zusagen mit einem Tipp")]
 
 # Themen mit eigenem Weg zum Ausprobieren
 START_JE = {"gast": [("Verein anlegen", "kostenlos bis 25 Mitglieder"), ("Probetraining eintragen", "Tag, Uhrzeit, Ort"), ("Link verschicken", "und selbst als Gast testen")]}
+
+START_JE["lotto"] = [("Verein anlegen", "kostenlos bis 25 Mitglieder"), ("Link teilen", "Mitglieder treten mit dem Handy bei"), ("Training planen", "und live sehen, wer kommt")]
 
 # Mehrwert-Slide (aktuell nicht in der Reihe, bleibt fuer spaetere Tage): 3 Tipps, die auch ohne Safeslot funktionieren
 TIPPS = {
@@ -50,11 +58,12 @@ def render(topic, outdir=None):
     for i, (fn, dur, _) in enumerate(slides, 1):
         p = os.path.join(outdir, f"story_{topic}_{i}.png")
         im = fn(dur - 0.15).convert("RGB")
-        if i == len(slides):  # CTA: Hinweis auf den Link in der Bio
-            from PIL import ImageDraw, ImageFont
+        from PIL import ImageDraw, ImageFont
+        text = "Link in der Bio" if i == len(slides) else BADGE.get(topic) if i == 1 else None
+        if text:  # Pille unten: Teaser (Slide 1) bzw. Link-Hinweis (CTA)
             d = ImageDraw.Draw(im, "RGBA")
             f = ImageFont.truetype(os.path.join(FD, "Lexend-600.ttf"), 46)
-            t = "Link in der Bio"; w = d.textlength(t, font=f)
+            t = text; w = d.textlength(t, font=f)
             x0, y0 = (im.width - w) / 2 - 48, 1690
             d.rounded_rectangle((x0, y0, x0 + w + 96, y0 + 104), 52, fill=(255, 255, 255, 255))
             d.text((im.width / 2, y0 + 52), t, font=f, fill=(106, 76, 200), anchor="mm")
