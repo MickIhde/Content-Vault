@@ -22,6 +22,7 @@ import {SafeSlotStundenPremium, SS_STUNDEN_FRAMES, AgenturSonntagPremium, AG_SON
 import {FlatZaehler, FLAT_ZAEHLER_FRAMES, FlatVier, FLAT_VIER_FRAMES, FlatTabelle, FLAT_TABELLE_FRAMES, FlatTap, FLAT_TAP_FRAMES} from './safeslot/Flat';
 import {SafeSlotFahrtPremium, SS_FAHRT_FRAMES} from './premium/Fahrt';
 import {SafeSlotLottoPremium, SS_LOTTO_FRAMES} from './premium/Lotto';
+import {SafeSlotHallePremium, SS_HALLE_FRAMES} from './premium/Halle';
 import {AgenturDrei, AG_DREI_FRAMES, AgenturDetail, AG_DETAIL_FRAMES as AG_DETAIL_FLAT_FRAMES, AgenturUhr, AG_UHR_FRAMES} from './agentur/Flat';
 import safeslotStunden from '../content/safeslot-stunden.json';
 import agenturPflege from '../content/agentur-pflege.json';
@@ -61,6 +62,7 @@ export const Root: React.FC = () => (
     <Composition id="PremiumDetail" component={AgenturDetailPremium} durationInFrames={AG_DETAIL_FRAMES} {...base} />
     <Composition id="SafeSlotFahrt" component={SafeSlotFahrtPremium} durationInFrames={SS_FAHRT_FRAMES} {...base} />
     <Composition id="SafeSlotLotto" component={SafeSlotLottoPremium} durationInFrames={SS_LOTTO_FRAMES} {...base} />
+    <Composition id="SafeSlotHalle" component={SafeSlotHallePremium} durationInFrames={SS_HALLE_FRAMES} {...base} />
     <Composition id="PremiumSplit" component={SafeSlotSplitPremium} durationInFrames={SS_SPLIT_FRAMES} {...base} />
     <Composition id="SafeSlotZaehler" component={FlatZaehler} durationInFrames={FLAT_ZAEHLER_FRAMES} {...base} />
     <Composition id="SafeSlotVier" component={FlatVier} durationInFrames={FLAT_VIER_FRAMES} {...base} />
