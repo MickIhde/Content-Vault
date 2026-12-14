@@ -264,7 +264,7 @@ export const AgenturDetail: React.FC<Partial<DetailProps>> = (props) => {
         const flip = tw(f, T_CUT + i * 2, T_CUT + i * 2 + 14, 0, 90, Easing.in(Easing.cubic));
         if (flip >= 90) return null;
         return (
-          <div key={i} style={{position: 'absolute', left: 0, top: i * h, width: 1080, height: h, overflow: 'hidden', transform: `perspective(1200px) rotateX(${flip}deg)`, transformOrigin: '50% 0%'}}>
+          <div key={i} style={{position: 'absolute', left: 0, top: i * h, width: 1080, height: h, overflow: 'hidden', transform: flip > 0 ? `perspective(1200px) rotateX(${flip}deg)` : undefined, transformOrigin: '50% 0%'}}>
             <div style={{position: 'absolute', left: 0, top: -i * h, width: 1080, height: 1920}}>
               <Bg />
               <AbsoluteFill style={{transform: `scale(${zoom})`, transformOrigin: '540px 1490px'}}>
