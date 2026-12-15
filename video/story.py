@@ -22,11 +22,16 @@ STORIES = {
 STORIES["lotto"] = (["16 aufgebaut.", "7 gekommen.", "Kennst du?"], [WHITE, WHITE, RED2], "Ja oder Nein? Antwort per DM",
                     ["Morgen,", "18:30:", "Schluss mit Trainer-Lotto."], "Neues Video auf unserem Kanal")
 
+STORIES["stille"] = (["Läufst du", "Zusagen", "noch einzeln", "hinterher?"], [WHITE, WHITE, WHITE, RED2], "Ja oder Nein? Antwort per DM",
+                     ["Morgen,", "18:30:", "Schweigen ist kein Ja."], "Neues Video auf unserem Kanal")
+
 # Welche App-Szene zum Thema passt
 FEATURE = {"chat": "f1", "stunden": "f4", "termin": "f2", "warteliste": "f3", "gast": "f5"}
 FEATURE["lotto"] = "f1"
+FEATURE["stille"] = "f1"
 # Ankuendigung aufs naechste Reel, als Pille auf Slide 1
 BADGE = {"lotto": "Morgen, 18:30: neues Video"}
+BADGE["stille"] = "Morgen, 18:30: neues Video"
 # Weg zum Ausprobieren (gleich fuer alle Themen)
 START = [("Verein anlegen", "Name eintragen, fertig"), ("Link teilen", "Mitglieder treten mit dem Handy bei"), ("Erstes Treffen planen", "Zusagen mit einem Tipp")]
 
@@ -34,6 +39,8 @@ START = [("Verein anlegen", "Name eintragen, fertig"), ("Link teilen", "Mitglied
 START_JE = {"gast": [("Verein anlegen", "kostenlos bis 25 Mitglieder"), ("Probetraining eintragen", "Tag, Uhrzeit, Ort"), ("Link verschicken", "und selbst als Gast testen")]}
 
 START_JE["lotto"] = [("Verein anlegen", "kostenlos bis 25 Mitglieder"), ("Link teilen", "Mitglieder treten mit dem Handy bei"), ("Training planen", "und live sehen, wer kommt")]
+
+START_JE["stille"] = [("Verein anlegen", "kostenlos bis 25 Mitglieder"), ("Link teilen", "Mitglieder treten mit dem Handy bei"), ("Offene erinnern", "alle mit einem Tipp")]
 
 # Mehrwert-Slide (aktuell nicht in der Reihe, bleibt fuer spaetere Tage): 3 Tipps, die auch ohne Safeslot funktionieren
 TIPPS = {
