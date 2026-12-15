@@ -501,3 +501,15 @@ Slide 6: [photo] Ich baue Seiten, die Sabine entlasten. | Badge Kostenloser Chec
 Slide 7: [cta] Gebt Sabine ihren Feierabend zurück. | Ich prüfe eure Seite kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-13_story, abends nach Freigabe): Wer ist [[Sabine?]] | Wer beantwortet bei euch [[alle Fragen?]] (A/B per DM)
+
+## 2026-12-15 – Website (v3, Veröffentlichung 2026-12-16 08:00)
+Winkel: Innensicht Gastro (die eine Person mit dem Aber entscheidet, wohin sechs gehen; Restaurant, Café) | Einstieg: hook-Frage | Foto: 0, Vollbild (neutrales Bild; CTA-Avatar: 0) | first: light
+Slide 1: [hook] Was kostet ein Veto? | Am Tisch für sechs: sechs Gäste.
+Slide 2: [text] Die eine Person mit dem Aber. | Vegan, glutenfrei, Rollstuhl, Hund, Kleinkind: passt es für sie nicht, kommt oft der ganze Tisch nicht.
+Slide 3: [stack] Fünf Fragen mit Vetorecht. | Essen, Eingang, Kinder, Hund, Bezahlen (Beispiele).
+Slide 4: [split] Gleiche Küche, zwei Seiten. | Schweigt (Karte als Foto, nichts zum Eingang) vs. Antwortet (Veganes markiert, Stufe genannt), Beispiel.
+Slide 5: [selftest] Übersteht ihr das Veto? | Essen ohne Fleisch/Gluten? Stufe? Hund, Hochstuhl, Karte?
+Slide 6: [photo] Auch ein Nein gehört online. | Badge Kostenloser Check.
+Slide 7: [cta] Was verschweigt eure Seite? | Ich prüfe sie kostenlos, mit den Augen der Person mit dem Aber. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-15_story, 12:00): Tisch für [[sechs?]] | Wer bestimmt bei euch, wo [[gegessen]] wird? (A/B per DM)
