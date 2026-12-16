@@ -513,3 +513,15 @@ Slide 6: [photo] Auch ein Nein gehört online. | Badge Kostenloser Check.
 Slide 7: [cta] Was verschweigt eure Seite? | Ich prüfe sie kostenlos, mit den Augen der Person mit dem Aber. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-15_story, 12:00): Tisch für [[sechs?]] | Wer bestimmt bei euch, wo [[gegessen]] wird? (A/B per DM)
+
+## 2026-12-16 – Website (v3) (Veröffentlichung 2026-12-17 08:00)
+Winkel: Perspektivwechsel: sagen, was man nicht macht (Handwerk, Elektrobetrieb) | Einstieg: hook-Aussage | Foto: 0, card (CTA-Avatar: 0) | first: dark
+Slide 1: [hook] Schreibt auf, was ihr nicht macht. | Ein Absatz für eure Website, der ein bisschen Mut braucht.
+Slide 2: [text] „Wir machen alles“ sagt nichts. | Wer alles verspricht, bekommt jede Anfrage und muss selbst absagen.
+Slide 3: [notif] Drei Anfragen, drei Absagen. | Beispiel Elektrobetrieb: zu weit, falsches Gewerk, zu kurzfristig.
+Slide 4: [split] Gleicher Betrieb, zwei Ansagen. | Alles für alle vs. Klar gesagt (Beispiel).
+Slide 5: [selftest] Traut sich eure Seite ein Nein? | Wie weit? Was nicht? Wie lange dauern Termine?
+Slide 6: [photo] Ein klares Nein ist auch Service. | Badge Kostenloser Check.
+Slide 7: [cta] Sagt eure Seite, was zu euch passt? | Ich prüfe sie kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-16_story, 12:00): Mut zum [[Nein.]] | Unpassende Anfrage: absagen oder [[machen?]] (A/B per DM)
