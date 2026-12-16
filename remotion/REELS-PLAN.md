@@ -73,6 +73,7 @@ Jedes Reel bekommt Sound. Übergangszeiten (Sekunden) je Vorlage:
 | AgenturDrei | 4.4,7.6 |
 | SafeSlotLotto | 0.2,3.5,7.0 |
 | SafeSlotStille | 0.2,3.33,5.5,7.33 |
+| SafeSlotHalle | 0.2,3.33,5.2,7.33 |
 
 ```bash
 python3 remotion/scripts/sound.py --dur 10 --hits <hits> --seed <Tag des Monats> --out remotion/out/sound.wav
