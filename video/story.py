@@ -1,7 +1,7 @@
 """Stumme Story-Slides (1080x1920 PNG) fuer Follower: Hook, Teaser aufs Reel, CTA."""
 import os, sys
 import render4 as R4
-from render4 import make_hook, make_steps, reuse, WHITE, RED2, ACC
+from render4 import make_hook, make_points, make_steps, reuse, WHITE, RED2, ACC
 
 BRAND = os.environ.get("BRAND_DIR", os.path.dirname(os.path.abspath(__file__)))
 
@@ -25,6 +25,9 @@ STORIES["lotto"] = (["16 aufgebaut.", "7 gekommen.", "Kennst du?"], [WHITE, WHIT
 STORIES["stille"] = (["Läufst du", "Zusagen", "noch einzeln", "hinterher?"], [WHITE, WHITE, WHITE, RED2], "Ja oder Nein? Antwort per DM",
                      ["Morgen,", "18:30:", "Schweigen ist kein Ja."], "Neues Video auf unserem Kanal")
 
+STORIES["halle"] = (["Halle zu.", "Telefonkette", "bei euch", "noch?"], [WHITE, WHITE, WHITE, RED2], "Ja oder Nein? Antwort per DM",
+                    ["Morgen,", "18:30:", "Halle zu. Text fertig."], "Neues Video auf unserem Kanal")
+
 # Welche App-Szene zum Thema passt
 FEATURE = {"chat": "f1", "stunden": "f4", "termin": "f2", "warteliste": "f3", "gast": "f5"}
 FEATURE["lotto"] = "f1"
@@ -32,6 +35,9 @@ FEATURE["stille"] = "f1"
 # Ankuendigung aufs naechste Reel, als Pille auf Slide 1
 BADGE = {"lotto": "Morgen, 18:30: neues Video"}
 BADGE["stille"] = "Morgen, 18:30: neues Video"
+BADGE["halle"] = "Morgen, 18:30: neues Video"
+# Eigene App-Slide (Slide 2), wenn keine fertige Szene passt
+APP = {"halle": (["Fällt aus?", "Ein Ort für alle."], [("Treffen absagen", "steht sofort als „Fällt aus“ da"), ("Keine Zusagen mehr", "Antworten sind geschlossen"), ("Ankündigung vorbereitet", "du prüfst sie und sendest")])}
 # Weg zum Ausprobieren (gleich fuer alle Themen)
 START = [("Verein anlegen", "Name eintragen, fertig"), ("Link teilen", "Mitglieder treten mit dem Handy bei"), ("Erstes Treffen planen", "Zusagen mit einem Tipp")]
 
@@ -39,6 +45,8 @@ START = [("Verein anlegen", "Name eintragen, fertig"), ("Link teilen", "Mitglied
 START_JE = {"gast": [("Verein anlegen", "kostenlos bis 25 Mitglieder"), ("Probetraining eintragen", "Tag, Uhrzeit, Ort"), ("Link verschicken", "und selbst als Gast testen")]}
 
 START_JE["lotto"] = [("Verein anlegen", "kostenlos bis 25 Mitglieder"), ("Link teilen", "Mitglieder treten mit dem Handy bei"), ("Training planen", "und live sehen, wer kommt")]
+
+START_JE["halle"] = [("Verein anlegen", "kostenlos bis 25 Mitglieder"), ("Link teilen", "Mitglieder treten mit dem Handy bei"), ("Training planen", "und im Notfall absagen")]
 
 START_JE["stille"] = [("Verein anlegen", "kostenlos bis 25 Mitglieder"), ("Link teilen", "Mitglieder treten mit dem Handy bei"), ("Offene erinnern", "alle mit einem Tipp")]
 
@@ -56,7 +64,7 @@ def render(topic, outdir=None):
     hl, hc, hs, tl_, ts = STORIES[topic]
     slides = [
         make_hook(hl, hc, hs, 4.0),
-        reuse(FEATURE[topic], 3.5),                       # die App in Aktion
+        make_points(*APP[topic], None, ACC, 6.5) if topic in APP else reuse(FEATURE[topic], 3.5),  # die App in Aktion
         make_steps(["In 2 Minuten", "startklar."], START_JE.get(topic, START), ACC, 8.0),  # Weg zum Ausprobieren
         reuse("cta", 4.0),
     ]

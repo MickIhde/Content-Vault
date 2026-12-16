@@ -3,3 +3,4 @@
 Eine Zeile pro eingereihtem Reel: `<Veröffentlichungsdatum> · <Account> · <Vorlage> · <Hook>`
 2026-12-14 · safeslot · SafeSlotLotto · Dein Trainer spielt Lotto.
 2026-12-16 · safeslot · SafeSlotStille · Schweigen ist kein Ja.
+2026-12-17 · safeslot · SafeSlotHalle · Halle zu. Training heute.
