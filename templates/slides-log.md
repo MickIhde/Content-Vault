@@ -525,3 +525,15 @@ Slide 6: [photo] Ein klares Nein ist auch Service. | Badge Kostenloser Check.
 Slide 7: [cta] Sagt eure Seite, was zu euch passt? | Ich prüfe sie kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-16_story, 12:00): Mut zum [[Nein.]] | Unpassende Anfrage: absagen oder [[machen?]] (A/B per DM)
+
+## 2026-12-17 – Website (v3) (Veröffentlichung 2026-12-18 08:00)
+Winkel: Ding als Hauptfigur/Vergleich Laden (Türsteher vor der Seite am Handy; Friseursalon) | Einstieg: hook-Frage | Foto: 0, Vollbild (CTA-Avatar: 0) | first: light
+Slide 1: [hook] Wie viele Türsteher hat eure Seite? | Alles, was am Handy vor dem eigentlichen Anliegen kommt.
+Slide 2: [text] Stellt euch das im Laden vor. | Cookies, Newsletter, Film: Ihr wärt längst wieder draußen.
+Slide 3: [stack] Die üblichen Türsteher. | Cookie-Banner, Newsletter-Fenster, Titelbild, Startanimation, dahinter die Öffnungszeiten.
+Slide 4: [split] Ein Salon, zwei Eingänge. | Bewacht vs. Offen (Beispiel Friseursalon).
+Slide 5: [selftest] Macht den Türtest am Handy. | Wie oft tippen? Sofort Text? Jedes Fenster nötig?
+Slide 6: [photo] Ich baue lieber offene Türen. | Badge Kostenloser Check.
+Slide 7: [cta] Was steht bei euch im Weg? | Ich prüfe eure Seite kostenlos, am Handy. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-17_story, 12:00): Hier kommt keiner [[rein.]] | Ein Fenster poppt auf: lesen oder wegdrücken? (A/B per DM)
