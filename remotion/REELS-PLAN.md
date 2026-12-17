@@ -33,6 +33,10 @@ Die Wochentags-Mechanik (Zähler, Vier, Tabelle, Tap, Split, Uhr, Detail) ist nu
 
 Agentur-Reels: gleiche Bewegungssprache (einschlagende Wörter, Wendepunkt mit Effekt, Button-CTA), aber im Agentur-Look (Papier/Tinte/Grün, Inter). Die Agentur-Vorlagen sind bereits textgetrieben; trotzdem Szene, Hook und Wendepunkt pro Reel neu.
 
+## Stories (SafeSlot): immer Premium
+
+Mick will die Stories immer im Premium-Look. Pro Lauf eine neue `src/premium/Stories<Thema>.tsx` (4 Standbilder, Frame 0..3, 1080x1920, Vorbild `StoriesGelesen.tsx`: Hintergrund, Karten, Farben wie im Reel, Inhalt neu), in `Root.tsx` mit `durationInFrames={4}` registrieren und je Bild mit `npx remotion still` rendern. `video/story.py` nur noch als Notnagel.
+
 ## Vorlagen und Texte
 
 Jede Vorlage nimmt ihre Texte als Props (JSON). Felder und Standardwerte stehen im Code:
@@ -74,6 +78,7 @@ Jedes Reel bekommt Sound. Übergangszeiten (Sekunden) je Vorlage:
 | SafeSlotLotto | 0.2,3.5,7.0 |
 | SafeSlotStille | 0.2,3.33,5.5,7.33 |
 | SafeSlotHalle | 0.2,3.33,5.2,7.33 |
+| SafeSlotGelesen | 0.2,3.33,5.27,7.33 |
 
 ```bash
 python3 remotion/scripts/sound.py --dur 10 --hits <hits> --seed <Tag des Monats> --out remotion/out/sound.wav

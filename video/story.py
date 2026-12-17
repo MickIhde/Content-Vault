@@ -28,6 +28,9 @@ STORIES["stille"] = (["Läufst du", "Zusagen", "noch einzeln", "hinterher?"], [W
 STORIES["halle"] = (["Halle zu.", "Telefonkette", "bei euch", "noch?"], [WHITE, WHITE, WHITE, RED2], "Ja oder Nein? Antwort per DM",
                     ["Morgen,", "18:30:", "Halle zu. Text fertig."], "Neues Video auf unserem Kanal")
 
+STORIES["gelesen"] = (["„Hab ich", "nicht gesehen.“", "Kennst du", "den Satz?"], [WHITE, WHITE, WHITE, RED2], "Ja oder Nein? Antwort per DM",
+                      ["Morgen,", "18:30:", "Stand doch im Chat."], "Neues Video auf unserem Kanal")
+
 # Welche App-Szene zum Thema passt
 FEATURE = {"chat": "f1", "stunden": "f4", "termin": "f2", "warteliste": "f3", "gast": "f5"}
 FEATURE["lotto"] = "f1"
@@ -36,8 +39,10 @@ FEATURE["stille"] = "f1"
 BADGE = {"lotto": "Morgen, 18:30: neues Video"}
 BADGE["stille"] = "Morgen, 18:30: neues Video"
 BADGE["halle"] = "Morgen, 18:30: neues Video"
+BADGE["gelesen"] = "Morgen, 18:30: neues Video"
 # Eigene App-Slide (Slide 2), wenn keine fertige Szene passt
 APP = {"halle": (["Fällt aus?", "Ein Ort für alle."], [("Treffen absagen", "steht sofort als „Fällt aus“ da"), ("Keine Zusagen mehr", "Antworten sind geschlossen"), ("Ankündigung vorbereitet", "du prüfst sie und sendest")])}
+APP["gelesen"] = (["Wichtig?", "Lass es bestätigen."], [("Ankündigung schreiben", "und Lesebestätigung verlangen"), ("Mitglieder tippen einmal", "„Gelesen bestätigen“"), ("Du siehst den Stand", "wer bestätigt hat")])
 # Weg zum Ausprobieren (gleich fuer alle Themen)
 START = [("Verein anlegen", "Name eintragen, fertig"), ("Link teilen", "Mitglieder treten mit dem Handy bei"), ("Erstes Treffen planen", "Zusagen mit einem Tipp")]
 
@@ -49,6 +54,8 @@ START_JE["lotto"] = [("Verein anlegen", "kostenlos bis 25 Mitglieder"), ("Link t
 START_JE["halle"] = [("Verein anlegen", "kostenlos bis 25 Mitglieder"), ("Link teilen", "Mitglieder treten mit dem Handy bei"), ("Training planen", "und im Notfall absagen")]
 
 START_JE["stille"] = [("Verein anlegen", "kostenlos bis 25 Mitglieder"), ("Link teilen", "Mitglieder treten mit dem Handy bei"), ("Offene erinnern", "alle mit einem Tipp")]
+
+START_JE["gelesen"] = [("Verein anlegen", "kostenlos bis 25 Mitglieder"), ("Link teilen", "Mitglieder treten mit dem Handy bei"), ("Ankündigung senden", "mit Lesebestätigung")]
 
 # Mehrwert-Slide (aktuell nicht in der Reihe, bleibt fuer spaetere Tage): 3 Tipps, die auch ohne Safeslot funktionieren
 TIPPS = {
