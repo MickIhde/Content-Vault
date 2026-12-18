@@ -537,3 +537,15 @@ Slide 6: [photo] Ich baue lieber offene Türen. | Badge Kostenloser Check.
 Slide 7: [cta] Was steht bei euch im Weg? | Ich prüfe eure Seite kostenlos, am Handy. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-17_story, 12:00): Hier kommt keiner [[rein.]] | Ein Fenster poppt auf: lesen oder wegdrücken? (A/B per DM)
+
+## 2026-12-18 – Website (v3) (Veröffentlichung 2026-12-19 08:00)
+Winkel: eigene Arbeitsweise (Übergabe: die erste Änderung macht die Kundschaft selbst; Verein) | Einstieg: hook-Aussage | Foto: 1, Vollbild (CTA-Avatar: 0) | first: dark
+Slide 1: [hook] Ihr macht die erste Änderung. | Die macht ihr. Zur Übergabe, ich sitze daneben.
+Slide 2: [text] Geliehen ist nicht eure Seite. | Muss für jeden Satz jemand anderes ran, gehört sie euch nur auf dem Papier.
+Slide 3: [notif] Für einen Satz. Drei Nachrichten. | Beispiel: drei Nachrichten an den Webdesigner wegen der Öffnungszeiten.
+Slide 4: [split] Übergabe, zweimal. | Nur übergeben vs. Selbst geändert (Beispiel).
+Slide 5: [selftest] Wer ändert bei euch den Satz? | Öffnungszeiten selbst ändern? Ohne Fragen? Wie lange dauert es heute?
+Slide 6: [photo] Ihr ändert selbst. Ich mache es möglich. | Badge Kostenloser Check.
+Slide 7: [cta] Könnt ihr eure Seite selbst ändern? | Ich prüfe es kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-18_story, 12:00): Erste Änderung? [[Von euch!]] | Könnt ihr eure Seite [[selbst]] ändern? (Antwortkarten Ja, selbst / Nein, ich frage; per DM)
