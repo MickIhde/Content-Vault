@@ -27,6 +27,8 @@ import {SafeSlotHallePremium, SS_HALLE_FRAMES} from './premium/Halle';
 import {StoriesHalle} from './premium/StoriesHalle';
 import {StoriesGelesen} from './premium/StoriesGelesen';
 import {SafeSlotGelesenPremium, SS_GELESEN_FRAMES} from './premium/Gelesen';
+import {SafeSlotNachrueckt, SS_NACHRUECKT_FRAMES} from './premium/Nachrueckt';
+import {StoriesNachrueckt} from './premium/StoriesNachrueckt';
 import {AgenturDrei, AG_DREI_FRAMES, AgenturDetail, AG_DETAIL_FRAMES as AG_DETAIL_FLAT_FRAMES, AgenturUhr, AG_UHR_FRAMES} from './agentur/Flat';
 import safeslotStunden from '../content/safeslot-stunden.json';
 import agenturPflege from '../content/agentur-pflege.json';
@@ -70,6 +72,8 @@ export const Root: React.FC = () => (
     <Composition id="SafeSlotHalle" component={SafeSlotHallePremium} durationInFrames={SS_HALLE_FRAMES} {...base} />
     <Composition id="SafeSlotStoriesHalle" component={StoriesHalle} durationInFrames={4} {...base} />
     <Composition id="SafeSlotStoriesGelesen" component={StoriesGelesen} durationInFrames={4} {...base} />
+    <Composition id="SafeSlotNachrueckt" component={SafeSlotNachrueckt} durationInFrames={SS_NACHRUECKT_FRAMES} {...base} />
+    <Composition id="SafeSlotStoriesNachrueckt" component={StoriesNachrueckt} durationInFrames={4} {...base} />
     <Composition id="SafeSlotGelesen" component={SafeSlotGelesenPremium} durationInFrames={SS_GELESEN_FRAMES} {...base} />
     <Composition id="PremiumSplit" component={SafeSlotSplitPremium} durationInFrames={SS_SPLIT_FRAMES} {...base} />
     <Composition id="SafeSlotZaehler" component={FlatZaehler} durationInFrames={FLAT_ZAEHLER_FRAMES} {...base} />
