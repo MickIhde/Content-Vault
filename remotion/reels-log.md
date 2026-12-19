@@ -6,3 +6,4 @@ Eine Zeile pro eingereihtem Reel: `<Veröffentlichungsdatum> · <Account> · <Vo
 2026-12-17 · safeslot · SafeSlotHalle · Halle zu. Training heute.
 2026-12-18 · safeslot · SafeSlotGelesen · „Stand doch im Chat.“
 2026-12-19 · safeslot · SafeSlotNachrueckt · 23:47. Einer sagt ab.
+2026-12-20 · safeslot · SafeSlotGast · Dieser Punkt. Kein Mitglied.
