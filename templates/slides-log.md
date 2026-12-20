@@ -549,3 +549,15 @@ Slide 6: [photo] Ihr ändert selbst. Ich mache es möglich. | Badge Kostenloser 
 Slide 7: [cta] Könnt ihr eure Seite selbst ändern? | Ich prüfe es kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-18_story, 12:00): Erste Änderung? [[Von euch!]] | Könnt ihr eure Seite [[selbst]] ändern? (Antwortkarten Ja, selbst / Nein, ich frage; per DM)
+
+## 2026-12-20 – Website (v3) (Veröffentlichung 2026-12-21 08:00)
+Winkel: Mythos/typischer Satz + Innensicht Verein (Insider-Wissen, das Neuen fehlt; Halle, Eingang, Ansprechperson) | Einstieg: quote | Foto: 0, card (neutrales Bild) | first: light
+Slide 1: [quote] Das weiß man doch. | Jedes Mitglied, seit zehn Jahren.
+Slide 2: [text] Man weiß es. Neue wissen es nicht. | Halle, Eingang, Gruppenleitung liegen im Kopf der Mitglieder, nicht auf der Seite.
+Slide 3: [split] Erster Abend, zweimal. | Nur für Insider (Dienstags Halle, Hintereingang, Vorname) vs. Für Neue gedacht (Adresse mit Karte, Mitbringen, Name und Gesicht), Beispiel.
+Slide 4: [selftest] Würde ein Neuer euch finden? | Wo genau die Halle ist? Was mitbringen? Wen ansprechen?
+Slide 5: [check] So sieht mein Check aus. | Beispielverein: Handy ok, Halle und Eingang nur „die Halle“, Probetraining Mitbringen fehlt, Ansprechperson nur Vorname, und noch mehr.
+Slide 6: [photo] Ich lese eure Seite wie ein Neuer. | Badge Kostenloser Check.
+Slide 7: [cta] Wüsste ein Neuer, wo er hinmuss? | Ich prüfe eure Seite kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-20_story, sofort nach spätem Freigabe): Das weiß [[man.]] | Weiß ein Neuer, wo er [[hinmuss]]? (A/B per DM)
