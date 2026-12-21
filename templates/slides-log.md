@@ -561,3 +561,15 @@ Slide 6: [photo] Ich lese eure Seite wie ein Neuer. | Badge Kostenloser Check.
 Slide 7: [cta] Wüsste ein Neuer, wo er hinmuss? | Ich prüfe eure Seite kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-20_story, sofort nach spätem Freigabe): Das weiß [[man.]] | Weiß ein Neuer, wo er [[hinmuss]]? (A/B per DM)
+
+## 2026-12-21 – Website (v3) (Veröffentlichung 2026-12-22 08:00)
+Winkel: Ding als Hauptfigur (der Elternbrief im Schulranzen; Schule) | Einstieg: hook-Aussage | Foto: 1, Vollbild (CTA-Avatar: 0) | first: dark
+Slide 1: [hook] Der Elternbrief lebt gefährlich. | Eine kurze Biografie aus dem Schulranzen.
+Slide 2: [stack] Sein Lebenslauf. | Kopiert, Eingepackt, Zerknüllt, Gefunden (Beispiel).
+Slide 3: [text] Ein Kind ist kein Postbote. | Auf Papier hängt der Termin am Ranzen, auf der Website sehen Eltern selbst nach.
+Slide 4: [split] Ein Termin, zwei Wege. | Nur Zettel vs. Auch online (Beispiel).
+Slide 5: [selftest] Überlebt euer Brief den Ranzen? | Termin online? Letzter Elternbrief sofort zu finden? Am Handy lesbar?
+Slide 6: [photo] Meine Seiten kann keiner zerknüllen. | Badge Kostenloser Check.
+Slide 7: [cta] Wo landen eure Elternbriefe? | Ich prüfe eure Schulseite kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-21_story, 12:00): Zerknüllt. [[Gelesen?]] | Letzter Elternbrief: wo ist er jetzt? (A/B per DM)
