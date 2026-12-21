@@ -8,3 +8,4 @@ Eine Zeile pro eingereihtem Reel: `<Veröffentlichungsdatum> · <Account> · <Vo
 2026-12-19 · safeslot · SafeSlotNachrueckt · 23:47. Einer sagt ab.
 2026-12-20 · safeslot · SafeSlotGast · Dieser Punkt. Kein Mitglied.
 2026-12-21 · safeslot · SafeSlotStand · Dein Stand? Weiß keiner.
+2026-12-22 · safeslot · SafeSlotFerien · Wer ist noch da?
