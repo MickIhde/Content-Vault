@@ -573,3 +573,15 @@ Slide 6: [photo] Meine Seiten kann keiner zerknüllen. | Badge Kostenloser Check
 Slide 7: [cta] Wo landen eure Elternbriefe? | Ich prüfe eure Schulseite kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-21_story, 12:00): Zerknüllt. [[Gelesen?]] | Letzter Elternbrief: wo ist er jetzt? (A/B per DM)
+
+## 2026-12-22 – Website (v3) (Veröffentlichung 2026-12-23 08:00)
+Winkel: Innensicht Gastro/Perspektivwechsel (die letzten 50 Meter: Parken, Eingang, Stufe; Restaurant) | Einstieg: hook-Frage | Foto: 0, card (Check-Avatar: 2, CTA-Avatar: 0) | first: light
+Slide 1: [hook] Wo ist bei euch eigentlich die Tür? | Das Navi bringt Gäste bis zur Straße, die letzten 50 Meter sind eure Sache.
+Slide 2: [text] Die letzten 50 Meter. | Eingang im Hinterhof, Parkplatz um die Ecke, Klingel statt Tür: Wer neu ist, sucht.
+Slide 3: [split] Ein Lokal, zwei Wegbeschreibungen. | Nur Adresse vs. Bis zur Tür (Parkplatz, Eingang mit Foto, Stufe und Klingel), Beispiel.
+Slide 4: [selftest] Findet euch ein Fremder? | Parken? Welche Tür? Stufe, Klingel, Hof?
+Slide 5: [check] So sieht mein Check aus. | Beispiel-Restaurant: Adresse ok, Parken nicht erwähnt, Eingang nur „im Hof“, Stufe fehlt, und noch mehr.
+Slide 6: [photo] Ich suche die Tür, bevor es eure Gäste tun. | Badge Kostenloser Check.
+Slide 7: [cta] Findet man euch bis zur Tür? | Ich prüfe eure Seite kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-22_story, 12:00): Navi: Ziel. [[Von wegen.]] | Euer Eingang: findet ihn ein [[Fremder?]] (A/B-Antwortkarten, per DM)
