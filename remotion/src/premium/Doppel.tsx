@@ -125,6 +125,6 @@ const Scene: React.FC = () => {
 
 export const SafeSlotDoppel: React.FC = () => (
   <Frame dark total={SS_DOPPEL_FRAMES}>
-    <ZoomBlur start={T_OUT} out={<Scene />} in={<Cta start={T_OUT} lines={[[{t: 'Voll ist'}], [{t: 'voll.', color: GREEN}]]} button="Jetzt kostenlos testen" url="safeslot.de" sub="Kostenlos bis 25 Mitglieder" />} />
+    <ZoomBlur start={T_OUT} out={<Scene />} in={<Cta start={T_OUT} lines={[[{t: 'Nicht der'}], [{t: 'Lauteste.', color: CORAL}], [{t: 'Die Liste.', color: GREEN}]]} button="Jetzt kostenlos testen" url="safeslot.de" sub="Kostenlos bis 25 Mitglieder" />} />
   </Frame>
 );
