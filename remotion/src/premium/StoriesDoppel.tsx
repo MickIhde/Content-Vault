@@ -27,10 +27,10 @@ const Question: React.FC = () => (
     </div>
     <div style={{position: 'absolute', left: 150, right: 150, top: 880, height: 330, borderRadius: 60, ...glass, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 36}}>
       <div style={{width: 150, height: 150, borderRadius: 75, background: CORAL, ...head(80), letterSpacing: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#0b0a10'}}>3</div>
-      <div style={{...head(70), letterSpacing: -1}}>müssen raus.<br/>Wen trifft es?</div>
+      <div style={{...head(54), letterSpacing: -1}}>müssen raus.<br/>Zählt der Lauteste?</div>
     </div>
     <div style={{position: 'absolute', left: 120, right: 120, top: 1330, display: 'flex', gap: 40}}>
-      {['Lauteste 😬', 'Liste 😎'].map((t) => (
+      {['Ja 😬', 'Nein 😎'].map((t) => (
         <div key={t} style={{...glass, flex: 1, height: 150, borderRadius: 75, display: 'flex', alignItems: 'center', justifyContent: 'center', ...head(52), letterSpacing: -1}}>{t}</div>
       ))}
     </div>
