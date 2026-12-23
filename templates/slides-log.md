@@ -585,3 +585,15 @@ Slide 6: [photo] Ich suche die Tür, bevor es eure Gäste tun. | Badge Kostenlos
 Slide 7: [cta] Findet man euch bis zur Tür? | Ich prüfe eure Seite kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-22_story, 12:00): Navi: Ziel. [[Von wegen.]] | Euer Eingang: findet ihn ein [[Fremder?]] (A/B-Antwortkarten, per DM)
+
+## 2026-12-23 – Website (v3) (Veröffentlichung 2026-12-24 08:00)
+Winkel: Mythos/typischer Satz + Perspektivwechsel (Notfallnummer, die man suchen muss; Handwerk, Sanitärbetrieb) | Einstieg: quote | Foto: 0, Vollbild (Check-Avatar: 0, CTA-Avatar: 0) | first: dark
+Slide 1: [quote] Im Notfall rufen die uns schon an. | Ein Satz, den man im Handwerk oft hört.
+Slide 2: [text] Der Notfall hat keine Geduld. | Eine Nummer, die man suchen muss, ist keine Notfallnummer; an Feiertagen wählt man die nächste.
+Slide 3: [stack] Drei Klicks bis zur Nummer. | Startseite (kein Wort zur Nummer), Kontakt (Formular, zwei Werktage), Impressum (da steht sie), Beispiel.
+Slide 4: [selftest] Hält eure Seite den Notfall aus? | Nummer oben und antippbar? Notfall erklärt? Hinweis für diese Feiertage aktuell?
+Slide 5: [check] So sieht mein Check aus. | Beispiel Sanitärbetrieb: Leistungen ok, Notfallnummer nur im Impressum, Feiertage vom Vorjahr, Notfall nicht erklärt, und noch mehr.
+Slide 6: [photo] Ich suche die Nummer zuerst. Wie im Notfall. | Badge Kostenloser Check.
+Slide 7: [cta] Wie schnell findet man eure Nummer? | Ich prüfe eure Seite kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-23_story, 12:00): Wo steht eure [[Notnummer?]] | Eure Notfallnummer: findet man sie [[sofort]]? (A/B-Antwortkarten, per DM)
