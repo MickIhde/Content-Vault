@@ -2,6 +2,8 @@ import {SafeSlotFerien, SS_FERIEN_FRAMES} from './premium/Ferien';
 import {StoriesFerien} from './premium/StoriesFerien';
 import {SafeSlotDoppel, SS_DOPPEL_FRAMES} from './premium/Doppel';
 import {StoriesDoppel} from './premium/StoriesDoppel';
+import {SafeSlotFreigabe, SS_FREIGABE_FRAMES} from './premium/Freigabe';
+import {StoriesFreigabe} from './premium/StoriesFreigabe';
 import React from 'react';
 import {Composition} from 'remotion';
 import './fonts';
@@ -90,6 +92,8 @@ export const Root: React.FC = () => (
     <Composition id="SafeSlotStoriesFerien" component={StoriesFerien} durationInFrames={4} {...base} />
     <Composition id="SafeSlotDoppel" component={SafeSlotDoppel} durationInFrames={SS_DOPPEL_FRAMES} {...base} />
     <Composition id="SafeSlotStoriesDoppel" component={StoriesDoppel} durationInFrames={4} {...base} />
+    <Composition id="SafeSlotFreigabe" component={SafeSlotFreigabe} durationInFrames={SS_FREIGABE_FRAMES} {...base} />
+    <Composition id="SafeSlotStoriesFreigabe" component={StoriesFreigabe} durationInFrames={4} {...base} />
     <Composition id="SafeSlotGelesen" component={SafeSlotGelesenPremium} durationInFrames={SS_GELESEN_FRAMES} {...base} />
     <Composition id="PremiumSplit" component={SafeSlotSplitPremium} durationInFrames={SS_SPLIT_FRAMES} {...base} />
     <Composition id="SafeSlotZaehler" component={FlatZaehler} durationInFrames={FLAT_ZAEHLER_FRAMES} {...base} />
