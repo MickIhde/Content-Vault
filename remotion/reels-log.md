@@ -10,3 +10,4 @@ Eine Zeile pro eingereihtem Reel: `<Veröffentlichungsdatum> · <Account> · <Vo
 2026-12-21 · safeslot · SafeSlotStand · Dein Stand? Weiß keiner.
 2026-12-22 · safeslot · SafeSlotFerien · Wer ist noch da?
 2026-12-23 · safeslot · SafeSlotDoppel · Vier Plätze. Sieben Zusagen.
+2026-12-24 · safeslot · SafeSlotAdressat · Chorprobe fällt aus. Alle lesen's.
