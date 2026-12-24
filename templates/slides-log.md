@@ -597,3 +597,15 @@ Slide 6: [photo] Ich suche die Nummer zuerst. Wie im Notfall. | Badge Kostenlose
 Slide 7: [cta] Wie schnell findet man eure Nummer? | Ich prüfe eure Seite kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-23_story, 12:00): Wo steht eure [[Notnummer?]] | Eure Notfallnummer: findet man sie [[sofort]]? (A/B-Antwortkarten, per DM)
+
+## 2026-12-24 – Website (v3) (Veröffentlichung 2026-12-25 08:00)
+Winkel: Ding als Hauptfigur (das Weihnachtsfoto mit 9 MB, Tempo am Handy; Verein, Betrieb) | Einstieg: hook-Aussage | Foto: 2, card (neutrales Bild; CTA ohne Avatar) | first: light
+Slide 1: [hook] Dieses Foto wiegt 9 Megabyte. | Das Weihnachtsfoto vom Verein, direkt aus der Kamera auf die Startseite.
+Slide 2: [text] Zuhause merkt ihr nichts. | Im WLAN eine Sekunde, unterwegs mit einem Balken bleibt die Seite lange weiß.
+Slide 3: [stack] Viel Ballast, wenig Text. | Titelfoto, Galerie, Schriften und Skripte, dahinter eine Zeile Öffnungszeiten (Beispiel).
+Slide 4: [split] Gleiche Feier, zwei Seiten. | Direkt aus der Kamera vs. Für unterwegs gebaut (Beispiel).
+Slide 5: [selftest] Wie lange hält eure Kundschaft durch? | Weiße Fläche? Nummer vor dem Foto? Funkloch-Dorf?
+Slide 6: [photo] Ich baue Seiten, die leicht ankommen. | Badge Kostenloser Check.
+Slide 7: [cta] Wie lange wartet eure Kundschaft? | Ich prüfe eure Seite kostenlos, so wie sie unterwegs ankommt. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-24_story, 12:00): 9 MB für ein [[Foto.]] | Wisst ihr, wie [[schwer]] euer Titelbild ist? (A/B-Antwortkarten, per DM)
