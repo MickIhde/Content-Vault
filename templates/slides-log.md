@@ -609,3 +609,15 @@ Slide 6: [photo] Ich baue Seiten, die leicht ankommen. | Badge Kostenloser Check
 Slide 7: [cta] Wie lange wartet eure Kundschaft? | Ich prüfe eure Seite kostenlos, so wie sie unterwegs ankommt. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-24_story, 12:00): 9 MB für ein [[Foto.]] | Wisst ihr, wie [[schwer]] euer Titelbild ist? (A/B-Antwortkarten, per DM)
+
+## 2026-12-25 – Website (v3) (Veröffentlichung 2026-12-26 08:00)
+Winkel: eigene Arbeitsweise (die erste Frage an die Kundschaft: was hört ihr am Telefon?; Verein, Betrieb) | Einstieg: hook-Frage | Foto: 1, Vollbild | first: dark
+Slide 1: [hook] Was frage ich euch als Erstes? | (ohne Sub-Text, Micks Wunsch)
+Slide 2: [text] Die Antwort liegt am Telefon. | Dieselben Fragen immer wieder, die gehören zuerst auf die Seite.
+Slide 3: [stack] Meine Reihenfolge. Farben zuletzt. | Fragen, Antworten, Seite, Farben und Logo.
+Slide 4: [split] Zwei Wege zur Seite. | Mit der Optik vs. Mit den Fragen.
+Slide 5: [selftest] Welche Frage hört ihr jede Woche? | Antwort sofort? Auf der Seite? Für Fremde in 10 Sekunden?
+Slide 6: [photo] Ich fange bei den Fragen an. | Badge Kostenloser Check.
+Slide 7: [cta] Welche Frage fehlt auf eurer Seite? | Ich prüfe sie kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-25_story, 12:00): Erste Frage? [[Nicht]] Blau. | Was hört ihr am Telefon am [[häufigsten]]? (A/B-Antwortkarten, per DM)
