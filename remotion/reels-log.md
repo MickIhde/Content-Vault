@@ -12,3 +12,4 @@ Eine Zeile pro eingereihtem Reel: `<Veröffentlichungsdatum> · <Account> · <Vo
 2026-12-23 · safeslot · SafeSlotDoppel · Vier Plätze. Sieben Zusagen.
 2026-12-24 · safeslot · SafeSlotAdressat · Chorprobe fällt aus. Alle lesen's.
 2026-12-25 · safeslot · SafeSlotBierdeckel · Stunden-Bilanz? Steht auf einem Bierdeckel.
+2026-12-26 · safeslot · SafeSlotRuhe · 02:47. Handy bleibt still.
