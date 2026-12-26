@@ -41,8 +41,8 @@ const Question: React.FC = () => (
 const App: React.FC = () => (
   <>
     <div style={{...center, top: 330}}>
-      <div style={head(120)}>Alle Gruppen.</div>
-      <div style={head(120, GREEN)}>Ein Kalender.</div>
+      <div style={head(100)}>Termine, Zusagen:</div>
+      <div style={head(130, GREEN)}>ein Ort.</div>
     </div>
     <div style={{...card, left: 80, right: 80, top: 720, height: 560, transform: 'rotate(-1.5deg)', padding: '44px 54px'}}>
       <div style={{fontFamily: SS.body, fontWeight: 700, fontSize: 36, letterSpacing: 4, color: '#6a4fc8'}}>DONNERSTAG</div>
@@ -92,8 +92,8 @@ const Call: React.FC = () => (
     <div style={{...center, top: 420, display: 'flex', justifyContent: 'center', filter: 'drop-shadow(0 20px 80px rgba(124,92,255,0.95))'}}><Icon size={300} /></div>
     <div style={{...center, top: 790}}><div style={head(150)}>Safeslot</div></div>
     <div style={{...center, top: 1030}}>
-      <div style={head(96)}>Ein Kalender.</div>
-      <div style={head(96, GREEN)}>Alle Gruppen.</div>
+      <div style={head(96)}>Termine, Zusagen.</div>
+      <div style={head(96, GREEN)}>Ein Ort.</div>
     </div>
     <div style={{position: 'absolute', left: 130, right: 130, top: 1330, height: 170, borderRadius: 85, background: `linear-gradient(135deg, ${SS.purple}, #9b7bff)`, display: 'flex', alignItems: 'center', justifyContent: 'center', ...head(76), letterSpacing: -1, boxShadow: '0 30px 90px rgba(124,92,255,0.75)'}}>safeslot.de</div>
     <div style={{...center, top: 1535, fontFamily: SS.body, fontWeight: 600, fontSize: 42, color: 'rgba(255,255,255,0.75)'}}>Kostenlos bis 25 Mitglieder</div>

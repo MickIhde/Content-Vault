@@ -122,6 +122,6 @@ const Scene: React.FC = () => {
 
 export const SafeSlotKalender: React.FC = () => (
   <Frame dark total={SS_KALENDER_FRAMES}>
-    <ZoomBlur start={T_OUT} out={<Scene />} in={<Cta start={T_OUT} lines={[[{t: 'Ein'}], [{t: 'Kalender.', color: GREEN}]]} button="Jetzt kostenlos testen" url="safeslot.de" sub="Kostenlos bis 25 Mitglieder" />} />
+    <ZoomBlur start={T_OUT} out={<Scene />} in={<Cta start={T_OUT} lines={[[{t: 'Termine.'}], [{t: 'Zusagen.'}], [{t: 'Ein Ort.', color: GREEN}]]} button="Jetzt kostenlos testen" url="safeslot.de" sub="Kostenlos bis 25 Mitglieder" />} />
   </Frame>
 );
