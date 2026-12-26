@@ -621,3 +621,15 @@ Slide 6: [photo] Ich fange bei den Fragen an. | Badge Kostenloser Check.
 Slide 7: [cta] Welche Frage fehlt auf eurer Seite? | Ich prüfe sie kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-25_story, 12:00): Erste Frage? [[Nicht]] Blau. | Was hört ihr am Telefon am [[häufigsten]]? (A/B-Antwortkarten, per DM)
+
+## 2026-12-26 – Website (v3) (Veröffentlichung 2026-12-27 08:00)
+Winkel: Ding als Hauptfigur (die Fehlerseite „Seite nicht gefunden“, alte Links auf Flyer, Google, Bio; Verein, Betrieb) | Einstieg: quote | Foto: 0, card (CTA-Avatar: 0) | first: light
+Slide 1: [quote] Seite nicht gefunden. | Der Satz, mit dem alte Links oft enden.
+Slide 2: [text] Die Seite, die keiner baut. | Nach Umzug, Relaunch oder Aufräumen: alter Link, alter Flyer, alter QR-Code.
+Slide 3: [stack] Alte Links leben lange. | Flyer, Google-Eintrag, Instagram-Bio, Vereinsheft (Beispiele).
+Slide 4: [split] Gleicher Link. Zwei Enden. | Sackgasse vs. Mitgedacht (Beispiel).
+Slide 5: [selftest] Was passiert, wenn's hakt? | Toter Link? Weg zur Startseite? Alte Flyer-Links?
+Slide 6: [photo] Ich schaue nach, was schiefgeht. | Badge Kostenloser Check.
+Slide 7: [cta] Wohin führt euer alter Link? | Ich prüfe eure Seite kostenlos, auch die Sackgassen. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-26_story, 12:00): Sackgasse [[voraus.]] | Toter Link bei euch: Sackgasse oder [[Ausweg]]? (A/B-Antwortkarten, per DM)
