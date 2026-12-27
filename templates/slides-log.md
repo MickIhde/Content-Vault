@@ -633,3 +633,15 @@ Slide 6: [photo] Ich schaue nach, was schiefgeht. | Badge Kostenloser Check.
 Slide 7: [cta] Wohin führt euer alter Link? | Ich prüfe eure Seite kostenlos, auch die Sackgassen. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-26_story, 12:00): Sackgasse [[voraus.]] | Toter Link bei euch: Sackgasse oder [[Ausweg]]? (A/B-Antwortkarten, per DM)
+
+## 2026-12-27 – Website (v3) (Veröffentlichung 2026-12-28 08:00)
+Winkel: Ding als Hauptfigur (der Aushang an der Hallentür zur Hallenpause, Seite schweigt; Verein) | Einstieg: hook-Aussage | Foto: 0, Vollbild (neutrales Bild) | first: dark
+Slide 1: [hook] Der Zettel hängt. Die Seite schweigt. | Hallenpause steht an der Tür. Und sonst nirgends.
+Slide 2: [text] Es liest nur, wer schon davorsteht. | Aushang erreicht nur Vorbeikommende; Eltern, Neue, Gäste lesen online weiter „Dienstag, 18 Uhr“.
+Slide 3: [stack] Wer erfährt es wie? | Zettel an der Tür, Messenger-Gruppe, eure Seite (alle anderen), Beispiel.
+Slide 4: [split] Dieselbe Halle, zwei Antworten. | Nur der Zettel vs. Auch online (Pause mit Datum, erstes Training, Ansprechperson), Beispiel.
+Slide 5: [selftest] Weiß eure Seite, wann ihr pausiert? | Pause mit Datum? Erstes Training wieder? Erfährt es auch, wer nicht in der Gruppe ist?
+Slide 6: [photo] Ich hänge den Zettel auch online auf. | Badge Kostenloser Check.
+Slide 7: [cta] Was weiß eure Seite von der Pause? | Ich prüfe sie kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-27_story, 12:00): Der Zettel hängt. [[Und sonst?]] | Eure Pause: online oder nur am [[Zettel]]? (A/B-Antwortkarten, per DM)
