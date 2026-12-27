@@ -14,3 +14,4 @@ Eine Zeile pro eingereihtem Reel: `<Veröffentlichungsdatum> · <Account> · <Vo
 2026-12-25 · safeslot · SafeSlotBierdeckel · Stunden-Bilanz? Steht auf einem Bierdeckel.
 2026-12-26 · safeslot · SafeSlotRuhe · 02:47. Handy bleibt still.
 2026-12-27 · safeslot · SafeSlotKalender · Such dein Training. Zwischen allen Gruppen.
+2026-12-28 · safeslot · SafeSlotOffen · 9 offen. Seit Montag.
