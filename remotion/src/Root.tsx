@@ -14,6 +14,8 @@ import {SafeSlotKalender, SS_KALENDER_FRAMES} from './premium/Kalender';
 import {StoriesKalender} from './premium/StoriesKalender';
 import {SafeSlotOffen, SS_OFFEN_FRAMES} from './premium/Offen';
 import {StoriesOffen} from './premium/StoriesOffen';
+import {SafeSlotWirrwarr, SS_WIRRWARR_FRAMES} from './premium/Wirrwarr';
+import {StoriesWirrwarr} from './premium/StoriesWirrwarr';
 import React from 'react';
 import {Composition} from 'remotion';
 import './fonts';
@@ -114,6 +116,8 @@ export const Root: React.FC = () => (
     <Composition id="SafeSlotStoriesKalender" component={StoriesKalender} durationInFrames={4} {...base} />
     <Composition id="SafeSlotOffen" component={SafeSlotOffen} durationInFrames={SS_OFFEN_FRAMES} {...base} />
     <Composition id="SafeSlotStoriesOffen" component={StoriesOffen} durationInFrames={4} {...base} />
+    <Composition id="SafeSlotWirrwarr" component={SafeSlotWirrwarr} durationInFrames={SS_WIRRWARR_FRAMES} {...base} />
+    <Composition id="SafeSlotStoriesWirrwarr" component={StoriesWirrwarr} durationInFrames={4} {...base} />
     <Composition id="SafeSlotGelesen" component={SafeSlotGelesenPremium} durationInFrames={SS_GELESEN_FRAMES} {...base} />
     <Composition id="PremiumSplit" component={SafeSlotSplitPremium} durationInFrames={SS_SPLIT_FRAMES} {...base} />
     <Composition id="SafeSlotZaehler" component={FlatZaehler} durationInFrames={FLAT_ZAEHLER_FRAMES} {...base} />
