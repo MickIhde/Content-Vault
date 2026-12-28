@@ -645,3 +645,15 @@ Slide 6: [photo] Ich hänge den Zettel auch online auf. | Badge Kostenloser Chec
 Slide 7: [cta] Was weiß eure Seite von der Pause? | Ich prüfe sie kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-27_story, 12:00): Der Zettel hängt. [[Und sonst?]] | Eure Pause: online oder nur am [[Zettel]]? (A/B-Antwortkarten, per DM)
+
+## 2026-12-28 – Website (v3) (Veröffentlichung 2026-12-29 08:00)
+Winkel: Mythos/typischer Satz (die Schul-App als Briefkasten, die Website als Schaufenster; Schule) | Einstieg: quote | Foto: 0, card (neutrales Bild; Check- und CTA-Avatar: 0) | first: light
+Slide 1: [quote] Wir haben doch die Schul-App. | Ein Satz, den ich oft höre.
+Slide 2: [text] Die App ist ein Briefkasten. | Dort landet, was angemeldete Eltern lesen sollen; wer noch nicht drin ist, steht draußen.
+Slide 3: [split] Wer draußen bleibt. | Nur die App (Eltern mit Zugang, Nur Gelesenes zählt, Neue Familien draußen) vs. Mit Website (Eltern vor der Anmeldung, Großeltern und Paten, Bewerbende), Beispiel.
+Slide 4: [selftest] Wer findet euch ohne Zugang? | Anmeldung und Termine öffentlich? Ansprechpersonen ohne Login? Einladend für Fremde?
+Slide 5: [check] So sieht mein Check aus. | Beispiel-Grundschule: Kontakt ok, Anmeldung nur in der App, Termine nur mit Login, Schulprofil dünn, und noch mehr.
+Slide 6: [photo] Ich schaue mit den Augen der Neuen. | Badge Kostenloser Check.
+Slide 7: [cta] Was sieht, wer noch nicht drin ist? | Ich prüfe eure Schulseite kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-28_story, 12:00): Die App reicht. [[Oder?]] | Findet man euch auch ohne [[App]]? (A/B-Antwortkarten, per DM)
