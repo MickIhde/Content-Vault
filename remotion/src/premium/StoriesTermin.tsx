@@ -52,21 +52,27 @@ const PEOPLE: [string, string][] = [['Tom', '2.1.'], ['Lea', '9.1. · 16.1.'], [
 const App: React.FC = () => (
   <>
     <div style={{...center, top: 330}}>
-      <div style={head(100)}>Wer weg ist,</div>
-      <div style={head(130, GREEN)}>trägt es ein.</div>
+      <div style={head(100)}>Die App schlägt</div>
+      <div style={head(130, GREEN)}>den Tag vor.</div>
     </div>
-    <div style={{...card, left: 90, right: 90, top: 740, height: 700, padding: '44px 50px', transform: 'rotate(-1.2deg)'}}>
-      <div style={{fontFamily: SS.body, fontWeight: 700, fontSize: 36, letterSpacing: 4, color: '#6a4fc8'}}>ABWESENHEIT MELDEN</div>
+    <div style={{...card, left: 90, right: 90, top: 700, height: 720, padding: '44px 50px', transform: 'rotate(-1.2deg)'}}>
+      <div style={{fontFamily: SS.body, fontWeight: 700, fontSize: 34, letterSpacing: 4, color: '#6a4fc8'}}>ABWESENHEIT MELDEN</div>
       {PEOPLE.map(([n, d], i) => (
-        <div key={n} style={{marginTop: i === 0 ? 30 : 22, height: 130, borderRadius: 38, display: 'flex', alignItems: 'center', gap: 26, padding: '0 34px', background: '#fff1ef', border: `3px solid ${CORAL}`}}>
-          <div style={{width: 62, height: 62, borderRadius: 20, background: CORAL, color: '#fff', fontSize: 40, fontWeight: 800, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>✕</div>
-          <div style={{flex: 1, fontFamily: SS.head, fontWeight: 700, fontSize: 54, color: '#16151c'}}>{n}</div>
-          <div style={{fontFamily: SS.body, fontWeight: 700, fontSize: 38, color: '#c4382f', whiteSpace: 'nowrap'}}>{d}</div>
+        <div key={n} style={{marginTop: i === 0 ? 22 : 14, height: 96, borderRadius: 32, display: 'flex', alignItems: 'center', gap: 24, padding: '0 30px', background: '#fff1ef', border: `3px solid ${CORAL}`}}>
+          <div style={{width: 50, height: 50, borderRadius: 16, background: CORAL, color: '#fff', fontSize: 34, fontWeight: 800, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>✕</div>
+          <div style={{flex: 1, fontFamily: SS.head, fontWeight: 700, fontSize: 50, color: '#16151c'}}>{n}</div>
+          <div style={{fontFamily: SS.body, fontWeight: 700, fontSize: 36, color: '#c4382f', whiteSpace: 'nowrap'}}>{d}</div>
         </div>
       ))}
-      <div style={{marginTop: 26, fontFamily: SS.body, fontWeight: 600, fontSize: 40, color: '#1b8a50'}}>Du siehst es sofort.</div>
+      <div style={{marginTop: 24, padding: '20px 30px', borderRadius: 36, background: '#e9f8f0', border: `3px solid ${GREEN}`}}>
+        <div style={{fontFamily: SS.body, fontWeight: 700, fontSize: 28, letterSpacing: 4, color: '#1b8a50'}}>TERMINVORSCHLAG</div>
+        <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 4}}>
+          <div style={{fontFamily: SS.head, fontWeight: 700, fontSize: 64, color: '#16151c', letterSpacing: -2}}>Sa 23.1.</div>
+          <div style={{fontFamily: SS.body, fontWeight: 700, fontSize: 36, color: '#1b8a50'}}>passt für 5 von 5</div>
+        </div>
+      </div>
     </div>
-    <div style={{...center, top: 1530, fontFamily: SS.body, fontWeight: 600, fontSize: 42, color: 'rgba(255,255,255,0.8)'}}>BEISPIELSZENE</div>
+    <div style={{...center, top: 1500, fontFamily: SS.body, fontWeight: 600, fontSize: 42, color: 'rgba(255,255,255,0.8)'}}>BEISPIELSZENE</div>
   </>
 );
 
@@ -100,7 +106,7 @@ const Call: React.FC = () => (
     <div style={{...center, top: 790}}><div style={head(150)}>Safeslot</div></div>
     <div style={{...center, top: 1030}}>
       <div style={head(96)}>Fünf Chats?</div>
-      <div style={head(96, GREEN)}>Ein Blick.</div>
+      <div style={head(96, GREEN)}>Ein Vorschlag.</div>
     </div>
     <div style={{position: 'absolute', left: 130, right: 130, top: 1330, height: 170, borderRadius: 85, background: `linear-gradient(135deg, ${SS.purple}, #9b7bff)`, display: 'flex', alignItems: 'center', justifyContent: 'center', ...head(76), letterSpacing: -1, boxShadow: '0 30px 90px rgba(124,92,255,0.75)'}}>safeslot.de</div>
     <div style={{...center, top: 1535, fontFamily: SS.body, fontWeight: 600, fontSize: 42, color: 'rgba(255,255,255,0.75)'}}>Kostenlos bis 25 Mitglieder</div>

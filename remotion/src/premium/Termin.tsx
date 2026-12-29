@@ -29,8 +29,9 @@ const GW = 940;
 const NAMEW = 230;
 const COLW = (GW - 40 - NAMEW) / 5; // 134
 const HEADH = 100;
-const ROWH = 128;
+const ROWH = 112;
 const CH = HEADH + ROWH * 5 + 124;
+const T_TAP = 196;
 const colX = (c: number) => GL + 20 + NAMEW + c * COLW + COLW / 2;
 
 const Scene: React.FC = () => {
@@ -52,12 +53,12 @@ const Scene: React.FC = () => {
         {!hit ? (
           <>
             <div><Word t="5" s={-16} size={186} /><Word t="Termine." s={-12} size={186} /></div>
-            <div style={{marginTop: 10}}><Word t="Nur" s={-6} size={116} /><Word t="einer" s={-2} size={116} /><Word t="passt." s={2} size={116} color={CORAL} /></div>
+            <div style={{marginTop: 10}}><Word t="Welcher" s={-6} size={116} /><Word t="passt?" s={-1} size={116} color={CORAL} /></div>
           </>
         ) : (
           <>
-            <div><Word t="Da" s={T_HIT + 2} size={210} color={GREEN} /><Word t="ist" s={T_HIT + 7} size={210} color={GREEN} /><Word t="er." s={T_HIT + 12} size={210} color={GREEN} /></div>
-            <div style={{marginTop: 10}}><Word t="Alle" s={T_HIT + 18} size={116} /><Word t="können." s={T_HIT + 23} size={116} /></div>
+            <div><Word t="Die" s={T_HIT + 2} size={186} color={GREEN} /><Word t="App" s={T_HIT + 7} size={186} color={GREEN} /></div>
+            <div style={{marginTop: 10}}><Word t="schlägt" s={T_HIT + 14} size={116} /><Word t="vor." s={T_HIT + 20} size={116} /></div>
           </>
         )}
       </div>
@@ -87,7 +88,7 @@ const Scene: React.FC = () => {
               const cp = pop(f, cs, 9, 200);
               const isWin = c === WIN;
               const dim = isWin ? 1 : 1 - fade * 0.8;
-              const sz = 98 * (isWin && hit ? 1 + 0.12 * win : 1);
+              const sz = 90 * (isWin && hit ? 1 + 0.12 * win : 1);
               const shown = f >= cs;
               return (
                 <div key={c} style={{position: 'absolute', left: colX(c) - sz / 2, top: top + ROWH / 2 - sz / 2, width: sz, height: sz, borderRadius: 30,
@@ -128,20 +129,25 @@ const Scene: React.FC = () => {
         return <div key={i} style={{position: 'absolute', left: wx + Math.cos(a) * r - 12, top: wy + Math.sin(a) * r - 12, width: 24, height: 24, borderRadius: 12, background: i % 2 ? '#ffcf5a' : GREEN, opacity: Math.max(0, 1 - ring * 1.1)}} />;
       }) : null}
       {hit ? (
-        <div style={{position: 'absolute', left: 110, right: 110, top: GT + CH + 60, borderRadius: 48, background: '#fff', boxSizing: 'border-box', padding: '26px 44px', display: 'flex', alignItems: 'center', gap: 28, boxShadow: '0 40px 100px rgba(0,0,0,0.6)',
-          opacity: Math.min(1, toast * 2), transform: `translateY(${(1 - toast) * 100}px) scale(${0.92 + 0.08 * toast})`}}>
-          <div style={{width: 96, height: 96, borderRadius: 48, background: GREEN, color: '#0b0a10', fontFamily: SS.head, fontWeight: 700, fontSize: 58, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0}}>✓</div>
-          <div style={{fontFamily: SS.head, fontWeight: 700, fontSize: 56, color: '#16151c', letterSpacing: -1, whiteSpace: 'nowrap'}}>Sa 23.1. · alle frei</div>
+        <div style={{position: 'absolute', left: 90, right: 90, top: GT + CH + 56, borderRadius: 52, background: '#fff', boxSizing: 'border-box', padding: '28px 44px 30px', boxShadow: '0 40px 100px rgba(0,0,0,0.6), 0 0 80px rgba(124,92,255,0.45)',
+          opacity: Math.min(1, toast * 2), transform: `translateY(${(1 - toast) * 120}px) scale(${0.92 + 0.08 * toast})`}}>
+          <div style={{fontFamily: SS.body, fontWeight: 700, fontSize: 30, letterSpacing: 5, color: '#6a4fc8'}}>TERMINVORSCHLAG</div>
+          <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginTop: 8}}>
+            <div style={{fontFamily: SS.head, fontWeight: 700, fontSize: 84, color: '#16151c', letterSpacing: -2, whiteSpace: 'nowrap'}}>Sa 23.1.</div>
+            <div style={{fontFamily: SS.body, fontWeight: 700, fontSize: 44, color: '#1b8a50', whiteSpace: 'nowrap'}}>passt für 5 von 5</div>
+          </div>
+          <div style={{marginTop: 16, height: 104, borderRadius: 52, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: SS.head, fontWeight: 700, fontSize: 50, color: '#fff', background: `linear-gradient(135deg, ${SS.purple}, #9b7bff)`,
+            transform: `scale(${1 - (f >= T_TAP ? Math.max(0, 1 - (f - T_TAP) / 8) * 0.06 : 0)})`, boxShadow: f >= T_TAP && f < T_TAP + 12 ? '0 0 60px rgba(124,92,255,0.9)' : 'none'}}>Termin annehmen</div>
         </div>
       ) : null}
       <AbsoluteFill style={{background: 'rgba(62,200,120,0.5)', opacity: flash * 0.6, mixBlendMode: 'screen'}} />
-      <div style={{position: 'absolute', bottom: 120, left: 0, right: 0, textAlign: 'center', fontFamily: SS.body, fontWeight: 600, fontSize: 28, letterSpacing: 6, color: 'rgba(255,255,255,0.4)'}}>BEISPIELSZENE</div>
+      <div style={{position: 'absolute', bottom: 64, left: 0, right: 0, textAlign: 'center', fontFamily: SS.body, fontWeight: 600, fontSize: 28, letterSpacing: 6, color: 'rgba(255,255,255,0.4)'}}>BEISPIELSZENE</div>
     </AbsoluteFill>
   );
 };
 
 export const SafeSlotTermin: React.FC = () => (
   <Frame dark total={SS_TERMIN_FRAMES}>
-    <ZoomBlur start={T_OUT} out={<Scene />} in={<Cta start={T_OUT} lines={[[{t: 'Sofort'}], [{t: 'gesehen.', color: GREEN}]]} button="Jetzt kostenlos testen" url="safeslot.de" sub="Kostenlos bis 25 Mitglieder" />} />
+    <ZoomBlur start={T_OUT} out={<Scene />} in={<Cta start={T_OUT} lines={[[{t: 'Der Tag'}], [{t: 'passt.', color: GREEN}]]} button="Jetzt kostenlos testen" url="safeslot.de" sub="Kostenlos bis 25 Mitglieder" />} />
   </Frame>
 );
