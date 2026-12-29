@@ -657,3 +657,15 @@ Slide 6: [photo] Ich schaue mit den Augen der Neuen. | Badge Kostenloser Check.
 Slide 7: [cta] Was sieht, wer noch nicht drin ist? | Ich prüfe eure Schulseite kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-28_story, 12:00): Die App reicht. [[Oder?]] | Findet man euch auch ohne [[App]]? (A/B-Antwortkarten, per DM)
+
+## 2026-12-29 – Website (v3) (Veröffentlichung 2026-12-30 08:00)
+Winkel: Zustand der Seite (Seite lebt noch im Sommer, Silvester-Stand; Restaurant) | Einstieg: hook-Aussage | Foto: 0, Vollbild (neutrales Bild; Check-Avatar: 1, CTA-Avatar: 0) | first: dark
+Slide 1: [hook] Eure Seite lebt noch im Sommer. | Übermorgen ist Silvester. Steht das auch bei euch?
+Slide 2: [text] Zwischen den Jahren wird es eng. | Kürzere Zeiten, Ruhetag, Menü auf Vorbestellung: das Team weiß es, die Gäste erfahren es an der geschlossenen Tür.
+Slide 3: [stack] Was Gäste jetzt wissen wollen. | Silvester auf/zu, Menü und Preis, Reservierung, Neues Jahr (Beispiel).
+Slide 4: [selftest] Stimmt eure Seite für Silvester? | 31.12. mit Uhrzeit? Menü und Preis? Reservierungsfrist?
+Slide 5: [check] So sieht mein Check aus. | Beispiel-Restaurant: Adresse ok, Öffnungszeiten ohne Silvester, Menü Karte vom Sommer, Reservierung Frist fehlt, und noch mehr.
+Slide 6: [photo] Ich lese eure Seite wie ein Gast. | Badge Kostenloser Check.
+Slide 7: [cta] Welche Jahreszeit steht auf eurer Seite? | Ich prüfe sie kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-29_story, live 17:10 nach später Freigabe): Übermorgen ist [[Silvester.]] | Silvester: Steht das auf eurer Seite [[schon]]? (A/B-Antwortkarten, per DM)
