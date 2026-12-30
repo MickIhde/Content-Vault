@@ -74,3 +74,15 @@ scripts/film_render.sh AgenturTrainingszeit 152 200 public/sfx/trainingszeit.wav
 # Ton neu bauen, wenn sich das Timing ändert (Samples: SFX Kit by Wyzowl, CC0; braucht numpy und ffmpeg)
 npm i --no-save @fastmotion/sfx && python3 scripts/trainingszeit_sound.py node_modules/@fastmotion/sfx public/sfx/trainingszeit.wav
 ```
+
+### Stimme unter ein fertiges Reel legen
+
+Eine Aufnahme (eigene Stimme oder ElevenLabs) mit kurzen Pausen zwischen den Sätzen. Das Skript schneidet an den Pausen,
+setzt jeden Satz in sein Zeitfenster und senkt die Effekte ab, solange gesprochen wird. Das Video wird nicht neu gerendert.
+
+```bash
+python3 scripts/voice_mix.py stimme.mp3 out/reel.mp4 out/reel-stimme.mp4 "0.15-1.70,1.80-2.90,3.05-5.55,5.75-7.75"
+```
+
+Sprechertext Trainingszeit: „Wann ist Training? – Siehe Aushang. – Neue Website: Dienstag, 18 Uhr. – Schick das eurem Vorstand.“
+Bei KI-Stimmen beim Posten das KI-Label setzen.
