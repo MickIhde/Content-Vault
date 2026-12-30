@@ -16,6 +16,8 @@ import {SafeSlotOffen, SS_OFFEN_FRAMES} from './premium/Offen';
 import {StoriesOffen} from './premium/StoriesOffen';
 import {SafeSlotWirrwarr, SS_WIRRWARR_FRAMES} from './premium/Wirrwarr';
 import {StoriesWirrwarr} from './premium/StoriesWirrwarr';
+import {SafeSlotLink, SS_LINK_FRAMES} from './premium/Link';
+import {StoriesLink} from './premium/StoriesLink';
 import {SafeSlotTermin, SS_TERMIN_FRAMES} from './premium/Termin';
 import {StoriesTermin} from './premium/StoriesTermin';
 import React from 'react';
@@ -122,6 +124,8 @@ export const Root: React.FC = () => (
     <Composition id="SafeSlotStoriesWirrwarr" component={StoriesWirrwarr} durationInFrames={4} {...base} />
     <Composition id="SafeSlotTermin" component={SafeSlotTermin} durationInFrames={SS_TERMIN_FRAMES} {...base} />
     <Composition id="SafeSlotStoriesTermin" component={StoriesTermin} durationInFrames={4} {...base} />
+    <Composition id="SafeSlotLink" component={SafeSlotLink} durationInFrames={SS_LINK_FRAMES} {...base} />
+    <Composition id="SafeSlotStoriesLink" component={StoriesLink} durationInFrames={4} {...base} />
     <Composition id="SafeSlotGelesen" component={SafeSlotGelesenPremium} durationInFrames={SS_GELESEN_FRAMES} {...base} />
     <Composition id="PremiumSplit" component={SafeSlotSplitPremium} durationInFrames={SS_SPLIT_FRAMES} {...base} />
     <Composition id="SafeSlotZaehler" component={FlatZaehler} durationInFrames={FLAT_ZAEHLER_FRAMES} {...base} />
