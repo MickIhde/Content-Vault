@@ -669,3 +669,15 @@ Slide 6: [photo] Ich lese eure Seite wie ein Gast. | Badge Kostenloser Check.
 Slide 7: [cta] Welche Jahreszeit steht auf eurer Seite? | Ich prüfe sie kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-29_story, live 17:10 nach später Freigabe): Übermorgen ist [[Silvester.]] | Silvester: Steht das auf eurer Seite [[schon]]? (A/B-Antwortkarten, per DM)
+
+## 2026-12-30 – Website (v3) (Veröffentlichung 2026-12-31 08:00)
+Winkel: Innensicht Handwerk (die beste Arbeit liegt im Handy vom Chef, nicht auf der Seite; Schreinerei) | Einstieg: hook-Frage | Foto: 0, card (neutrales Bild; Check-Avatar: 2) | first: light
+Slide 1: [hook] Wo liegt euer bestes Stück? | Meist im Handy vom Chef. Selten auf der Seite.
+Slide 2: [text] Die Referenz liegt im Handy. | Hundert Fotos beim Chef, keins auf der Seite; Fremde sehen kein Stück.
+Slide 3: [split] Erzählen oder zeigen. | Nur Text vs. Mit Arbeitsproben (Ort, Jahr, ein Satz, schnell geladen), Beispiel.
+Slide 4: [selftest] Würdet ihr euch beauftragen? | Drei Arbeiten sichtbar? Was, wo, wann? Am Handy schnell?
+Slide 5: [check] So sieht mein Check aus. | Beispiel-Schreinerei: Leistungen ok, drei Fotos von 2019, kein Ort/Jahr, Fotos 6 MB, und noch mehr.
+Slide 6: [photo] Ich suche zuerst eure Arbeit. | Badge Kostenloser Check.
+Slide 7: [cta] Wo sieht man eure Arbeit? | Ich prüfe eure Seite kostenlos. Kommentiere CHECK.
+CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
+Story (2026-12-30_story, sofort nach später Freigabe 20:14): Hundert Fotos. [[Null online.]] | Eure beste Arbeit: auf der Seite oder nur im [[Handy?]]
