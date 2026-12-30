@@ -20,6 +20,8 @@ import {SafeSlotLink, SS_LINK_FRAMES} from './premium/Link';
 import {StoriesLink} from './premium/StoriesLink';
 import {SafeSlotTermin, SS_TERMIN_FRAMES} from './premium/Termin';
 import {StoriesTermin} from './premium/StoriesTermin';
+import {AgenturTrainingszeit, TRAININGSZEIT_FRAMES} from './agentur/Trainingszeit';
+import agenturTrainingszeit from '../content/agentur-trainingszeit.json';
 import React from 'react';
 import {Composition} from 'remotion';
 import './fonts';
@@ -135,5 +137,8 @@ export const Root: React.FC = () => (
     <Composition id="AgenturDrei" component={AgenturDrei} durationInFrames={AG_DREI_FRAMES} {...base} />
     <Composition id="AgenturDetailFlat" component={AgenturDetail} durationInFrames={AG_DETAIL_FLAT_FRAMES} {...base} />
     <Composition id="AgenturUhr" component={AgenturUhr} durationInFrames={AG_UHR_FRAMES} {...base} />
+    <Composition id="AgenturTrainingszeit" component={AgenturTrainingszeit} durationInFrames={TRAININGSZEIT_FRAMES} {...base} defaultProps={agenturTrainingszeit} />
+    <Composition id="AgenturTrainingszeit60" component={AgenturTrainingszeit} durationInFrames={(TRAININGSZEIT_FRAMES * 60) / 30} {...base} fps={60} defaultProps={agenturTrainingszeit} />
+    <Composition id="AgenturTrainingszeit480" component={AgenturTrainingszeit} durationInFrames={(TRAININGSZEIT_FRAMES * 480) / 30} {...base} fps={480} defaultProps={agenturTrainingszeit} />
   </>
 );

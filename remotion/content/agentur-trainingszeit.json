@@ -1,0 +1,15 @@
+{
+  "hook": ["Wann ist", "Training?"],
+  "hookSub": "Eure Website weiß es nicht.",
+  "club": "TSV Musterdorf",
+  "path": ["Verein", "Downloads", "Trainingsplan_final_2.pdf"],
+  "punch": "Zeiten: siehe Aushang",
+  "solution": ["Gleiche Frage.", "Neue Website."],
+  "sessions": [
+    {"team": "Kinderturnen", "time": "Mo 16:00", "place": "Halle 1"},
+    {"team": "Handball Jugend", "time": "Di 18:00", "place": "Halle 2"},
+    {"team": "Tischtennis", "time": "Do 19:30", "place": "Halle 1"}
+  ],
+  "highlight": 1,
+  "cta": ["Schick das", "eurem Vorstand."]
+}

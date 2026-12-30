@@ -60,3 +60,17 @@ Wichtig beim Rendern (sonst Kachel-Fehler durch 3D + Glas-Effekte):
 ```bash
 npx remotion render src/index.ts SafeSlotPremium out/reel.mp4 --props=content/premium-safeslot.json --concurrency=1 --gl=swangle --crf=18
 ```
+
+## Agentur-Reel `AgenturTrainingszeit`
+
+8 Sekunden: Suche auf der alten Vereinsseite (Klickzähler) → Handy-Dreh → neue Seite mit 0 Klicks → „Schick das eurem Vorstand“.
+Texte in `content/agentur-trainingszeit.json`, Schrift Inter Display wie in den Karussells.
+
+```bash
+# Schnelle Vorschau (30 fps)
+npx remotion render src/index.ts AgenturTrainingszeit out/vorschau.mp4 --gl=swangle
+# Final: 60 fps, Bewegungsunschärfe im Dreh (Bilder 152 bis 200). Dauert ohne starke CPU 10 Minuten oder länger.
+scripts/film_render.sh AgenturTrainingszeit 152 200 public/sfx/trainingszeit.wav out/reel.mp4 --gl=swangle
+# Ton neu bauen, wenn sich das Timing ändert (Samples: SFX Kit by Wyzowl, CC0; braucht numpy und ffmpeg)
+npm i --no-save @fastmotion/sfx && python3 scripts/trainingszeit_sound.py node_modules/@fastmotion/sfx public/sfx/trainingszeit.wav
+```
