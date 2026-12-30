@@ -92,6 +92,7 @@ Jedes Reel bekommt Sound. Übergangszeiten (Sekunden) je Vorlage:
 | SafeSlotOffen | 0.2,2.47,4.87,7.33 |
 | SafeSlotWirrwarr | 0.2,3.5,7.5 |
 | SafeSlotTermin | 0.2,1.2,5.0,7.33 |
+| SafeSlotLink | 0.2,3.33,5.5,7.5 |
 
 ```bash
 python3 remotion/scripts/sound.py --dur 10 --hits <hits> --seed <Tag des Monats> --out remotion/out/sound.wav

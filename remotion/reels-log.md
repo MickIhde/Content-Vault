@@ -17,3 +17,4 @@ Eine Zeile pro eingereihtem Reel: `<Veröffentlichungsdatum> · <Account> · <Vo
 2026-12-28 · safeslot · SafeSlotOffen · 9 offen. Seit Montag.
 2026-12-29 · safeslot · SafeSlotWirrwarr · Tom hat zugesagt. Irgendwo.
 2026-12-30 · safeslot · SafeSlotTermin · 5 Termine. Welcher passt? Die App schlägt vor.
+2026-12-31 · safeslot · SafeSlotLink · 12 Leute. Einzeln einladen? Ein Link. Alle drin.
