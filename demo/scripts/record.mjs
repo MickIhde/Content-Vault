@@ -7,12 +7,13 @@ import {projectId, SITE, STUDIO} from './config.mjs'
 
 const NEU = process.env.NEUE_ZEIT || '18:30' // muss von der Ausgangszeit 18:00 abweichen
 const OUT = 'out'
+const W = 390, H = 790 // Platz für die Statusleiste, die das Reel darüber zeichnet
 const token = process.env.SANITY_DEMO_TOKEN || (console.error('SANITY_DEMO_TOKEN fehlt'), process.exit(1))
 rmSync(OUT, {recursive: true, force: true})
 mkdirSync(`${OUT}/frames`, {recursive: true})
 
 const browser = await chromium.launch({executablePath: process.env.CHROME_PATH || undefined})
-const ctx = await browser.newContext({viewport: {width: 390, height: 844}, deviceScaleFactor: 3, isMobile: true, hasTouch: true, locale: 'de-DE'})
+const ctx = await browser.newContext({viewport: {width: W, height: H}, deviceScaleFactor: 3, isMobile: true, hasTouch: true, locale: 'de-DE'})
 await ctx.addInitScript(([origin, key, value]) => {
   if (location.origin === origin) localStorage.setItem(key, value)
 }, [STUDIO, `__studio_auth_token_${projectId}`, JSON.stringify({token, time: new Date().toISOString()})])
@@ -52,18 +53,18 @@ async function zeige(page, name) {
     writeFileSync(file, Buffer.from(data, 'base64'))
     frames.push({file, t: metadata.timestamp - t0})
   })
-  await session.send('Page.startScreencast', {format: 'jpeg', quality: 95, maxWidth: 1170, maxHeight: 2532})
+  await session.send('Page.startScreencast', {format: 'jpeg', quality: 95, maxWidth: 1170, maxHeight: 3 * H})
   events.push({t: now(), art: 'seite', name})
 }
 async function tippe(page, ziel, name) {
   const b = await ziel.boundingBox()
-  events.push({t: now(), art: 'tipp', name, x: (b.x + b.width / 2) / 390, y: (b.y + b.height / 2) / 844})
+  events.push({t: now(), art: 'tipp', name, x: (b.x + b.width / 2) / W, y: (b.y + b.height / 2) / H})
   await ziel.tap()
 }
 
 t0 = Date.now() / 1000
 await zeige(site, 'website-vorher')
-await site.waitForTimeout(1600)
+await site.waitForTimeout(2100)
 const start = now()
 await zeige(studio, 'studio')
 await studio.waitForTimeout(900)
@@ -87,6 +88,7 @@ async function taste(key, erwartet) {
     await feld.press('End') // Anschlag verschluckt (z.B. waehrend der Entwurf angelegt wird): noch einmal
   }
   text = erwartet
+  events.push({t: now(), art: 'taste', name: text})
   await studio.waitForTimeout(200)
 }
 while (!NEU.startsWith(text)) await taste('Backspace', text.slice(0, -1))
@@ -111,7 +113,7 @@ for (let i = 0; ; i++) {
 }
 const sekunden = now() - start
 const box = await ziel.boundingBox()
-events.push({t: now(), art: 'ergebnis', name: 'neue-zeit', x: (box.x + box.width / 2) / 390, y: (box.y + box.height / 2) / 844})
+events.push({t: now(), art: 'ergebnis', name: 'neue-zeit', x: (box.x + box.width / 2) / W, y: (box.y + box.height / 2) / H})
 await site.waitForTimeout(1800)
 await cdp.send('Page.stopScreencast')
 const ende = now()
@@ -120,7 +122,7 @@ await browser.close()
 frames.sort((a, b) => a.t - b.t)
 const liste = frames.map((f, i) => `file '${f.file.replace(`${OUT}/`, '')}'\nduration ${Math.max(0.001, (frames[i + 1]?.t ?? ende) - (i ? f.t : 0)).toFixed(4)}`)
 writeFileSync(`${OUT}/frames.txt`, `${liste.join('\n')}\nfile '${frames.at(-1).file.replace(`${OUT}/`, '')}'\n`)
-const ff = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', `${OUT}/frames.txt`, '-vf', 'scale=1170:2532:force_original_aspect_ratio=decrease:force_divisible_by=2,fps=60,format=yuv420p', '-c:v', 'libx264', '-crf', '14', '-preset', 'medium', '-movflags', '+faststart', `${OUT}/aufnahme.mp4`], {stdio: 'inherit'})
+const ff = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', `${OUT}/frames.txt`, '-vf', 'scale=1170:2370:force_original_aspect_ratio=decrease:force_divisible_by=2,fps=60,format=yuv420p', '-c:v', 'libx264', '-crf', '14', '-preset', 'medium', '-movflags', '+faststart', `${OUT}/aufnahme.mp4`], {stdio: 'inherit'})
 if (ff.status) process.exit(ff.status)
 writeFileSync(`${OUT}/aufnahme.json`, JSON.stringify({sekunden: +sekunden.toFixed(1), dauer: +ende.toFixed(2), neueZeit: NEU, bilder: frames.length, events: events.map((e) => ({...e, t: +e.t.toFixed(2)}))}, null, 2) + '\n')
 console.log(`Aufnahme fertig: vom Öffnen des Studios bis zur neuen Zeit auf der Seite ${sekunden.toFixed(1)} s, ${frames.length} Bilder`)

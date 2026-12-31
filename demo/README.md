@@ -17,7 +17,7 @@ Den Token nirgendwo sonst eintragen, das Repo ist öffentlich.
 
 *Actions → Demo-Aufnahme → Run workflow*. Danach liegt am Lauf das Artefakt `demo-aufnahme`:
 
-- `aufnahme.mp4`: Hochformat 1170 × 2532, 60 fps, ohne Ton
+- `aufnahme.mp4`: Hochformat 1170 × 2370, 60 fps, ohne Ton
 - `aufnahme.json`: gemessene Sekunden (vom Wechsel ins Studio bis zur neuen Zeit auf der Seite) und alle Tipp-Positionen für Zooms
 
 Seite und Studio sind vorher schon offen, wie zwei Tabs am Handy. Das Skript klickt gleichmäßiger als ein Mensch.
