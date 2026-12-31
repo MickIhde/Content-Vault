@@ -1,0 +1,65 @@
+name: Demo-Aufnahme
+
+on:
+  workflow_dispatch:
+    inputs:
+      neue_zeit:
+        description: "Neue Uhrzeit (Ausgangszeit ist 18:00)"
+        required: false
+        default: "18:30"
+  pull_request:
+    paths: ["demo/**", ".github/workflows/demo-aufnahme.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: demo-aufnahme-${{ github.ref }}
+
+jobs:
+  aufnahme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: demo
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: demo/package-lock.json
+
+      - name: Installieren
+        run: |
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y -qq ffmpeg
+
+      - name: Test ohne Sanity (Pull Request)
+        if: github.event_name == 'pull_request'
+        run: npm test
+
+      - name: Aufnahme mit dem Demo-Projekt
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          SANITY_STUDIO_PROJECT_ID: ${{ vars.SANITY_DEMO_PROJECT_ID }}
+          SANITY_DEMO_TOKEN: ${{ secrets.SANITY_DEMO_TOKEN }}
+          NEUE_ZEIT: ${{ inputs.neue_zeit }}
+        run: |
+          test -n "$SANITY_STUDIO_PROJECT_ID" || { echo "Variable SANITY_DEMO_PROJECT_ID fehlt"; exit 1; }
+          test -n "$SANITY_DEMO_TOKEN" || { echo "Secret SANITY_DEMO_TOKEN fehlt"; exit 1; }
+          npm run aufnahme
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: demo-aufnahme
+          path: |
+            demo/out/aufnahme.mp4
+            demo/out/aufnahme.json
+            demo/out/fehler.png
+          if-no-files-found: ignore
+          retention-days: 14
