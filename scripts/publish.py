@@ -14,6 +14,7 @@ post.json:
     "video": "video.mp4",                     (nur reel: H.264/AAC, 9:16, 3-90 s)
     "cover": "cover.jpg",                     (nur reel, optional)
     "share_to_feed": true,                    (nur reel, Default true)
+    "ai_label": true,                         (nur reel, optional: KI-Label, Pflicht bei KI-Stimme)
     "topic": "Thema, endet mit Punkt.",       (optional, fuer die Auswertung)
     "audience": "website" | "core-package"    (optional, fuer die Auswertung)
   }
@@ -183,6 +184,8 @@ def load_entry(acct, eid):
             errs.append("reel hat kein 'images' (Cover heisst 'cover')")
         if not isinstance(share, bool):
             errs.append("share_to_feed muss true oder false sein")
+        if not isinstance(e.get("ai_label", False), bool):
+            errs.append("ai_label muss true oder false sein")
     if len(caption) > 2200:
         errs.append("Caption laenger als 2200 Zeichen")
     if sum(1 for w in caption.split() if w.startswith("#")) > 30:
@@ -195,7 +198,8 @@ def load_entry(acct, eid):
         else:
             errs += validate_reel(d, video, cover or None)
     entry = {"id": eid, "type": typ, "when": when, "caption": caption, "images": images,
-             "video": video, "cover": cover, "share_to_feed": share is not False}
+             "video": video, "cover": cover, "share_to_feed": share is not False,
+             "ai_label": e.get("ai_label") is True}
     return entry, errs
 
 
@@ -292,6 +296,8 @@ def reel_params(e, urls):
          "share_to_feed": "true" if e["share_to_feed"] else "false"}
     if e["cover"]:
         p["cover_url"] = urls["cover"]
+    if e.get("ai_label"):
+        p["is_ai_generated"] = "true"
     return p
 
 
