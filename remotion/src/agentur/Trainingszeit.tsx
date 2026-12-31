@@ -15,16 +15,16 @@ const T_B = 87;
 const HI = 126;
 const T_C = 168;
 const TAPS = [14, 25, 35, 45, 54];
-const F = "'Inter Variable'", INK = '#070808', PAPER = '#f4f3ef', GREEN = '#22c55e', DEEP = '#15803d';
+export const F = "'Inter Variable'", INK = '#070808', PAPER = '#f4f3ef', GREEN = '#22c55e', DEEP = '#15803d';
 /** Zeit immer in 30-fps-Bildern, egal mit wie viel fps gerendert wird */
-const useF = () => (useCurrentFrame() * 30) / useVideoConfig().fps;
-const useSoft = (start: number) => {
+export const useF = () => (useCurrentFrame() * 30) / useVideoConfig().fps;
+export const useSoft = (start: number) => {
   const {fps} = useVideoConfig();
   return spring({frame: useCurrentFrame() - (start * fps) / 30, fps, config: {damping: 200, stiffness: 110, mass: 1}});
 };
-const abs: React.CSSProperties = {position: 'absolute'};
-const fill: React.CSSProperties = {position: 'absolute', inset: 0};
-const PW = 580, PH = 1190, D = 26;
+export const abs: React.CSSProperties = {position: 'absolute'};
+export const fill: React.CSSProperties = {position: 'absolute', inset: 0};
+export const PW = 580, PH = 1190, D = 26;
 
 if (typeof document !== 'undefined') {
   const h = delayRender('Inter laden');
@@ -32,7 +32,7 @@ if (typeof document !== 'undefined') {
 }
 
 /** Zeilen gleiten aus der Tiefe nach vorn und nach oben wieder raus */
-const Lines: React.FC<{lines: string[]; start: number; out?: number; size: number; color: string; accent?: string; accentLine?: number; align?: 'left' | 'center'; weight?: number}> = ({lines, start, out = 9999, size, color, accent, accentLine, align = 'left', weight = 800}) => {
+export const Lines: React.FC<{lines: string[]; start: number; out?: number; size: number; color: string; accent?: string; accentLine?: number; align?: 'left' | 'center'; weight?: number}> = ({lines, start, out = 9999, size, color, accent, accentLine, align = 'left', weight = 800}) => {
   const f = useF();
   return (
     <div style={{perspective: 1200, textAlign: align, fontFamily: F, fontWeight: weight, fontSize: size, lineHeight: 1.0, letterSpacing: '-0.05em'}}>
@@ -45,7 +45,7 @@ const Lines: React.FC<{lines: string[]; start: number; out?: number; size: numbe
   );
 };
 
-const Status: React.FC<{color: string}> = ({color}) => (
+export const Status: React.FC<{color: string}> = ({color}) => (
   <div style={{...abs, top: 24, left: 48, right: 40, height: 32, display: 'flex', justifyContent: 'space-between', alignItems: 'center', color, fontFamily: F, fontWeight: 600, fontSize: 25, letterSpacing: '-0.02em'}}>
     <span>17:42</span>
     <span style={{display: 'flex', alignItems: 'center', gap: 9}}>
@@ -91,8 +91,8 @@ const Glass: React.FC<{ry: number}> = ({ry}) => {
 };
 
 /** Handy mit echter Dicke: gestapelte Metallschichten, Display vorn, Schatten darunter */
-const Phone3D: React.FC<{rx: number; ry: number; rz: number; scale: number; y: number; bg: string; children: React.ReactNode; front?: React.ReactNode}> = ({rx, ry, rz, scale, y, bg, children, front}) => (
-  <div style={{...abs, left: 404, top: 610 + y, width: PW, height: PH, transformStyle: 'preserve-3d', transform: `scale(${scale}) rotateX(${rx}deg) rotateY(${ry}deg) rotateZ(${rz}deg)`}}>
+export const Phone3D: React.FC<{rx: number; ry: number; rz: number; scale: number; y: number; bg: string; children: React.ReactNode; front?: React.ReactNode; left?: number; top?: number; h?: number}> = ({rx, ry, rz, scale, y, bg, children, front, left = 404, top = 610, h = PH}) => (
+  <div style={{...abs, left, top: top + y, width: PW, height: h, transformStyle: 'preserve-3d', transform: `scale(${scale}) rotateX(${rx}deg) rotateY(${ry}deg) rotateZ(${rz}deg)`}}>
     {Array.from({length: 14}).map((_, i) => {
       const z = -D + (i * 2 * D) / 13;
       const rim = i === 0 || i === 13;
@@ -147,7 +147,7 @@ const OldScreen: React.FC<{p: TrainingszeitProps; n: number}> = ({p, n}) => {
   );
 };
 
-const Session: React.FC<{s: TrainingszeitProps['sessions'][0]; on?: boolean}> = ({s, on}) => (
+export const Session: React.FC<{s: TrainingszeitProps['sessions'][0]; on?: boolean}> = ({s, on}) => (
   <div style={{height: 172, boxSizing: 'border-box', padding: '24px 28px', borderRadius: 32, background: on ? 'linear-gradient(160deg,#1c8a47,#126634)' : '#fff', color: on ? '#fff' : INK, boxShadow: on ? '0 1.5px 0 rgba(255,255,255,.3) inset, 0 70px 90px -34px rgba(8,50,26,.55), 0 26px 44px -20px rgba(8,50,26,.4)' : '0 0 0 2px rgba(11,11,12,.06), 0 18px 30px -20px rgba(20,30,25,.3)', fontFamily: F}}>
     <div style={{fontWeight: 600, fontSize: 30, letterSpacing: '-0.02em', opacity: 0.85}}>{s.team}</div>
     <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginTop: 6}}>
