@@ -681,3 +681,10 @@ Slide 6: [photo] Ich suche zuerst eure Arbeit. | Badge Kostenloser Check.
 Slide 7: [cta] Wo sieht man eure Arbeit? | Ich prüfe eure Seite kostenlos. Kommentiere CHECK.
 CTA: Kommentiere „CHECK“ für den kostenlosen Website-Check.
 Story (2026-12-30_story, sofort nach später Freigabe 20:14): Hundert Fotos. [[Null online.]] | Eure beste Arbeit: auf der Seite oder nur im [[Handy?]]
+
+## 2026-12-31 – Reel (Veröffentlichung 2027-01-01 18:00)
+Winkel: Suche nach der Trainingszeit, alte gegen neue Vereinsseite | Einstieg: hook-Frage | Foto: klein am Ende | Stimme: Lenny, KI-Label
+Szene 1: Wann ist Training? Eure Website weiß es nicht. | 5 Klicks, Zettel „Zeiten: siehe Aushang“
+Szene 2: Gleiche Frage. Neue Website. | 0 Klicks, Handball Jugend Di 18:00
+Szene 3: Schick das eurem Vorstand.
+CTA: Schick das eurem Vorstand.
