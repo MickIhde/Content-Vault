@@ -1,0 +1,11 @@
+{
+  "hook": ["Training", "verschoben."],
+  "von": "Trainerin Handball",
+  "nachricht": "Halle belegt! Heute erst 18:30.",
+  "schritte": ["Gruppe öffnen", "Uhrzeit ändern", "Veröffentlichen"],
+  "feld": "Uhrzeit",
+  "alt": "18:00",
+  "ergebnis": {"team": "Handball Jugend", "tag": "Di", "place": "Halle 2"},
+  "fazit": "Und schon online.",
+  "cta": ["Schick das", "eurem Vorstand."]
+}

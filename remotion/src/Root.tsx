@@ -24,6 +24,8 @@ import {SafeSlotTermin, SS_TERMIN_FRAMES} from './premium/Termin';
 import {StoriesTermin} from './premium/StoriesTermin';
 import {AgenturTrainingszeit, TRAININGSZEIT_FRAMES} from './agentur/Trainingszeit';
 import agenturTrainingszeit from '../content/agentur-trainingszeit.json';
+import {AgenturAufnahme, AUFNAHME_SEK} from './agentur/Aufnahme';
+import agenturAufnahme from '../content/agentur-aufnahme.json';
 import React from 'react';
 import {Composition} from 'remotion';
 import './fonts';
@@ -144,5 +146,8 @@ export const Root: React.FC = () => (
     <Composition id="AgenturTrainingszeit" component={AgenturTrainingszeit} durationInFrames={TRAININGSZEIT_FRAMES} {...base} defaultProps={agenturTrainingszeit} />
     <Composition id="AgenturTrainingszeit60" component={AgenturTrainingszeit} durationInFrames={(TRAININGSZEIT_FRAMES * 60) / 30} {...base} fps={60} defaultProps={agenturTrainingszeit} />
     <Composition id="AgenturTrainingszeit480" component={AgenturTrainingszeit} durationInFrames={(TRAININGSZEIT_FRAMES * 480) / 30} {...base} fps={480} defaultProps={agenturTrainingszeit} />
+    <Composition id="AgenturAufnahme" component={AgenturAufnahme} durationInFrames={Math.round(AUFNAHME_SEK * 30)} {...base} fps={30} defaultProps={agenturAufnahme} />
+    <Composition id="AgenturAufnahme60" component={AgenturAufnahme} durationInFrames={Math.round(AUFNAHME_SEK * 60)} {...base} fps={60} defaultProps={agenturAufnahme} />
+    <Composition id="AgenturAufnahme480" component={AgenturAufnahme} durationInFrames={Math.round(AUFNAHME_SEK * 480)} {...base} fps={480} defaultProps={agenturAufnahme} />
   </>
 );
