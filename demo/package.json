@@ -1,0 +1,23 @@
+{
+  "name": "demo-verein",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "aufnahme": "scripts/run.sh",
+    "test": "scripts/run.sh --test"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.2",
+    "@sanity/client": "^8.18.0",
+    "@sanity/locale-de-de": "^1.1.40",
+    "playwright": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0"
+  },
+  "devDependencies": {
+    "@sanity/diff-match-patch": "^3.2.1",
+    "groq-js": "^2.0.4"
+  }
+}
