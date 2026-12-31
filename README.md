@@ -79,6 +79,9 @@ Test: Actions -> "Publish Instagram" -> Run workflow (zuerst mit `dry_run`; opti
 Typ `reel`: genau 1 MP4 (H.264-Video, AAC-Ton, Ton optional), Format 9:16 (z.B. 1080x1920),
 3 bis 90 Sekunden, maximal 100 MB (GitHub-Limit). Optional ein Cover (`--cover`, wird JPEG) und
 `share_to_feed` (Standard: an; `--no-share-to-feed` zum Abschalten).
+
+**KI-Stimme:** Reels mit realistischer KI-Stimme (z.B. ElevenLabs) immer mit `--ai-label` einreihen. `publish.py` setzt dann
+`is_ai_generated` beim Anlegen des Posts; nachtraeglich geht das ueber die API nicht.
 Dauer, Format und Codec werden ohne Zusatzprogramm direkt aus der MP4-Datei gelesen (kein ffprobe noetig).
 
 Instagram braucht fuer Videos deutlich laenger als fuer Bilder; `publish.py` wartet bis zu 15 Minuten

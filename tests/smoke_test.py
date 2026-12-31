@@ -279,6 +279,7 @@ rq = posts_with("safeslot", media_type="REELS")
 check(len(rq) == 1 and rq[0]["video_url"].endswith("/queue/safeslot/reel_url/video.mp4")
       and rq[0]["share_to_feed"] == "true" and rq[0]["caption"] == "SafeSlot Reel #verein",
       "Reel: media_type=REELS, video_url, caption, share_to_feed=true")
+check("is_ai_generated" not in rq[0], "Reel ohne ai_label: kein KI-Label")
 check(st("safeslot", "reel_url")["upload"] == "url" and state["polls"], "Reel: URL-Weg, Container-Wartezeit mit mehreren Abfragen")
 check(st("safeslot", "reel_too_long")["status"] == "failed" and "Dauer" in st("safeslot", "reel_too_long")["error"],
       "safeslot: ungueltiges Reel wird als Fehler markiert")
@@ -417,6 +418,17 @@ r = enq("--account", "safeslot", *common, "--cover", os.path.join(src, "cover.pn
 post = json.load(open(os.path.join(root, "queue", "safeslot", "enq", "post.json")))
 check(r.returncode == 0 and post["video"] == "video.mp4" and post["cover"] == "cover.jpg"
       and post["share_to_feed"] is False and post["type"] == "reel", "enqueue.py: Reel mit Cover, share_to_feed=false")
+check("ai_label" not in post, "enqueue.py: ohne --ai-label kein KI-Label")
+cap = os.path.join(src, "ki.txt")
+open(cap, "w", encoding="utf-8").write("Reel mit KI-Stimme")
+r = enq("--account", "safeslot", "--id", "enq_ai", "--type", "reel", "--at", "2030-01-01 09:00",
+        "--caption-file", cap, "--ai-label", os.path.join(src, "r.mp4"))
+post = json.load(open(os.path.join(root, "queue", "safeslot", "enq_ai", "post.json")))
+check(r.returncode == 0 and post["ai_label"] is True, "enqueue.py: --ai-label wird gespeichert")
+r = run(root, "--account", "safeslot", "--id", "enq_ai", "--ignore-time")
+check(st("safeslot", "enq_ai")["status"] == "posted"
+      and posts_with("safeslot", caption="Reel mit KI-Stimme")[0].get("is_ai_generated") == "true",
+      "KI-Label kommt von enqueue.py bis zum Instagram-Aufruf durch")
 r = run(root, "--dry-run", "--account", "safeslot", "--id", "enq")
 check("[safeslot/enq] ok: reel" in r.stdout, "enqueue-Ergebnis besteht die Pruefung in publish.py")
 r = enq("--account", "agentur", "--id", "enq_img", "--type", "image", "--at", "2030-01-01 09:00",

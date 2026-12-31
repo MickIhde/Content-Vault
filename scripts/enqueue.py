@@ -45,6 +45,8 @@ def main():
     ap.add_argument("--cover", help="Reel: Titelbild (PNG/JPG), optional")
     ap.add_argument("--no-share-to-feed", action="store_true",
                     help="Reel: nicht zusaetzlich im Feed zeigen (Standard: wird geteilt)")
+    ap.add_argument("--ai-label", action="store_true",
+                    help="Reel: KI-Label setzen (Pflicht bei realistischer KI-Stimme)")
     ap.add_argument("--overwrite", action="store_true")
     ap.add_argument("media", nargs="+", help="Bilddateien in Reihenfolge (PNG/JPG), bei reel: genau eine .mp4")
     a = ap.parse_args()
@@ -67,8 +69,8 @@ def main():
             caption = f.read().strip()
     if a.type == "story" and caption:
         sys.exit("Stories haben keine Caption")
-    if a.type != "reel" and (a.cover or a.no_share_to_feed):
-        sys.exit("--cover und --no-share-to-feed gehen nur bei --type reel")
+    if a.type != "reel" and (a.cover or a.no_share_to_feed or a.ai_label):
+        sys.exit("--cover, --no-share-to-feed und --ai-label gehen nur bei --type reel")
     if a.type == "reel":
         if len(a.media) != 1 or not a.media[0].lower().endswith(".mp4"):
             sys.exit("reel braucht genau eine .mp4-Datei")
@@ -91,6 +93,8 @@ def main():
                 to_jpeg(a.cover, os.path.join(out, "cover.jpg"))
                 post["cover"] = "cover.jpg"
             post["share_to_feed"] = not a.no_share_to_feed
+            if a.ai_label:
+                post["ai_label"] = True
             errs = validate_reel(out, "video.mp4", post.get("cover"))
             if errs:
                 sys.exit("Reel ungueltig:\n  " + "\n  ".join(errs))
