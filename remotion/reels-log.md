@@ -19,3 +19,4 @@ Eine Zeile pro eingereihtem Reel: `<Veröffentlichungsdatum> · <Account> · <Vo
 2026-12-30 · safeslot · SafeSlotTermin · 5 Termine. Welcher passt? Die App schlägt vor.
 2026-12-31 · safeslot · SafeSlotLink · 12 Leute. Einzeln einladen? Ein Link. Alle drin.
 2027-01-01 · safeslot · SafeSlotVorsatz · Neues Jahr. Wer kommt?
+2027-01-02 · safeslot · SafeSlotFrist · 11:42. Noch 18 Minuten. 7 von 12 haben bestätigt.
