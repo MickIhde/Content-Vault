@@ -688,3 +688,11 @@ Szene 1: Wann ist Training? Eure Website weiß es nicht. | 5 Klicks, Zettel „Z
 Szene 2: Gleiche Frage. Neue Website. | 0 Klicks, Handball Jugend Di 18:00
 Szene 3: Schick das eurem Vorstand.
 CTA: Schick das eurem Vorstand.
+
+## 2027-01-02 – Aufnahme (Veröffentlichung 2027-01-08 18:00)
+Winkel: Trainingszeit in Sekunden selbst ändern, echte Aufnahme aus dem Demo-Projekt | Einstieg: Nachricht der Trainerin | Foto: klein am Ende | Stimme: Lenny, KI-Label
+Szene 1: Training verschoben. | „Halle belegt! Heute erst 18:30.“
+Szene 2: Stoppuhr: Gruppe öffnen, Uhrzeit ändern, Veröffentlichen
+Szene 3: 6,5 Sekunden. Und schon online. | Handball Jugend Di 18:30
+Szene 4: Schick das eurem Vorstand.
+CTA: Schick das eurem Vorstand.
