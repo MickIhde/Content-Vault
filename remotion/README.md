@@ -81,14 +81,14 @@ Macht aus einer Aufnahme von `demo/` ein Reel: Problem, Stoppuhr in Echtzeit, Zo
 
 - Texte: `content/agentur-aufnahme.json`
 - Aufnahme: `public/aufnahme/trainingszeit.mp4`, Zeitpunkte und gemessene Zeit: `content/agentur-aufnahme-daten.json`
-- **Aktuell liegt eine Testaufnahme gegen die Mock-API drin. Vor dem Posten beide Dateien durch eine echte Aufnahme ersetzen**, die Sekundenzahl im Reel kommt daraus.
+- Stand 01.01.2027: echte Aufnahme aus dem Workflow `Demo-Aufnahme` (6,5 Sekunden). Für ein neues Reel beide Dateien ersetzen, die Sekundenzahl kommt daraus.
 
 ```bash
 cd remotion
 # Ton neu bauen, wenn sich die Zeitpunkte ändern (braucht @fastmotion/sfx, numpy, ffmpeg)
-python3 scripts/aufnahme_sound.py
+python3 scripts/aufnahme_sound.py node_modules/@fastmotion/sfx public/sfx/aufnahme.wav
 # Final: von/bis sind die 60-fps-Bilder um den Dreh (Event "website-nachher" × 60, ± 24)
-scripts/film_render.sh AgenturAufnahme 456 504 public/sfx/aufnahme.wav out/aufnahme.mp4
+scripts/film_render.sh AgenturAufnahme 477 525 public/sfx/aufnahme.wav out/aufnahme.mp4
 ```
 
 ### Stimme unter ein fertiges Reel legen

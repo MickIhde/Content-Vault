@@ -1,67 +1,67 @@
 {
-  "sekunden": 6,
-  "dauer": 9.91,
+  "sekunden": 6.5,
+  "dauer": 10.43,
   "neueZeit": "18:30",
-  "bilder": 213,
+  "bilder": 217,
   "events": [
     {
-      "t": 0.01,
+      "t": 0,
       "art": "seite",
       "name": "website-vorher"
     },
     {
-      "t": 2.12,
+      "t": 2.11,
       "art": "seite",
       "name": "studio"
     },
     {
-      "t": 3.04,
+      "t": 3.03,
       "art": "tipp",
       "name": "gruppe",
       "x": 0.5282051282051282,
-      "y": 0.2610759493670886
+      "y": 0.1939873417721519
     },
     {
-      "t": 4.38,
+      "t": 4.86,
       "art": "tipp",
       "name": "uhrzeit",
       "x": 0.5,
       "y": 0.7544106012658228
     },
     {
-      "t": 4.97,
+      "t": 5.39,
       "art": "taste",
       "name": "18:0"
     },
     {
-      "t": 5.22,
+      "t": 5.61,
       "art": "taste",
       "name": "18:"
     },
     {
-      "t": 5.45,
+      "t": 5.84,
       "art": "taste",
       "name": "18:3"
     },
     {
-      "t": 5.68,
+      "t": 6.06,
       "art": "taste",
       "name": "18:30"
     },
     {
-      "t": 6.62,
+      "t": 6.98,
       "art": "tipp",
       "name": "publish",
-      "x": 0.7,
+      "x": 0.6974358974358974,
       "y": 0.9689972310126582
     },
     {
-      "t": 8,
+      "t": 8.35,
       "art": "seite",
       "name": "website-nachher"
     },
     {
-      "t": 8.1,
+      "t": 8.62,
       "art": "ergebnis",
       "name": "neue-zeit",
       "x": 0.2862179487179487,
